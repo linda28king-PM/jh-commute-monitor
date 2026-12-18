@@ -1,9 +1,43 @@
 [
   {
-    "url": "https://c.go-mpulse.net/api/config.json?key=VP9LC-35W9U-68TQN-7HPLX-PPF4Y&d=m.ly.com&t=5991971&v=1.720.0&sl=0&si=15492c1f-7443-4e27-a0fe-1e189757f45d-tq8m9t&plugins=AK,ConfigOverride,Continuity,PageParams,IFrameDelay,AutoXHR,SPA,History,Angular,Backbone,Ember,RT,CrossDomain,BW,PaintTiming,NavigationTiming,ResourceTiming,Memory,CACHE_RELOAD,Errors,TPAnalytics,UserTiming,Akamai,Early,EventTiming,LOGN&acao=&ak.ai=947581",
+    "url": "https://c.go-mpulse.net/api/config.json?key=VP9LC-35W9U-68TQN-7HPLX-PPF4Y&d=m.ly.com&t=5992044&v=1.720.0&sl=0&si=8a3b873a-40e5-4787-8e21-2a7b7b115689-tq93a7&plugins=AK,ConfigOverride,Continuity,PageParams,IFrameDelay,AutoXHR,SPA,History,Angular,Backbone,Ember,RT,CrossDomain,BW,PaintTiming,NavigationTiming,ResourceTiming,Memory,CACHE_RELOAD,Errors,TPAnalytics,UserTiming,Akamai,Early,EventTiming,LOGN&acao=&ak.ai=947581",
     "data": {
+      "h.key": "VP9LC-35W9U-68TQN-7HPLX-PPF4Y",
+      "h.d": "arlid:947581",
+      "h.t": 1797613279562,
+      "h.cr": "6a9ade8c7d000235f14cc061fcbfe3f6960f3113-a3acb206-8dfb27fa",
+      "session_id": "361c48a8-5d3e-4f8c-b12f-c807a9bb8e90",
       "site_domain": "arlid:947581",
-      "rate_limited": true
+      "beacon_url": "//ace91dcd.akstat.io/",
+      "autorun": true,
+      "BW": {
+        "enabled": false
+      },
+      "RT": {
+        "cookie": null,
+        "session_exp": 1800
+      },
+      "ResourceTiming": {
+        "enabled": true,
+        "splitAtPath": true
+      },
+      "PageParams": {
+        "xhr": "none",
+        "pageGroups": [],
+        "customMetrics": [],
+        "customTimers": [],
+        "customDimensions": [],
+        "urlPatterns": [],
+        "params": true
+      },
+      "Akamai": {
+        "enabled": true,
+        "mapping_xhr_base_url": "akamaihd.net",
+        "mapping_xhr_url_path": "/eum/getdns.txt",
+        "mapping_xhr_url_v4_prefix": "trial-eum-clientnsv4-s",
+        "mapping_xhr_url_v6_prefix": "trial-eum-clienttons-s"
+      },
+      "user_ip": "3e696ae9e"
     }
   },
   {
@@ -15,10 +49,17 @@
       "showType": 0,
       "errorCode": "0",
       "errorMessage": "请求成功",
-      "tracerId": "d8c46061-e1ca-4dd2-a86c-1992d259f4bb",
-      "host": "::ffff:10.204.203.180",
+      "tracerId": "5e9383cb-184c-4789-80ae-19ba5bcc8714",
+      "host": "::ffff:10.204.93.205",
       "iact": "0",
-      "timestamp": 1797591236358
+      "timestamp": 1797613282916
+    }
+  },
+  {
+    "url": "https://apmfront.17u.cn/fms/h5multi-v2",
+    "data": {
+      "code": 200,
+      "msg": "ok"
     }
   },
   {
@@ -39,49 +80,49 @@
           },
           {
             "dd": "2027-01-09",
-            "lp": 286,
+            "lp": 298,
             "hlp": 650
           },
           {
             "dd": "2027-01-10",
-            "lp": 286,
+            "lp": 300,
             "hlp": 1145
           },
           {
             "dd": "2027-01-11",
-            "lp": 286,
-            "hlp": 1145
-          },
-          {
-            "dd": "2027-01-12",
             "lp": 290,
             "hlp": 1145
           },
           {
+            "dd": "2027-01-12",
+            "lp": 270,
+            "hlp": 1145
+          },
+          {
             "dd": "2027-01-13",
-            "lp": 286,
+            "lp": 300,
             "hlp": 1145
           },
           {
             "dd": "2027-01-14",
-            "lp": 320,
+            "lp": 300,
             "hlp": 1145
           },
           {
             "dd": "2027-01-15",
-            "lp": 446,
-            "ms": "2|446|446|610|13|MU5168,MU2554|SHA|ut_user_new|||610|1|0|MU2456|0|2||||2026-12-18 10:23:59|2026-12-18 18:53:56|0|610|610",
+            "lp": 460,
+            "ms": "2|460|460|610|13|MU5100,MU2524|PVG|ut_user_new|||610|1|0|MU2456|0|2||||2026-12-19 00:42:56|2026-12-19 01:01:23|0|610|610",
             "hlp": 1145,
-            "hms": "1|1145|1770|1145|17|MU2456||ut_user_new|||1145|1|0|MU2456|2|0|XC||2026-12-18 18:53:56||2026-12-18 18:53:56|0|1145|1145"
+            "hms": "1|1145|1790|1145|17|MU2456||ut_user_new|||1145|1|0|MU2456|2|0|XC||2026-12-19 01:01:22||2026-12-19 01:01:23|0|1145|1145"
           },
           {
             "dd": "2027-01-16",
-            "lp": 455,
+            "lp": 343,
             "hlp": 900
           },
           {
             "dd": "2027-01-17",
-            "lp": 460,
+            "lp": 343,
             "hlp": 1145
           },
           {
@@ -100,12 +141,12 @@
           },
           {
             "dd": "2027-01-20",
-            "lp": 500,
+            "lp": 439,
             "hlp": 1145
           },
           {
             "dd": "2027-01-21",
-            "lp": 600,
+            "lp": 439,
             "hlp": 1145
           },
           {
@@ -344,7 +385,7 @@
             ]
           }
         ],
-        "cache_key": "flight_e51c52f8f1ad7a2140c70b18d00df9ac1e853510",
+        "cache_key": "flight_448c494c8d7b88a5b791bc2b39554b4ecd640e2a",
         "tfs": [
           {
             "type": "9",
@@ -5872,13 +5913,13 @@
                 "lpt": 11,
                 "ccid": 1,
                 "dct": 1,
-                "atp": 700,
+                "atp": 790,
                 "app": 0,
                 "not": "A",
                 "pts": [
                   {
                     "tt": 2,
-                    "td": "3.1折经济舱"
+                    "td": "3.5折经济舱"
                   }
                 ],
                 "fs": [
@@ -5910,7 +5951,7 @@
                     "td": "到达准点率97%"
                   }
                 ],
-                "sp": 700,
+                "sp": 790,
                 "pa": 0,
                 "ms": [
                   {
@@ -5928,13 +5969,13 @@
                 "$pts1": [
                   {
                     "tt": 2,
-                    "td": "3.1折经济舱"
+                    "td": "3.5折经济舱"
                   }
                 ],
                 "$pts1f": [
                   {
                     "tt": 2,
-                    "td": "3.1折经济舱"
+                    "td": "3.5折经济舱"
                   }
                 ],
                 "$pts2": [],
@@ -6066,13 +6107,13 @@
               "lpt": 11,
               "ccid": 1,
               "dct": 1,
-              "atp": 700,
+              "atp": 790,
               "app": 0,
               "not": "A",
               "pts": [
                 {
                   "tt": 2,
-                  "td": "3.1折经济舱"
+                  "td": "3.5折经济舱"
                 }
               ],
               "fs": [
@@ -6104,7 +6145,7 @@
                   "td": "到达准点率97%"
                 }
               ],
-              "sp": 700,
+              "sp": 790,
               "pa": 0,
               "ms": [
                 {
@@ -6122,13 +6163,13 @@
               "$pts1": [
                 {
                   "tt": 2,
-                  "td": "3.1折经济舱"
+                  "td": "3.5折经济舱"
                 }
               ],
               "$pts1f": [
                 {
                   "tt": 2,
-                  "td": "3.1折经济舱"
+                  "td": "3.5折经济舱"
                 }
               ],
               "$pts2": [],
@@ -6137,7 +6178,7 @@
               "mts": [],
               "$rtsN7N25Str": ""
             },
-            "atp": 700
+            "atp": 790
           },
           {
             "dac": "PKX",
@@ -6336,7 +6377,7 @@
             "cfcps": [
               {
                 "ccid": 1,
-                "atp": 700
+                "atp": 790
               },
               {
                 "ccid": 2,
@@ -6713,7 +6754,7 @@
             "cfcps": [
               {
                 "ccid": 1,
-                "atp": 700
+                "atp": 790
               },
               {
                 "ccid": 2,
@@ -7087,7 +7128,7 @@
             "cfcps": [
               {
                 "ccid": 1,
-                "atp": 700
+                "atp": 790
               },
               {
                 "ccid": 2,
@@ -7293,7 +7334,7 @@
                 "dct": 1,
                 "atp": 750,
                 "app": 0,
-                "not": "A",
+                "not": "8",
                 "pts": [
                   {
                     "tt": 2,
@@ -7487,7 +7528,7 @@
               "dct": 1,
               "atp": 750,
               "app": 0,
-              "not": "A",
+              "not": "8",
               "pts": [
                 {
                   "tt": 2,
@@ -8838,7 +8879,7 @@
                 "dct": 1,
                 "atp": 750,
                 "app": 0,
-                "not": "6",
+                "not": "5",
                 "pts": [
                   {
                     "tt": 2,
@@ -9032,7 +9073,7 @@
               "dct": 1,
               "atp": 750,
               "app": 0,
-              "not": "6",
+              "not": "5",
               "pts": [
                 {
                   "tt": 2,
@@ -18965,65 +19006,10 @@
       "showType": 0,
       "errorCode": "0",
       "errorMessage": "请求成功",
-      "tracerId": "d8c46061-e1ca-4dd2-a86c-1992d259f4bb",
-      "host": "::ffff:10.200.164.49",
+      "tracerId": "5e9383cb-184c-4789-80ae-19ba5bcc8714",
+      "host": "::ffff:10.200.189.82",
       "iact": "0",
-      "timestamp": 1797591236429
-    }
-  },
-  {
-    "url": "https://wx.17u.cn/mihawkapi/ad/info",
-    "data": {
-      "success": true,
-      "status": "success",
-      "code": 200,
-      "data": {
-        "positionCode": "TOUCH_Flight_Single_B1Banner",
-        "redirectPositionCode": null,
-        "displayType": 1,
-        "bgImgUrl": "",
-        "advertises": [],
-        "associatePositions": null,
-        "biRequestId": "e2e9c6f0-fec8-4389-8e27-2e6fd568591b",
-        "biExpNo": null,
-        "prizeCount": null,
-        "title": "",
-        "remark": "",
-        "jumpUrl": null,
-        "cpAbExp": null,
-        "ext": {},
-        "config": {
-          "closeDelay": 1,
-          "carouselDelay": 4
-        }
-      }
-    }
-  },
-  {
-    "url": "https://wx.17u.cn/flightbffv2/book1/configs",
-    "data": {
-      "success": true,
-      "isTokenExpired": false,
-      "data": {
-        "isUseVOIP": false,
-        "adv": null,
-        "spb": false,
-        "abs": null
-      },
-      "showType": 0,
-      "errorCode": "0",
-      "errorMessage": "请求成功",
-      "tracerId": "d8c46061-e1ca-4dd2-a86c-1992d259f4bb",
-      "host": "::ffff:10.200.142.201",
-      "iact": "0",
-      "timestamp": 1797591237001
-    }
-  },
-  {
-    "url": "https://apmfront.17u.cn/fms/h5multi-v2",
-    "data": {
-      "code": 200,
-      "msg": "ok"
+      "timestamp": 1797613283047
     }
   },
   {
@@ -19033,6 +19019,13 @@
       "status": "fail",
       "message": "数据查询失败",
       "code": 500
+    }
+  },
+  {
+    "url": "https://apmfront.17u.cn/fms/h5multi-v2",
+    "data": {
+      "code": 200,
+      "msg": "ok"
     }
   },
   {
@@ -19217,10 +19210,58 @@
       "showType": 0,
       "errorCode": "0",
       "errorMessage": "请求成功",
-      "tracerId": "d8c46061-e1ca-4dd2-a86c-1992d259f4bb",
-      "host": "::ffff:10.204.93.205",
+      "tracerId": "5e9383cb-184c-4789-80ae-19ba5bcc8714",
+      "host": "::ffff:10.206.21.135",
       "iact": "0",
-      "timestamp": 1797591237252
+      "timestamp": 1797613284374
+    }
+  },
+  {
+    "url": "https://wx.17u.cn/flightbffv2/book1/configs",
+    "data": {
+      "success": true,
+      "isTokenExpired": false,
+      "data": {
+        "isUseVOIP": false,
+        "adv": null,
+        "spb": false,
+        "abs": null
+      },
+      "showType": 0,
+      "errorCode": "0",
+      "errorMessage": "请求成功",
+      "tracerId": "5e9383cb-184c-4789-80ae-19ba5bcc8714",
+      "host": "::ffff:10.204.110.50",
+      "iact": "0",
+      "timestamp": 1797613284444
+    }
+  },
+  {
+    "url": "https://wx.17u.cn/mihawkapi/ad/info",
+    "data": {
+      "success": true,
+      "status": "success",
+      "code": 200,
+      "data": {
+        "positionCode": "TOUCH_Flight_Single_B1Banner",
+        "redirectPositionCode": null,
+        "displayType": 1,
+        "bgImgUrl": "",
+        "advertises": [],
+        "associatePositions": null,
+        "biRequestId": "5e37f606-6fb0-4f7e-93ce-96bb5a8de850",
+        "biExpNo": null,
+        "prizeCount": null,
+        "title": "",
+        "remark": "",
+        "jumpUrl": null,
+        "cpAbExp": null,
+        "ext": {},
+        "config": {
+          "closeDelay": 1,
+          "carouselDelay": 4
+        }
+      }
     }
   },
   {
@@ -19230,7 +19271,7 @@
       "isTokenExpired": false,
       "data": {
         "ec": 0,
-        "tId": "97deb3b847fd61bbc2806e7fc0dee97c",
+        "tId": "d467f836e930def12d7bd3b3c4b0d637",
         "d": "BJS",
         "a": "WUH",
         "dac": "",
@@ -19238,20 +19279,20 @@
         "dd": "2027-01-15",
         "fps": [
           {
-            "fId": "PKXPVG20270115MU5186_PVGWUH20270115MU2524",
+            "fId": "PKXSHA20270115MU5138_SHAWUH20270115MU2506",
             "it": 1,
             "icat": false,
             "dat": "",
             "aat": "T3",
-            "dt": "2027-01-15 07:25",
-            "at": "2027-01-15 14:15",
-            "dst": "07:25",
-            "ast": "14:15",
-            "td": "6h50m",
+            "dt": "2027-01-15 07:20",
+            "at": "2027-01-15 13:00",
+            "dst": "07:20",
+            "ast": "13:00",
+            "td": "5h40m",
             "dasn": "北京大兴",
             "aasn": "天河",
             "sc": "上海",
-            "sd": "2h30m",
+            "sd": "1h55m",
             "tac": "",
             "tfn": "",
             "tasn": "",
@@ -19260,29 +19301,29 @@
             "fprt": 1,
             "ss": [
               {
-                "fn": "MU5186",
+                "fn": "MU5138",
                 "dac": "PKX",
-                "aac": "PVG",
+                "aac": "SHA",
                 "isf": "False",
                 "dat": "",
-                "aat": "T1",
-                "dt": "2027-01-15 07:25",
-                "at": "2027-01-15 09:45",
-                "td": "2小时20分钟",
+                "aat": "T2",
+                "dt": "2027-01-15 07:20",
+                "at": "2027-01-15 09:15",
+                "td": "1小时55分钟",
                 "ac": "MU",
                 "asn": "东航",
                 "amn": "空客332(宽)"
               },
               {
-                "fn": "MU2524",
-                "dac": "PVG",
+                "fn": "MU2506",
+                "dac": "SHA",
                 "aac": "WUH",
                 "isf": "False",
-                "dat": "T1",
+                "dat": "T2",
                 "aat": "T3",
-                "dt": "2027-01-15 12:15",
-                "at": "2027-01-15 14:15",
-                "td": "2小时0分钟",
+                "dt": "2027-01-15 11:10",
+                "at": "2027-01-15 13:00",
+                "td": "1小时50分钟",
                 "ac": "MU",
                 "asn": "东航",
                 "amn": "波音738(窄)"
@@ -19343,23 +19384,17 @@
               {
                 "lpt": 11,
                 "ccid": 1,
-                "atp": 681,
+                "atp": 825,
                 "not": "2",
                 "tda": 0,
                 "tags": [
-                  "LmziLxWwtmRGZ1waBlEswqIgBrR5S0gGLFQrXFCOgU4PV8ziwEporJpajGy1j7lE3zdmLdyjyzSaShcJp3hO1GfdnzZzrRiEl1nlxzJEvyXtacEDTT7z1rMZUIgnSlFnZh2G98pya2BGNOeFIeEXvkH2",
-                  "vy9xfxSdHmgAjqF1YqCTCSCq3etqXqngnxZ69ljFyrkBI7njEI15eGuCchwHVn40GNbqnyZ6NourrTdNVc5yzw3FcC1nch9FFg6fG0yfAUmuXPBSyU9We1AymaKhaPTDbKh7ogq9hpJOL8HhI16F440"
+                  "b6ff1oJT0XXbSnaNnA3jXGUy5tzT1xLSvT3XWyUnIzoTC8u7XRogOHESfZjjp2RMH2CoGlKRjstdFUOLDnzB4gOHUF5XWaMLGPvJgXFe0Xa96MCuCyOko1EdKLW7faYsyzbl2M2Bzy1xQHSjKHVgqA1",
+                  "RHzX7xLUjx6050bpAGKpVDpPZSUzTl4EPLHcb8MfHyx2MymYMJ7r2PSDbHJOIizb1cXzmdomfWeqSkCVBiQrJAJf1ymXmWS6ngDtEPiXqEb65V4ZaIGNQ8TMp0nBIgbvbg9mxtS9uE2610bt6hpDjC5"
                 ],
                 "pts": [
                   {
                     "tt": 2,
                     "td": "经济舱"
-                  }
-                ],
-                "mts": [
-                  {
-                    "tt": 11,
-                    "td": "可优惠约¥15"
                   }
                 ],
                 "rts": [
@@ -19402,15 +19437,8 @@
                     "cn": -1
                   }
                 ],
-                "sp": 666,
-                "dps": {
-                  "mdp": 666,
-                  "bdp": 681,
-                  "datpd": 0,
-                  "iap": false
-                },
-                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":681,\"dfp\":610,\"cdp\":666,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
-                "pa": 15,
+                "sp": 825,
+                "pa": 0,
                 "$fwbqRawsLenForMulti": 8,
                 "fwbqRaws": "第1程：免费上网",
                 "fwbqs": [
@@ -19421,16 +19449,10 @@
                 ],
                 "noLabelBg": true,
                 "$showTransferRts": "中转低价推荐",
-                "$mts5": null,
-                "$mtsN5": [
-                  {
-                    "tt": 11,
-                    "td": "可优惠约¥15"
-                  }
-                ],
+                "$mtsN5": [],
                 "$showHxj": {
                   "showInMts": false,
-                  "showPrice": 681
+                  "showPrice": 0
                 },
                 "$ptStyle": "pt24",
                 "$showFwbqsInMulti": true,
@@ -19442,12 +19464,12 @@
               {
                 "lpt": 2,
                 "ccid": 2,
-                "atp": 2707,
-                "not": "2",
+                "atp": 2571,
+                "not": "4",
                 "tda": 0,
                 "tags": [
-                  "1Uz9u8U0Dql16hXY4qQ3AunezIY1doRlLE4PyN1L4eJuSHQzethH0fFVYcslu1h3S4gyhCF9LlNgn3Fmy8xMC5KRmqfrPP5gMc5YyI025zZtwZghhwo1DEJuMU3wLzwEGnQ8oc5cGrygLSNzhz1ZfsG0",
-                  "LurnKkQygZLGpYEy5Vpnsm6KUkvJF55zado3j6grN5cL7MA5NosZcYuDcQTnoIz6WitSfQuUgaHltWzwVKAdvLUzYn9ROkYlMzTuLvbe24pUeInvc71qJYd5KcRgLNL7AIds7A0kjwHckyhBjnfqAo7"
+                  "1Uz9u8U0Dql16hXY4qQ3AxIiM4CDjhaDBLS1T6tilFZmzUhomhZkDKZjAwd3zYjTN0mzdiXAb92rQpILbEaTv8ltBFWLOyiRduI7JyBBgLpdZxe8liFyC9QKMcUvFMMtJ6hOxni7LiKTL8ly8qtQvxC",
+                  "5izqQnpk2wd221ziu6WTBBwXbceL4Te9cZ6thiLDhlbkiNGXc4netkagLu8ThO7VOzuxT0qTVuhNqlx2Al25YrA4zD4gZj6T6QCpyo2GOmKeIgpVzzlqbWczHag4JGsR8Dqu4J80ydCwRBeyLqYduZv"
                 ],
                 "pts": [
                   {
@@ -19489,7 +19511,7 @@
                     "cn": -1
                   }
                 ],
-                "sp": 2707,
+                "sp": 2571,
                 "pa": 0,
                 "rts": [],
                 "$fwbqRawsLenForMulti": 8,
@@ -19523,6 +19545,12 @@
                 "fcs": [
                   "2"
                 ]
+              },
+              {
+                "ft": 3,
+                "fcs": [
+                  "3"
+                ]
               }
             ],
             "mt": 2,
@@ -19535,11 +19563,276 @@
             "$dasn": "北京大兴",
             "$aasn": "天河",
             "$isShowHigh": true,
-            "$td": "6时50分",
-            "$sd": "2时30分",
+            "$td": "5时40分",
+            "$sd": "1时55分",
             "$arrowText": "中转",
             "$crossDayText": "",
-            "timespanNumber": 410,
+            "timespanNumber": 340,
+            "is_high": false
+          },
+          {
+            "fId": "PKXXNN20270115MU6106_XNNWUH20270116CA8284",
+            "it": 1,
+            "icat": false,
+            "dat": "",
+            "aat": "T3",
+            "dt": "2027-01-15 22:40",
+            "at": "2027-01-16 21:00",
+            "ad": "1",
+            "dst": "22:40",
+            "ast": "21:00",
+            "td": "22h20m",
+            "dasn": "北京大兴",
+            "aasn": "天河",
+            "sc": "西宁",
+            "sd": "17h55m",
+            "tac": "",
+            "tfn": "",
+            "tasn": "",
+            "rt": 0,
+            "score": "0.00",
+            "fprt": 1,
+            "ss": [
+              {
+                "fn": "MU6106",
+                "dac": "PKX",
+                "aac": "XNN",
+                "isf": "False",
+                "dat": "",
+                "aat": "T3",
+                "dt": "2027-01-15 22:40",
+                "at": "2027-01-16 00:55",
+                "td": "2小时15分钟",
+                "ac": "MU",
+                "asn": "东航",
+                "amn": "空客320(窄)"
+              },
+              {
+                "fn": "CA8284",
+                "dac": "XNN",
+                "aac": "WUH",
+                "isf": "False",
+                "dat": "T3",
+                "aat": "T3",
+                "dt": "2027-01-16 18:50",
+                "at": "2027-01-16 21:00",
+                "td": "2小时10分钟",
+                "ac": "CA",
+                "asn": "国航",
+                "amn": "空客320(中)"
+              }
+            ],
+            "fs": [
+              {
+                "ft": 1,
+                "fcs": [
+                  "7"
+                ]
+              },
+              {
+                "ft": 2,
+                "fcs": [
+                  "MU",
+                  "CA"
+                ]
+              },
+              {
+                "ft": 3,
+                "fcs": [
+                  "1"
+                ]
+              },
+              {
+                "ft": 4,
+                "fcs": [
+                  "PKX"
+                ]
+              },
+              {
+                "ft": 5,
+                "fcs": [
+                  "WUH"
+                ]
+              },
+              {
+                "ft": 6,
+                "fcs": [
+                  "西宁"
+                ]
+              },
+              {
+                "ft": 15,
+                "fcs": [
+                  "2"
+                ]
+              }
+            ],
+            "lps": [
+              {
+                "lpt": 11,
+                "ccid": 1,
+                "atp": 941,
+                "not": "7",
+                "tda": 0,
+                "tags": [
+                  "WZeRyDpGQ4XBCAyzxtB86yJ8eXldY7kyY5Jwzompj9tMiiQM5TA6qOul1OfYFp1Nc2PuhgH9qUsB4SFWGYT9ONE7V6nvKTZ5dSLyJOnm6WpQPACpgJadk9nq8LEw3V5KnuN0Lze6C5IiA87bAXp9n6D",
+                  "I3h9sAJ7wc9KARydZlDzbKOSmxXymq7QVT11hV1n88d42fopEKCh6SiyMuk4y2qzcwaRRJ26x4WLYZWOIRc1jiKnzd7MNKvzDS5QH2p5PC9JgpGpzZuoqfHa7UZaxyit4fnBF5zH1wc4Nw8qyJlLU7d3"
+                ],
+                "pts": [
+                  {
+                    "tt": 2,
+                    "td": "经济舱"
+                  }
+                ],
+                "mts": [
+                  {
+                    "tt": 11,
+                    "td": "可优惠约¥15"
+                  }
+                ],
+                "fs": [
+                  {
+                    "ft": 7,
+                    "fcs": [
+                      "3",
+                      "4",
+                      "6",
+                      "7",
+                      "11"
+                    ]
+                  }
+                ],
+                "ofl": 0,
+                "tht": 0,
+                "fcd": false,
+                "dup": false,
+                "brs": [
+                  {
+                    "bpt": 0,
+                    "al": 20,
+                    "cn": -1
+                  },
+                  {
+                    "bpt": 0,
+                    "al": 20,
+                    "cn": -1
+                  }
+                ],
+                "sp": 926,
+                "dps": {
+                  "mdp": 926,
+                  "bdp": 941,
+                  "datpd": 0,
+                  "iap": false
+                },
+                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":941,\"dfp\":610,\"cdp\":926,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
+                "pa": 15,
+                "rts": [],
+                "$fwbqRawsLenForMulti": 0,
+                "fwbqRaws": "",
+                "fwbqs": [],
+                "$showTransferRts": "",
+                "$mts5": null,
+                "$mtsN5": [
+                  {
+                    "tt": 11,
+                    "td": "可优惠约¥15"
+                  }
+                ],
+                "$showHxj": {
+                  "showInMts": false,
+                  "showPrice": 941
+                },
+                "$ptStyle": "pt24",
+                "$showFwbqsInMulti": false,
+                "$tcTip": {
+                  "c1": "中转专享",
+                  "c2": "航司中转，享联程服务"
+                }
+              },
+              {
+                "lpt": 2,
+                "ccid": 2,
+                "atp": 2235,
+                "not": "2",
+                "tda": 0,
+                "tags": [
+                  "2hkdrfVsPG384wgi0V2xQ53KIDyxMFv75NW0t275cb97EHBYnMRZwNnL7NVzGMl3RrwmGzBoCWI4fLHMPymdtaY6qb7KxKkyseJ3U6m7PasyozCzuqwCyhH9Eqe5bLDyUsoqOIuHUzryCxU9tMGOA7o0",
+                  "RSLU9MmoCWzGbHy8lLsg8VwvVcUbOtvqSurpjIICbNt7ot9S6cOwdRzJSFVQ8VK7cJtcCjSWrMxk4rARweMY6ZMxzZUlU7duRUzpbEEXsNB3F2nZ0jRssfl8AZIdOislxsTY2xGjJUmDJloAOPq6Z61"
+                ],
+                "pts": [
+                  {
+                    "tt": 2,
+                    "td": "公务舱"
+                  }
+                ],
+                "fs": [
+                  {
+                    "ft": 7,
+                    "fcs": [
+                      "3",
+                      "4",
+                      "6",
+                      "7",
+                      "11"
+                    ]
+                  }
+                ],
+                "ofl": 0,
+                "tht": 0,
+                "fcd": false,
+                "dup": false,
+                "brs": [
+                  {
+                    "bpt": 0,
+                    "al": 30,
+                    "cn": -1
+                  },
+                  {
+                    "bpt": 0,
+                    "al": 30,
+                    "cn": -1
+                  }
+                ],
+                "sp": 2235,
+                "pa": 0,
+                "rts": [],
+                "$fwbqRawsLenForMulti": 0,
+                "fwbqRaws": "",
+                "fwbqs": [],
+                "$showTransferRts": "",
+                "$mtsN5": [],
+                "$showHxj": {
+                  "showInMts": false,
+                  "showPrice": 0
+                },
+                "$ptStyle": "pt24",
+                "$showFwbqsInMulti": false,
+                "$tcTip": {
+                  "c1": "中转专享",
+                  "c2": "航司中转，享联程服务"
+                }
+              }
+            ],
+            "fcd": false,
+            "dup": false,
+            "rs": "TransitTravel",
+            "cfis": [],
+            "mt": 1,
+            "bff_sort": 1,
+            "oIdx": 1,
+            "$flightType": "IL",
+            "$checkKey": "1_1",
+            "$crossDateString": "1月16日",
+            "$crossDayWeek": "周六",
+            "$dasn": "北京大兴",
+            "$aasn": "天河",
+            "$isShowHigh": false,
+            "$td": "22时20分",
+            "$sd": "17时55分",
+            "$arrowText": "中转",
+            "$crossDayText": "1月16日 周六",
+            "timespanNumber": 1340,
             "is_high": false
           },
           {
@@ -19654,12 +19947,12 @@
               {
                 "lpt": 11,
                 "ccid": 1,
-                "atp": 882,
-                "not": "4",
+                "atp": 888,
+                "not": "A",
                 "tda": 0,
                 "tags": [
-                  "5KykOd993vPX2PbWOhL79fPpjrg85McPXkl1gWBwWdoHmpugLBc0nnaN2vU4xkLSAueFdvfNNQ1vuZziOuuRUGObCT2BOqHwvVQFmoXXG5SLPya6qPR0YQZyPrdJQjFUbqE49K5RtIvNscKdpoJHU5",
-                  "vy9xfxSdHmgAjqF1YqCTCSCq3etqXqngnxZ69ljFyrkBI7njEI15eGuCchwHVn40GNbqnyZ6NourrTdNVc5yzw3FcC1nch9FFg6fG0yfAUmuXPBSyU9We1AymaKhaPTDbKh7ogq9hpJOL8HhI16F440"
+                  "a83Iw6SeuN5n2EWfvyPjRi9AHZyoo1xkLOgHGIf3PG477dgIgYc84rWGeSTNwTTdmZq57TAefbzEATkGyZ80sxalSlvDbgGmRgQEc9sBi63OqXO71DyQSeaHks96zu5zNJr6AqNHCzS0U42C4iBBL75",
+                  "mdgnj0w6fzUAKijJsAP5ZnNn4CxpxvyGvmpFXCa5yPNUZk6JC7NnzqGxrbWBgMroypRpnV5ZQzn2DfEOj1ol4dA9wp8rm5zjvGzQvcElWum7pr63oSfaRciL2W4WwFYLBP6NBvm1scIibxPlUn4zlV8"
                 ],
                 "pts": [
                   {
@@ -19695,7 +19988,7 @@
                     "cn": -1
                   }
                 ],
-                "sp": 882,
+                "sp": 888,
                 "pa": 0,
                 "rts": [],
                 "$fwbqRawsLenForMulti": 0,
@@ -19721,8 +20014,8 @@
                 "not": "2",
                 "tda": 0,
                 "tags": [
-                  "YfUQQBvzI84NJnKI8IAgYgyAPshTgrzLFsN9ZADuDOZzErxH2FlOIrnyMd41Rry7tmiPnfw2mzKDo2xgMVAozjMeBE8K2EKEvmZsLu9QYQwZnx5Ggru3xT7tysNzdePEMmfP3sZMVy6OKGAqCDpkU5d1",
-                  "LurnKkQygZLGpYEy5Vpnsm6KUkvJF55zado3j6grN5cL7MA5NosZcYuDcQTnoIz6WitSfQuUgaHltWzwVKAdvLUzYn9ROkYlMzTuLvbe24pUeInvc71qJYd5KcRgLNL7AIds7A0kjwHckyhBjnfqAo7"
+                  "YfUQQBvzI84NJnKI8IAgYgedWUx6UmwCJdlU3nnmHDX5y1AkofGfHg3etvwrsRGYCHp1QbatpZEGJzJGx1Kz8nDZS4UJXWKoYi6lXoXxoiGE3mV5lRKxDW3XZJWuhuU29JnHksrvXOnGrhxOz6oRVj0",
+                  "LurnKkQygZLGpYEy5VpnsmzeRAyeN6LVQCBNsXwhFcJ3FXw1XwT6MiZT5zpc3N4OKxpPgq4jtQTyrequRq5aGNTnjURw3J9KALcGIJYGtDc9dNJfPb41yNIGLEzSUGjm9LWGEKmj6q5JNZJdwD95tg7"
                 ],
                 "pts": [
                   {
@@ -19790,10 +20083,10 @@
               }
             ],
             "mt": 2,
-            "bff_sort": 1,
-            "oIdx": 1,
+            "bff_sort": 2,
+            "oIdx": 2,
             "$flightType": "IL",
-            "$checkKey": "1_1",
+            "$checkKey": "1_2",
             "$crossDateString": "",
             "$crossDayWeek": "",
             "$dasn": "首都",
@@ -19807,17 +20100,288 @@
             "is_high": false
           },
           {
-            "fId": "PKXSHA20270115MU5168_SHAWUH20270115MU2554",
+            "fId": "PEKSHA20270115MU5104_SHAWUH20270115MU2554",
             "it": 1,
             "icat": false,
-            "dat": "",
+            "dat": "T2",
             "aat": "T3",
-            "dt": "2027-01-15 08:05",
+            "dt": "2027-01-15 09:00",
             "at": "2027-01-15 14:40",
-            "dst": "08:05",
+            "dst": "09:00",
             "ast": "14:40",
-            "td": "6h35m",
-            "dasn": "北京大兴",
+            "td": "5h40m",
+            "dasn": "首都",
+            "aasn": "天河",
+            "sc": "上海",
+            "sd": "1h35m",
+            "tac": "",
+            "tfn": "",
+            "tasn": "",
+            "rt": 0,
+            "score": "0.00",
+            "fprt": 1,
+            "ss": [
+              {
+                "fn": "MU5104",
+                "dac": "PEK",
+                "aac": "SHA",
+                "isf": "False",
+                "dat": "T2",
+                "aat": "T2",
+                "dt": "2027-01-15 09:00",
+                "at": "2027-01-15 11:00",
+                "td": "2小时0分钟",
+                "ac": "MU",
+                "asn": "东航",
+                "amn": "空客321(窄)"
+              },
+              {
+                "fn": "MU2554",
+                "dac": "SHA",
+                "aac": "WUH",
+                "isf": "False",
+                "dat": "T2",
+                "aat": "T3",
+                "dt": "2027-01-15 12:35",
+                "at": "2027-01-15 14:40",
+                "td": "2小时5分钟",
+                "ac": "MU",
+                "asn": "东航",
+                "amn": "波音738(窄)"
+              }
+            ],
+            "fs": [
+              {
+                "ft": 1,
+                "fcs": [
+                  "3",
+                  "2"
+                ]
+              },
+              {
+                "ft": 2,
+                "fcs": [
+                  "MU",
+                  "MU"
+                ]
+              },
+              {
+                "ft": 3,
+                "fcs": [
+                  "1"
+                ]
+              },
+              {
+                "ft": 4,
+                "fcs": [
+                  "PEK"
+                ]
+              },
+              {
+                "ft": 5,
+                "fcs": [
+                  "WUH"
+                ]
+              },
+              {
+                "ft": 6,
+                "fcs": [
+                  "上海"
+                ]
+              },
+              {
+                "ft": 8,
+                "fcs": [
+                  "3"
+                ]
+              },
+              {
+                "ft": 15,
+                "fcs": [
+                  "2"
+                ]
+              },
+              {
+                "ft": 16,
+                "fcs": [
+                  "1"
+                ]
+              }
+            ],
+            "lps": [
+              {
+                "lpt": 11,
+                "ccid": 1,
+                "atp": 1052,
+                "not": "4",
+                "tda": 0,
+                "tags": [
+                  "opBBNf6rdRu3TprE27O5cCvxKcpYfqBwzjwpAqLPVBzQF7675LsXjX7Yyojlkunetctls4cYcLZwalL75JCPAX3nXWxDfVkP7Bso0TjW4vjXQ1Zk1sKadYcK5iyTwzNkTIjzOA6xbOkA4015yrEkMX0",
+                  "eymHg0Qz2zGqYMq71vHMwjyeJjbp3w2OpSfh7NOnTH7liNFYyPhvQqfXZyqa8aP3jzLRyyYED5nmH1Qn4zC5CW712RQ8Lc1jyjULp9vKm46LBsf43M4ubFRXzo0nfbhTuEbZyJ0dztZl1FGeyUL9yPsB"
+                ],
+                "pts": [
+                  {
+                    "tt": 2,
+                    "td": "经济舱"
+                  }
+                ],
+                "fs": [
+                  {
+                    "ft": 7,
+                    "fcs": [
+                      "3",
+                      "4",
+                      "6",
+                      "7",
+                      "11"
+                    ]
+                  }
+                ],
+                "ofl": 0,
+                "tht": 0,
+                "fcd": false,
+                "dup": false,
+                "brs": [
+                  {
+                    "bpt": 0,
+                    "al": 20,
+                    "cn": -1
+                  },
+                  {
+                    "bpt": 0,
+                    "al": 20,
+                    "cn": -1
+                  }
+                ],
+                "sp": 1052,
+                "pa": 0,
+                "rts": [],
+                "$fwbqRawsLenForMulti": 0,
+                "fwbqRaws": "",
+                "fwbqs": [],
+                "$showTransferRts": "",
+                "$mtsN5": [],
+                "$showHxj": {
+                  "showInMts": false,
+                  "showPrice": 0
+                },
+                "$ptStyle": "pt24",
+                "$showFwbqsInMulti": false,
+                "$tcTip": {
+                  "c1": "中转专享",
+                  "c2": "航司中转，享联程服务"
+                }
+              },
+              {
+                "lpt": 2,
+                "ccid": 2,
+                "atp": 4296,
+                "not": "4",
+                "tda": 0,
+                "tags": [
+                  "v8BcstyhrvEHMhLOaqhNVNjZJcTCGlcjITEifjF0XqJaGZO6J38iFCKoLgdrZga4lJLFDCUhrkbiyzlzygjY7amkVPpXvEsIYH6y21DHmyhUdxIkoG4kKP857VnqWyMm8iubkTC5HaamjUfR12axfi3",
+                  "5izqQnpk2wd221ziu6WTBBwXbceL4Te9cZ6thiLDhlbkiNGXc4netkagLu8ThO7VHYo2Qi73UostLgijaGMrGWUhZAercPhJTNtK2hacIBl9oc2j7dNwnOGgF2m5JsvEf2ipT3QkaQ0UwxRUpoIXx6"
+                ],
+                "pts": [
+                  {
+                    "tt": 2,
+                    "td": "公务舱"
+                  }
+                ],
+                "fs": [
+                  {
+                    "ft": 7,
+                    "fcs": [
+                      "3",
+                      "4",
+                      "6",
+                      "7",
+                      "11"
+                    ]
+                  }
+                ],
+                "ofl": 0,
+                "tht": 0,
+                "fcd": false,
+                "dup": false,
+                "brs": [
+                  {
+                    "bpt": 0,
+                    "al": 30,
+                    "cn": -1
+                  },
+                  {
+                    "bpt": 0,
+                    "al": 30,
+                    "cn": -1
+                  }
+                ],
+                "sp": 4296,
+                "pa": 0,
+                "rts": [],
+                "$fwbqRawsLenForMulti": 0,
+                "fwbqRaws": "",
+                "fwbqs": [],
+                "$showTransferRts": "",
+                "$mtsN5": [],
+                "$showHxj": {
+                  "showInMts": false,
+                  "showPrice": 0
+                },
+                "$ptStyle": "pt24",
+                "$showFwbqsInMulti": false,
+                "$tcTip": {
+                  "c1": "中转专享",
+                  "c2": "航司中转，享联程服务"
+                }
+              }
+            ],
+            "fcd": false,
+            "dup": false,
+            "rs": "TransitTravel",
+            "cfis": [
+              {
+                "ft": 2,
+                "fcs": [
+                  "2"
+                ]
+              },
+              {
+                "ft": 3,
+                "fcs": [
+                  "3"
+                ]
+              }
+            ],
+            "mt": 2,
+            "bff_sort": 3,
+            "oIdx": 3,
+            "$flightType": "IL",
+            "$checkKey": "1_3",
+            "$crossDateString": "",
+            "$crossDayWeek": "",
+            "$dasn": "首都",
+            "$aasn": "天河",
+            "$isShowHigh": true,
+            "$td": "5时40分",
+            "$sd": "1时35分",
+            "$arrowText": "中转",
+            "$crossDayText": "",
+            "timespanNumber": 340,
+            "is_high": false
+          },
+          {
+            "fId": "PEKSHA20270115MU5102_SHAWUH20270115MU2554",
+            "it": 1,
+            "icat": false,
+            "dat": "T2",
+            "aat": "T3",
+            "dt": "2027-01-15 08:00",
+            "at": "2027-01-15 14:40",
+            "dst": "08:00",
+            "ast": "14:40",
+            "td": "6h40m",
+            "dasn": "首都",
             "aasn": "天河",
             "sc": "上海",
             "sd": "2h20m",
@@ -19829,18 +20393,18 @@
             "fprt": 1,
             "ss": [
               {
-                "fn": "MU5168",
-                "dac": "PKX",
+                "fn": "MU5102",
+                "dac": "PEK",
                 "aac": "SHA",
                 "isf": "False",
-                "dat": "",
+                "dat": "T2",
                 "aat": "T2",
-                "dt": "2027-01-15 08:05",
+                "dt": "2027-01-15 08:00",
                 "at": "2027-01-15 10:15",
-                "td": "2小时10分钟",
+                "td": "2小时15分钟",
                 "ac": "MU",
                 "asn": "东航",
-                "amn": "机型326"
+                "amn": "空客332(宽)"
               },
               {
                 "fn": "MU2554",
@@ -19880,7 +20444,7 @@
               {
                 "ft": 4,
                 "fcs": [
-                  "PKX"
+                  "PEK"
                 ]
               },
               {
@@ -19902,12 +20466,6 @@
                 ]
               },
               {
-                "ft": 15,
-                "fcs": [
-                  "2"
-                ]
-              },
-              {
                 "ft": 16,
                 "fcs": [
                   "1"
@@ -19918,17 +20476,23 @@
               {
                 "lpt": 11,
                 "ccid": 1,
-                "atp": 915,
+                "atp": 960,
                 "not": "4",
                 "tda": 0,
                 "tags": [
-                  "j4xHfEotxRy86uXdfjHp8UX8pp3EbVQZmjaYeVOyzogN7PUWbZq9aMw7fEHNjQMl7KKZCdiGMmdtirlnySYVHvsQseOcevu2xyWBFm0sjaSIg8eS3ntnbnL0nHU7aKosyUBOz1SwUDRz3JLNsrB0E55",
-                  "au9B4OhnyeBEDOilTFgGWy5vBipk0RdF3r1Ulym9I0AYPwTOEIy8l9aFjUDqlzjihFELDArZhziwKJ3UbWSfwyDJakKhudBSfpHmbAr97h1fvp8KkGGryanXByQlUNrtyc9Zy5xdtOMqSOqKz2Bv8A71"
+                  "a83Iw6SeuN5n2EWfvyPjRi9AHZyoo1xkLOgHGIf3PG4x1P4vfb6Jr5GNiXn6VzmfgU8aUDMjGqSCRwCmQMN39dMxhwVIsY8E0u4Si1czyE0JL1c9eLIc6xWK32c4r0ha6VBmFbtQUOKke1z58NlDVx1",
+                  "eymHg0Qz2zGqYMq71vHMwjyeJjbp3w2OpSfh7NOnTH7liNFYyPhvQqfXZyqa8aP3jzLRyyYED5nmH1Qn4zC5CW712RQ8Lc1jyjULp9vKm46LBsf43M4ubFRXzo0nfbhTuEbZyJ0dztZl1FGeyUL9yPsB"
                 ],
                 "pts": [
                   {
                     "tt": 2,
                     "td": "经济舱"
+                  }
+                ],
+                "qpst": [
+                  {
+                    "tt": 3,
+                    "td": "第1程：免费上网"
                   }
                 ],
                 "fs": [
@@ -19959,12 +20523,17 @@
                     "cn": -1
                   }
                 ],
-                "sp": 915,
+                "sp": 960,
                 "pa": 0,
                 "rts": [],
-                "$fwbqRawsLenForMulti": 0,
-                "fwbqRaws": "",
-                "fwbqs": [],
+                "$fwbqRawsLenForMulti": 8,
+                "fwbqRaws": "第1程：免费上网",
+                "fwbqs": [
+                  {
+                    "tt": 3,
+                    "td": "第1程：免费上网"
+                  }
+                ],
                 "$showTransferRts": "",
                 "$mtsN5": [],
                 "$showHxj": {
@@ -19972,7 +20541,7 @@
                   "showPrice": 0
                 },
                 "$ptStyle": "pt24",
-                "$showFwbqsInMulti": false,
+                "$showFwbqsInMulti": true,
                 "$tcTip": {
                   "c1": "中转专享",
                   "c2": "航司中转，享联程服务"
@@ -19981,17 +20550,23 @@
               {
                 "lpt": 2,
                 "ccid": 2,
-                "atp": 2786,
+                "atp": 4296,
                 "not": "4",
                 "tda": 0,
                 "tags": [
-                  "P0grGHq6zzoytuQceWZzVJQDowJIYd9ghTOJqSNBXZKybNAx4Xzi4uzxBZjmUJxaHzznZ5yaRl795HVkCamw1imE0hR4DScBzp2QFAk5S50fiuEBTiZeo6iF1T7Ys16J1GAzz8bO30IRbiGDa9anSH70",
-                  "5izqQnpk2wd221ziu6WTBA4PJAZRSXzYlNBq1quiJDulj0TS55StE5Dkruk2cbWL6xzAeSyc4KzgLN7LC7ISq2kXSrsZyoNeIzwr4Z4agEozh1ok4jVzmj34tm6yV3BVEuWqvzNIXKvBDJbXSzhBOWv0"
+                  "v8BcstyhrvEHMhLOaqhNVNjZJcTCGlcjITEifjF0XqJaGZO6J38iFCKoLgdrZga4pbiL539qsFLupp2A392yK0weOxCvj0ctWgkkJ5sMnYFyn27vLCOUETjyu3yzpRc7nbOr1GVV3SrTPIzPbUEyAA8",
+                  "5izqQnpk2wd221ziu6WTBBwXbceL4Te9cZ6thiLDhlbkiNGXc4netkagLu8ThO7VHYo2Qi73UostLgijaGMrGWUhZAercPhJTNtK2hacIBl9oc2j7dNwnOGgF2m5JsvEf2ipT3QkaQ0UwxRUpoIXx6"
                 ],
                 "pts": [
                   {
                     "tt": 2,
                     "td": "公务舱"
+                  }
+                ],
+                "qpst": [
+                  {
+                    "tt": 3,
+                    "td": "第1程：免费上网"
                   }
                 ],
                 "fs": [
@@ -20022,12 +20597,17 @@
                     "cn": -1
                   }
                 ],
-                "sp": 2786,
+                "sp": 4296,
                 "pa": 0,
                 "rts": [],
-                "$fwbqRawsLenForMulti": 0,
-                "fwbqRaws": "",
-                "fwbqs": [],
+                "$fwbqRawsLenForMulti": 8,
+                "fwbqRaws": "第1程：免费上网",
+                "fwbqs": [
+                  {
+                    "tt": 3,
+                    "td": "第1程：免费上网"
+                  }
+                ],
                 "$showTransferRts": "",
                 "$mtsN5": [],
                 "$showHxj": {
@@ -20035,7 +20615,7 @@
                   "showPrice": 0
                 },
                 "$ptStyle": "pt24",
-                "$showFwbqsInMulti": false,
+                "$showFwbqsInMulti": true,
                 "$tcTip": {
                   "c1": "中转专享",
                   "c2": "航司中转，享联程服务"
@@ -20054,285 +20634,20 @@
               }
             ],
             "mt": 2,
-            "bff_sort": 2,
-            "oIdx": 2,
+            "bff_sort": 4,
+            "oIdx": 4,
             "$flightType": "IL",
-            "$checkKey": "1_2",
+            "$checkKey": "1_4",
             "$crossDateString": "",
             "$crossDayWeek": "",
-            "$dasn": "北京大兴",
+            "$dasn": "首都",
             "$aasn": "天河",
             "$isShowHigh": true,
-            "$td": "6时35分",
+            "$td": "6时40分",
             "$sd": "2时20分",
             "$arrowText": "中转",
             "$crossDayText": "",
-            "timespanNumber": 395,
-            "is_high": false
-          },
-          {
-            "fId": "PKXXNN20270115MU6106_XNNWUH20270116CA8284",
-            "it": 1,
-            "icat": false,
-            "dat": "",
-            "aat": "T3",
-            "dt": "2027-01-15 22:40",
-            "at": "2027-01-16 21:00",
-            "ad": "1",
-            "dst": "22:40",
-            "ast": "21:00",
-            "td": "22h20m",
-            "dasn": "北京大兴",
-            "aasn": "天河",
-            "sc": "西宁",
-            "sd": "17h55m",
-            "tac": "",
-            "tfn": "",
-            "tasn": "",
-            "rt": 0,
-            "score": "0.00",
-            "fprt": 1,
-            "ss": [
-              {
-                "fn": "MU6106",
-                "dac": "PKX",
-                "aac": "XNN",
-                "isf": "False",
-                "dat": "",
-                "aat": "T3",
-                "dt": "2027-01-15 22:40",
-                "at": "2027-01-16 00:55",
-                "td": "2小时15分钟",
-                "ac": "MU",
-                "asn": "东航",
-                "amn": "空客320(窄)"
-              },
-              {
-                "fn": "CA8284",
-                "dac": "XNN",
-                "aac": "WUH",
-                "isf": "False",
-                "dat": "T3",
-                "aat": "T3",
-                "dt": "2027-01-16 18:50",
-                "at": "2027-01-16 21:00",
-                "td": "2小时10分钟",
-                "ac": "CA",
-                "asn": "国航",
-                "amn": "空客320(中)"
-              }
-            ],
-            "fs": [
-              {
-                "ft": 1,
-                "fcs": [
-                  "7"
-                ]
-              },
-              {
-                "ft": 2,
-                "fcs": [
-                  "MU",
-                  "CA"
-                ]
-              },
-              {
-                "ft": 3,
-                "fcs": [
-                  "1"
-                ]
-              },
-              {
-                "ft": 4,
-                "fcs": [
-                  "PKX"
-                ]
-              },
-              {
-                "ft": 5,
-                "fcs": [
-                  "WUH"
-                ]
-              },
-              {
-                "ft": 6,
-                "fcs": [
-                  "西宁"
-                ]
-              },
-              {
-                "ft": 15,
-                "fcs": [
-                  "2"
-                ]
-              }
-            ],
-            "lps": [
-              {
-                "lpt": 11,
-                "ccid": 1,
-                "atp": 936,
-                "not": "A",
-                "tda": 0,
-                "tags": [
-                  "Bxba9QdjaPaCr3IrTKJSNar29XLf8eNf9L7EYYc3qLSYVZzoolzXxOYUwqjoUU134lnSfGmK4a8YsDWmA0evbdFMFBj413UxyPTSwfO5gVT3gDSBFYbauz37zxTtpaebPg214yl0JZIqyxi7brhtc37",
-                  "MOORHgs9go805CpsVkCKC9yV1Pj88gLNMfAyhRS3D9dhQCXOQ8bXyEqXOrLB8fUYB2Tvtfp0WMjE2ACgYUJHs3XQMYb7yt4Rj9Doir9Y24il2xfW4ksJMzTT9gW0WDd1WWdvGGtXp5b7Bnpkdz7O0a0"
-                ],
-                "pts": [
-                  {
-                    "tt": 2,
-                    "td": "经济舱"
-                  }
-                ],
-                "mts": [
-                  {
-                    "tt": 11,
-                    "td": "可优惠约¥15"
-                  }
-                ],
-                "fs": [
-                  {
-                    "ft": 7,
-                    "fcs": [
-                      "3",
-                      "4",
-                      "6",
-                      "7",
-                      "11"
-                    ]
-                  }
-                ],
-                "ofl": 0,
-                "tht": 0,
-                "fcd": false,
-                "dup": false,
-                "brs": [
-                  {
-                    "bpt": 0,
-                    "al": 20,
-                    "cn": -1
-                  },
-                  {
-                    "bpt": 0,
-                    "al": 20,
-                    "cn": -1
-                  }
-                ],
-                "sp": 921,
-                "dps": {
-                  "mdp": 921,
-                  "bdp": 936,
-                  "datpd": 0,
-                  "iap": false
-                },
-                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":936,\"dfp\":610,\"cdp\":921,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
-                "pa": 15,
-                "rts": [],
-                "$fwbqRawsLenForMulti": 0,
-                "fwbqRaws": "",
-                "fwbqs": [],
-                "$showTransferRts": "",
-                "$mts5": null,
-                "$mtsN5": [
-                  {
-                    "tt": 11,
-                    "td": "可优惠约¥15"
-                  }
-                ],
-                "$showHxj": {
-                  "showInMts": false,
-                  "showPrice": 936
-                },
-                "$ptStyle": "pt24",
-                "$showFwbqsInMulti": false,
-                "$tcTip": {
-                  "c1": "中转专享",
-                  "c2": "航司中转，享联程服务"
-                }
-              },
-              {
-                "lpt": 2,
-                "ccid": 2,
-                "atp": 2235,
-                "not": "2",
-                "tda": 0,
-                "tags": [
-                  "2hkdrfVsPG384wgi0V2xQ9Xt9ThVmRklOQTyhfi0ovBXV7r8zSDuQYaOPZiHzhrJPeDTCMaks1zhZje5a3o28yB8LLIFtuFIJPPsc0B0KPqNwvMWqNwpS8Z59iuxRPkHox5foSjR9yNzyFihbikr6F0",
-                  "RSLU9MmoCWzGbHy8lLsg8Viy75pPwK8rECNcHcNE2KLdOpnj1CyU1zWJ6ObMT9cFdyfeLtzOAT7GAbLMcRvRioHp53B6OA7dCqWyJEzNhLOtHi0lyNFFVBydBswiVwevcAY40rPoqypFnzzceSWinYeF"
-                ],
-                "pts": [
-                  {
-                    "tt": 2,
-                    "td": "公务舱"
-                  }
-                ],
-                "fs": [
-                  {
-                    "ft": 7,
-                    "fcs": [
-                      "3",
-                      "4",
-                      "6",
-                      "7",
-                      "11"
-                    ]
-                  }
-                ],
-                "ofl": 0,
-                "tht": 0,
-                "fcd": false,
-                "dup": false,
-                "brs": [
-                  {
-                    "bpt": 0,
-                    "al": 30,
-                    "cn": -1
-                  },
-                  {
-                    "bpt": 0,
-                    "al": 30,
-                    "cn": -1
-                  }
-                ],
-                "sp": 2235,
-                "pa": 0,
-                "rts": [],
-                "$fwbqRawsLenForMulti": 0,
-                "fwbqRaws": "",
-                "fwbqs": [],
-                "$showTransferRts": "",
-                "$mtsN5": [],
-                "$showHxj": {
-                  "showInMts": false,
-                  "showPrice": 0
-                },
-                "$ptStyle": "pt24",
-                "$showFwbqsInMulti": false,
-                "$tcTip": {
-                  "c1": "中转专享",
-                  "c2": "航司中转，享联程服务"
-                }
-              }
-            ],
-            "fcd": false,
-            "dup": false,
-            "rs": "TransitTravel",
-            "cfis": [],
-            "mt": 1,
-            "bff_sort": 3,
-            "oIdx": 3,
-            "$flightType": "IL",
-            "$checkKey": "1_3",
-            "$crossDateString": "1月16日",
-            "$crossDayWeek": "周六",
-            "$dasn": "北京大兴",
-            "$aasn": "天河",
-            "$isShowHigh": false,
-            "$td": "22时20分",
-            "$sd": "17时55分",
-            "$arrowText": "中转",
-            "$crossDayText": "1月16日 周六",
-            "timespanNumber": 1340,
+            "timespanNumber": 400,
             "is_high": false
           },
           {
@@ -20447,12 +20762,12 @@
               {
                 "lpt": 11,
                 "ccid": 1,
-                "atp": 1014,
-                "not": "3",
+                "atp": 994,
+                "not": "A",
                 "tda": 0,
                 "tags": [
-                  "eyFy5wSzvr7b56vGhbuzasz7yzKV7EgThFrmGe5oeygXSylvArhKJMfcZpOtBBtRvLfyBkGqGn2vGSHYYoacHhVNEigNGnAkTSQg8imQQhaDHsSkdwJiCymn2HDZ1EtoXCczQAoyIP9XB2qmmQhhO3n3",
-                  "fQyhN2Fn320BmgrU8B4UqVUzufpsC3yGzJFcT6f0u9ejVSYCj6kXqpTculdhmZggPezTyABsJgfsy1mr2LM7SNIVDlf4fKsgZ8PJUZRMhu1LM8kyGVUhHNiMWi10flNLjZazheBdy2FzibhgzlY6Qzp6"
+                  "eyFy5wSzvr7b56vGhbuzassO142uyhaimgOCh58qojcfYrXURP1Ksj03oKFPgd4YyTyVjyAyByDYLmH1kdaOm2BStj7GSDeC1HuA5QDI1XslVxDFjGtYIxl9gI299o0brM81YywUfiX37x8l1zmFvzC3",
+                  "4pS0y3P1NbrZbZI3zyDDwlPlz7u3etbXV75JjzzugeHIbdd4pvFiJuCGzRiviuegdJAdA8odxnhjTISZPVR2yEYqeMcaOzZqgsAExtAZAxD7cjFbnWsRIEtwwNX8vjgshHzVob6C4MObvuiSidp2fIh"
                 ],
                 "pts": [
                   {
@@ -20494,14 +20809,14 @@
                     "cn": -1
                   }
                 ],
-                "sp": 999,
+                "sp": 979,
                 "dps": {
-                  "mdp": 999,
-                  "bdp": 1014,
+                  "mdp": 979,
+                  "bdp": 994,
                   "datpd": 0,
                   "iap": false
                 },
-                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":1014,\"dfp\":610,\"cdp\":999,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
+                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":994,\"dfp\":610,\"cdp\":979,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
                 "pa": 15,
                 "rts": [],
                 "$fwbqRawsLenForMulti": 0,
@@ -20517,7 +20832,7 @@
                 ],
                 "$showHxj": {
                   "showInMts": false,
-                  "showPrice": 1014
+                  "showPrice": 994
                 },
                 "$ptStyle": "pt24",
                 "$showFwbqsInMulti": false,
@@ -20533,8 +20848,8 @@
                 "not": "2",
                 "tda": 0,
                 "tags": [
-                  "4JTBfnvjSroBp8PuKvY1yhYpMTDl8fq4bza82s5wEVnsjj9yl1ZjwrYHaLH9ZCCpH6akzmQxkm5v7wimSPAN5NEYynOte9yq95GLKthouzWurznUPAfVoJyqaPcrTqrECqJ3kQ0ilPu78EaWL2CCsn4",
-                  "liVEnhRPuQ3My33XoKBzUNzbbSUm8Voedk375xH7Zr09ClUV3CvorId0qNR9eurNZFnIFbBa0SoZvmDhdPQ1dwItAhwOk8GzrxFYvHjnETHyPMKp9Pbge6JiIcyTZfO5DGgFOKAmhtDQhTsJZUMOgO3"
+                  "4JTBfnvjSroBp8PuKvY1ylUeCTZOQQqF2yoylwCwRy8xPr360oHYUsh5v9Zy2nDD7xLCYPsi4MLnU2DyEuKpUTRDkeTUOsHwjyVjwUTNCO5vSjdthwBH90GuwUyy8hdujdtJkH64Jzm69O3YKtIU4gt",
+                  "liVEnhRPuQ3My33XoKBzUNDUNqb7u0wlT3cQ4iL5fOFvj5lGtaaE3BY0cMbychjMfVXLwv1ylQ40LqscgdBZhEWkCYcFIfOPBA2ysd7T773Hha54hVjfeovUc9nFHuK7FEgTSlNw7JZM4CEzVJWNYF0"
                 ],
                 "pts": [
                   {
@@ -20611,10 +20926,10 @@
               }
             ],
             "mt": 2,
-            "bff_sort": 4,
-            "oIdx": 4,
+            "bff_sort": 5,
+            "oIdx": 5,
             "$flightType": "IL",
-            "$checkKey": "1_4",
+            "$checkKey": "1_5",
             "$crossDateString": "",
             "$crossDayWeek": "",
             "$dasn": "首都",
@@ -20628,17 +20943,17 @@
             "is_high": false
           },
           {
-            "fId": "PKXSHA20270115MU5168_SHAWUH20270115MU2508",
+            "fId": "PEKSHA20270115MU5102_SHAWUH20270115MU2508",
             "it": 1,
             "icat": false,
-            "dat": "",
+            "dat": "T2",
             "aat": "T3",
-            "dt": "2027-01-15 08:05",
+            "dt": "2027-01-15 08:00",
             "at": "2027-01-15 15:20",
-            "dst": "08:05",
+            "dst": "08:00",
             "ast": "15:20",
-            "td": "7h15m",
-            "dasn": "北京大兴",
+            "td": "7h20m",
+            "dasn": "首都",
             "aasn": "天河",
             "sc": "上海",
             "sd": "3h10m",
@@ -20650,18 +20965,18 @@
             "fprt": 1,
             "ss": [
               {
-                "fn": "MU5168",
-                "dac": "PKX",
+                "fn": "MU5102",
+                "dac": "PEK",
                 "aac": "SHA",
                 "isf": "False",
-                "dat": "",
+                "dat": "T2",
                 "aat": "T2",
-                "dt": "2027-01-15 08:05",
+                "dt": "2027-01-15 08:00",
                 "at": "2027-01-15 10:15",
-                "td": "2小时10分钟",
+                "td": "2小时15分钟",
                 "ac": "MU",
                 "asn": "东航",
-                "amn": "机型326"
+                "amn": "空客332(宽)"
               },
               {
                 "fn": "MU2508",
@@ -20701,7 +21016,288 @@
               {
                 "ft": 4,
                 "fcs": [
-                  "PKX"
+                  "PEK"
+                ]
+              },
+              {
+                "ft": 5,
+                "fcs": [
+                  "WUH"
+                ]
+              },
+              {
+                "ft": 6,
+                "fcs": [
+                  "上海"
+                ]
+              },
+              {
+                "ft": 8,
+                "fcs": [
+                  "3"
+                ]
+              },
+              {
+                "ft": 16,
+                "fcs": [
+                  "1"
+                ]
+              }
+            ],
+            "lps": [
+              {
+                "lpt": 11,
+                "ccid": 1,
+                "atp": 1192,
+                "not": "A",
+                "tda": 0,
+                "tags": [
+                  "a83Iw6SeuN5n2EWfvyPjRi9AHZyoo1xkLOgHGIf3PG4x1P4vfb6Jr5GNiXn6VzmfgU8aUDMjGqSCRwCmQMN39dMxhwVIsY8E0u4Si1czyE0JL1c9eLIc6xWK32c4r0ha6VBmFbtQUOKke1z58NlDVx1",
+                  "iJ72c25W6Imp8fWkJCsFEEA6cOw7HaNu3D0ksZ6RIiGNKV8lky7vfGjNAluy1s3QujUfX4J4rSLsaIT5VwgHpBsA51ZOymXgP4AUwLzFTCyRRqj203GCp7B0N0gpAErB3C3ZV95xDWWIdP7PxkPYlM0"
+                ],
+                "pts": [
+                  {
+                    "tt": 2,
+                    "td": "经济舱"
+                  }
+                ],
+                "qpst": [
+                  {
+                    "tt": 3,
+                    "td": "第1程：免费上网"
+                  }
+                ],
+                "fs": [
+                  {
+                    "ft": 7,
+                    "fcs": [
+                      "3",
+                      "4",
+                      "6",
+                      "7",
+                      "11"
+                    ]
+                  }
+                ],
+                "ofl": 0,
+                "tht": 0,
+                "fcd": false,
+                "dup": false,
+                "brs": [
+                  {
+                    "bpt": 0,
+                    "al": 20,
+                    "cn": -1
+                  },
+                  {
+                    "bpt": 0,
+                    "al": 20,
+                    "cn": -1
+                  }
+                ],
+                "sp": 1192,
+                "pa": 0,
+                "rts": [],
+                "$fwbqRawsLenForMulti": 8,
+                "fwbqRaws": "第1程：免费上网",
+                "fwbqs": [
+                  {
+                    "tt": 3,
+                    "td": "第1程：免费上网"
+                  }
+                ],
+                "$showTransferRts": "",
+                "$mtsN5": [],
+                "$showHxj": {
+                  "showInMts": false,
+                  "showPrice": 0
+                },
+                "$ptStyle": "pt24",
+                "$showFwbqsInMulti": true,
+                "$tcTip": {
+                  "c1": "中转专享",
+                  "c2": "航司中转，享联程服务"
+                }
+              },
+              {
+                "lpt": 2,
+                "ccid": 2,
+                "atp": 4296,
+                "not": "4",
+                "tda": 0,
+                "tags": [
+                  "v8BcstyhrvEHMhLOaqhNVNjZJcTCGlcjITEifjF0XqJaGZO6J38iFCKoLgdrZga4pbiL539qsFLupp2A392yK0weOxCvj0ctWgkkJ5sMnYFyn27vLCOUETjyu3yzpRc7nbOr1GVV3SrTPIzPbUEyAA8",
+                  "5izqQnpk2wd221ziu6WTBBwXbceL4Te9cZ6thiLDhlbkiNGXc4netkagLu8ThO7VI10dZ6vcTYpkHNW5w19g8qKUjOuFh1fN5Htc3zs0jxayrGnmOl6uIiBTyze4JLszfuhpfvoD4iGHnmp6IPCoPr1"
+                ],
+                "pts": [
+                  {
+                    "tt": 2,
+                    "td": "公务舱"
+                  }
+                ],
+                "qpst": [
+                  {
+                    "tt": 3,
+                    "td": "第1程：免费上网"
+                  }
+                ],
+                "fs": [
+                  {
+                    "ft": 7,
+                    "fcs": [
+                      "3",
+                      "4",
+                      "6",
+                      "7",
+                      "11"
+                    ]
+                  }
+                ],
+                "ofl": 0,
+                "tht": 0,
+                "fcd": false,
+                "dup": false,
+                "brs": [
+                  {
+                    "bpt": 0,
+                    "al": 30,
+                    "cn": -1
+                  },
+                  {
+                    "bpt": 0,
+                    "al": 30,
+                    "cn": -1
+                  }
+                ],
+                "sp": 4296,
+                "pa": 0,
+                "rts": [],
+                "$fwbqRawsLenForMulti": 8,
+                "fwbqRaws": "第1程：免费上网",
+                "fwbqs": [
+                  {
+                    "tt": 3,
+                    "td": "第1程：免费上网"
+                  }
+                ],
+                "$showTransferRts": "",
+                "$mtsN5": [],
+                "$showHxj": {
+                  "showInMts": false,
+                  "showPrice": 0
+                },
+                "$ptStyle": "pt24",
+                "$showFwbqsInMulti": true,
+                "$tcTip": {
+                  "c1": "中转专享",
+                  "c2": "航司中转，享联程服务"
+                }
+              }
+            ],
+            "fcd": false,
+            "dup": false,
+            "rs": "TransitTravel",
+            "cfis": [
+              {
+                "ft": 2,
+                "fcs": [
+                  "2"
+                ]
+              }
+            ],
+            "mt": 2,
+            "bff_sort": 6,
+            "oIdx": 6,
+            "$flightType": "IL",
+            "$checkKey": "1_6",
+            "$crossDateString": "",
+            "$crossDayWeek": "",
+            "$dasn": "首都",
+            "$aasn": "天河",
+            "$isShowHigh": false,
+            "$td": "7时20分",
+            "$sd": "3时10分",
+            "$arrowText": "中转",
+            "$crossDayText": "",
+            "timespanNumber": 440,
+            "is_high": false
+          },
+          {
+            "fId": "PEKSHA20270115MU5104_SHAWUH20270115MU2508",
+            "it": 1,
+            "icat": false,
+            "dat": "T2",
+            "aat": "T3",
+            "dt": "2027-01-15 09:00",
+            "at": "2027-01-15 15:20",
+            "dst": "09:00",
+            "ast": "15:20",
+            "td": "6h20m",
+            "dasn": "首都",
+            "aasn": "天河",
+            "sc": "上海",
+            "sd": "2h25m",
+            "tac": "",
+            "tfn": "",
+            "tasn": "",
+            "rt": 0,
+            "score": "0.00",
+            "fprt": 1,
+            "ss": [
+              {
+                "fn": "MU5104",
+                "dac": "PEK",
+                "aac": "SHA",
+                "isf": "False",
+                "dat": "T2",
+                "aat": "T2",
+                "dt": "2027-01-15 09:00",
+                "at": "2027-01-15 11:00",
+                "td": "2小时0分钟",
+                "ac": "MU",
+                "asn": "东航",
+                "amn": "空客321(窄)"
+              },
+              {
+                "fn": "MU2508",
+                "dac": "SHA",
+                "aac": "WUH",
+                "isf": "False",
+                "dat": "T2",
+                "aat": "T3",
+                "dt": "2027-01-15 13:25",
+                "at": "2027-01-15 15:20",
+                "td": "1小时55分钟",
+                "ac": "MU",
+                "asn": "东航",
+                "amn": "波音738(窄)"
+              }
+            ],
+            "fs": [
+              {
+                "ft": 1,
+                "fcs": [
+                  "3",
+                  "2"
+                ]
+              },
+              {
+                "ft": 2,
+                "fcs": [
+                  "MU",
+                  "MU"
+                ]
+              },
+              {
+                "ft": 3,
+                "fcs": [
+                  "1"
+                ]
+              },
+              {
+                "ft": 4,
+                "fcs": [
+                  "PEK"
                 ]
               },
               {
@@ -20739,12 +21335,12 @@
               {
                 "lpt": 11,
                 "ccid": 1,
-                "atp": 1096,
-                "not": "6",
+                "atp": 1284,
+                "not": "A",
                 "tda": 0,
                 "tags": [
-                  "j4xHfEotxRy86uXdfjHp8UX8pp3EbVQZmjaYeVOyzogN7PUWbZq9aMw7fEHNjQMl7KKZCdiGMmdtirlnySYVHvsQseOcevu2xyWBFm0sjaSIg8eS3ntnbnL0nHU7aKosyUBOz1SwUDRz3JLNsrB0E55",
-                  "KIVcUXM0nBLzlYQWNcAFlZJPfrwuTygyJvXJIZDz2KPzO8HN8pWXsyxBB1jptpRa1a05zgTcwnbaMUg7c5rEHU248FnXZv9h7IhREVqtEbGqym4r0EfF4nF6b1uPnu0QbmGbzCUDsJyQ3HVy1VVuKTy1"
+                  "opBBNf6rdRu3TprE27O5cCvxKcpYfqBwzjwpAqLPVBzQF7675LsXjX7Yyojlkunetctls4cYcLZwalL75JCPAX3nXWxDfVkP7Bso0TjW4vjXQ1Zk1sKadYcK5iyTwzNkTIjzOA6xbOkA4015yrEkMX0",
+                  "iJ72c25W6Imp8fWkJCsFEEA6cOw7HaNu3D0ksZ6RIiGNKV8lky7vfGjNAluy1s3QujUfX4J4rSLsaIT5VwgHpBsA51ZOymXgP4AUwLzFTCyRRqj203GCp7B0N0gpAErB3C3ZV95xDWWIdP7PxkPYlM0"
                 ],
                 "pts": [
                   {
@@ -20780,7 +21376,7 @@
                     "cn": -1
                   }
                 ],
-                "sp": 1096,
+                "sp": 1284,
                 "pa": 0,
                 "rts": [],
                 "$fwbqRawsLenForMulti": 0,
@@ -20802,12 +21398,12 @@
               {
                 "lpt": 2,
                 "ccid": 2,
-                "atp": 2786,
+                "atp": 4296,
                 "not": "4",
                 "tda": 0,
                 "tags": [
-                  "P0grGHq6zzoytuQceWZzVJQDowJIYd9ghTOJqSNBXZKybNAx4Xzi4uzxBZjmUJxaHzznZ5yaRl795HVkCamw1imE0hR4DScBzp2QFAk5S50fiuEBTiZeo6iF1T7Ys16J1GAzz8bO30IRbiGDa9anSH70",
-                  "5izqQnpk2wd221ziu6WTBA4PJAZRSXzYlNBq1quiJDulj0TS55StE5Dkruk2cbWL5nbbOlMsWN1FzygXLUDzchWTMnQIagZ6LGAHpLzRhuhDiiVnCX1ROUjHKyYPiNrdd1Q29aHuWH32r4EYwgfDgN3"
+                  "v8BcstyhrvEHMhLOaqhNVNjZJcTCGlcjITEifjF0XqJaGZO6J38iFCKoLgdrZga4lJLFDCUhrkbiyzlzygjY7amkVPpXvEsIYH6y21DHmyhUdxIkoG4kKP857VnqWyMm8iubkTC5HaamjUfR12axfi3",
+                  "5izqQnpk2wd221ziu6WTBBwXbceL4Te9cZ6thiLDhlbkiNGXc4netkagLu8ThO7VI10dZ6vcTYpkHNW5w19g8qKUjOuFh1fN5Htc3zs0jxayrGnmOl6uIiBTyze4JLszfuhpfvoD4iGHnmp6IPCoPr1"
                 ],
                 "pts": [
                   {
@@ -20843,7 +21439,7 @@
                     "cn": -1
                   }
                 ],
-                "sp": 2786,
+                "sp": 4296,
                 "pa": 0,
                 "rts": [],
                 "$fwbqRawsLenForMulti": 0,
@@ -20875,20 +21471,20 @@
               }
             ],
             "mt": 2,
-            "bff_sort": 5,
-            "oIdx": 5,
+            "bff_sort": 7,
+            "oIdx": 7,
             "$flightType": "IL",
-            "$checkKey": "1_5",
+            "$checkKey": "1_7",
             "$crossDateString": "",
             "$crossDayWeek": "",
-            "$dasn": "北京大兴",
+            "$dasn": "首都",
             "$aasn": "天河",
-            "$isShowHigh": false,
-            "$td": "7时15分",
-            "$sd": "3时10分",
+            "$isShowHigh": true,
+            "$td": "6时20分",
+            "$sd": "2时25分",
             "$arrowText": "中转",
             "$crossDayText": "",
-            "timespanNumber": 435,
+            "timespanNumber": 380,
             "is_high": false
           },
           {
@@ -20986,23 +21582,17 @@
               {
                 "lpt": 11,
                 "ccid": 1,
-                "atp": 1540,
+                "atp": 1531,
                 "not": "A",
                 "tda": 0,
                 "tags": [
-                  "QztySmkyTKzQULXrJAuKdAci59FCcoqVP37tUOypu7RlQbTRbyhXYKa5DwFYxHi4sY4nyTxOEcpk2Oo6LbFtTtAbRC8IAxhQTWVmmLY49Pn0s4tC51SKh53cGynUTd4v8tm3rgdTz4qH9uMqs1sv8B5",
-                  "QydUax4yW6M0PBfOADbnzwxuQemy2vuCwplGch973vDznzAzKbbQ0l4Q2fwYZy5NS316MytV5nc0FsC8P7ou8u8m4dSJz9F44Z5XJQFU14FsjNg4GkSulvnBLliVb5JObE0dMKFeg031j1OyFIpWTFV1"
+                  "clFbQjy9JkWvZPOMZIXvMjIifyKkRVeC4JQUPtptUOHvtImz5K1y5zpwy2QyzctW6YHPbiQVl9V8b394VxOSob5LEBK3U4rVz8dZ8aOXxcTCWHyeqmsusfaX31xW4dScXonBVyogq7U01Eej2CJPxoq0",
+                  "QydUax4yW6M0PBfOADbnzwKPdnp1P43TAEz9cOQHYwByj4dApj3WWz7DBwLKMH9v0CpUlSvl4bDlyoczvgKozsTcD4njMc4y2jBaOUptL3W8GfiCTqlpMJ0KmFwitxYAsKFgW14ettgmLeDtyLJDeZs0"
                 ],
                 "pts": [
                   {
                     "tt": 2,
                     "td": "经济舱"
-                  }
-                ],
-                "mts": [
-                  {
-                    "tt": 11,
-                    "td": "可优惠约¥15"
                   }
                 ],
                 "fs": [
@@ -21033,30 +21623,17 @@
                     "cn": -1
                   }
                 ],
-                "sp": 1525,
-                "dps": {
-                  "mdp": 1525,
-                  "bdp": 1540,
-                  "datpd": 0,
-                  "iap": false
-                },
-                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":1540,\"dfp\":610,\"cdp\":1525,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
-                "pa": 15,
+                "sp": 1531,
+                "pa": 0,
                 "rts": [],
                 "$fwbqRawsLenForMulti": 0,
                 "fwbqRaws": "",
                 "fwbqs": [],
                 "$showTransferRts": "",
-                "$mts5": null,
-                "$mtsN5": [
-                  {
-                    "tt": 11,
-                    "td": "可优惠约¥15"
-                  }
-                ],
+                "$mtsN5": [],
                 "$showHxj": {
                   "showInMts": false,
-                  "showPrice": 1540
+                  "showPrice": 0
                 },
                 "$ptStyle": "pt24",
                 "$showFwbqsInMulti": false,
@@ -21071,10 +21648,10 @@
             "rs": "TransitTravel",
             "cfis": [],
             "mt": 3,
-            "bff_sort": 6,
-            "oIdx": 6,
+            "bff_sort": 8,
+            "oIdx": 8,
             "$flightType": "IL",
-            "$checkKey": "1_6",
+            "$checkKey": "1_8",
             "$crossDateString": "1月16日",
             "$crossDayWeek": "周六",
             "$dasn": "北京大兴",
@@ -21203,8 +21780,8 @@
                 "not": "A",
                 "tda": 0,
                 "tags": [
-                  "jwh2yb39HBcvyBFCN4z6h93A9cbKUIk5sF3f6nvluJvhbMmaWDbh7qy3nka3vNrAoLo1tY7yfyOnwLRvRh4cJrD2obXTyKcbDNNcrxSzUueBLmrAQ9QkwPBh8a0MmtC5vqyqyIFzk9SpbZhJVMHa81Y0",
-                  "QVmjDga0vAEXKuvDHHXz7Swi7y0koUgCjRLyABh12DzXkivDTQZW00AxYSPadLPFcepgQQT8bVQ4im5oyY2mThm2Py15q9Neafq2Mq6rzkbTgsgf7SyEQ6BjYy3660sETmyshXEzDmIvz8w7qei2QRM3"
+                  "jwh2yb39HBcvyBFCN4z6h9v8yzIqFSxnl2AzpFFtqADnQqBobux7Z3MuDOCfpqH9xHJZNaRPGDCaeJQ2BG83IcCzto5iKuz2DpXbXcPsOVHEc6lFJhzyDbiUb80n5twC8mREopVJWY4lm4841ftoSnl",
+                  "QVmjDga0vAEXKuvDHHXz7RNcEknC0bYjOQqqpmGVFD6fkOmzcABsX1soirNMGb5hocMkRcpM3Cbs9F0cWdTvCYtkysk9bqDnpUjatwoSUXSmE89us1nT4wfJ8d8PhCsHjgDGEylPis1l3YaP1avJUj"
                 ],
                 "pts": [
                   {
@@ -21284,8 +21861,8 @@
                 "not": "8",
                 "tda": 0,
                 "tags": [
-                  "5XTZZ1yBxxEUYw1qn7X1sO7kTD8CDD1PlZH7WIFLMgikjNBisg0500bO9t7Xht0MWB1zqDOwCPvzXGlNvrXCKATpvOhIgGgYHEotHGhpzsSDWaTr8zu1MyfdNWzseGI7ytzATmn9n6Y2iOlkHjaJmQD",
-                  "lP3ucxykzTIZOz74BeSDLPJRDcQs5J0eg0kDZojUPg6rLeWRrCL3KHU6v4y7mQduUAzW1qG96bi0uH7ZKJxaNY6MfpSaFsINIZyK1NedWTb6O25gbIzFL0AoZX10l47Qlem7VbGJkTeAUZuAgEeUi11"
+                  "5XTZZ1yBxxEUYw1qn7X1sThqm2adDEBdsrTIXFBEopVKFsc2hMoYVk77Rv15f2AMVbHfSv8rsrrpCDiWqbwdpJDJnfPuVczvmu1461c5MzmMFwNwCJlOypOzO7lpJHzgOO9hsE2tnLVAhhdZZ3FFzx1",
+                  "lP3ucxykzTIZOz74BeSDLPtvYTiGEKzES2YhIElVI7OzBOzu2ctZ5MUJ1gzKiyV92vk9xwYWC8I0pCBJRq5YJV1pIqFn5yFvcrZUl4F4HklE1xShAbswKA7k7aEOjW7B39Clcw7w44fAAbUnck9sDMB"
                 ],
                 "pts": [
                   {
@@ -21361,10 +21938,10 @@
               }
             ],
             "mt": 2,
-            "bff_sort": 7,
-            "oIdx": 7,
+            "bff_sort": 9,
+            "oIdx": 9,
             "$flightType": "IL",
-            "$checkKey": "1_7",
+            "$checkKey": "1_9",
             "$crossDateString": "",
             "$crossDayWeek": "",
             "$dasn": "首都",
@@ -21505,8 +22082,8 @@
             ]
           }
         ],
-        "lp": 681,
-        "ms": "681|MU5186,MU2524|PVG|1|",
+        "lp": 825,
+        "ms": "825|MU5138,MU2506|SHA|1|",
         "cls": [
           {
             "code": "fcfr",
@@ -21546,7 +22123,7 @@
           "luggageAgain": "重新托运行李",
           "check": "转机免安检"
         },
-        "lowestBdp": 681,
+        "lowestBdp": 941,
         "insertIndexes": [],
         "hasPosition": false,
         "ffoc": {
@@ -21568,17 +22145,10 @@
       "showType": 0,
       "errorCode": "0",
       "errorMessage": "请求成功",
-      "tracerId": "d8c46061-e1ca-4dd2-a86c-1992d259f4bb",
-      "host": "::ffff:10.204.168.221",
+      "tracerId": "5e9383cb-184c-4789-80ae-19ba5bcc8714",
+      "host": "::ffff:10.204.110.240",
       "iact": "0",
-      "timestamp": 1797591237374
-    }
-  },
-  {
-    "url": "https://apmfront.17u.cn/fms/h5multi-v2",
-    "data": {
-      "code": 200,
-      "msg": "ok"
+      "timestamp": 1797613284598
     }
   },
   {
