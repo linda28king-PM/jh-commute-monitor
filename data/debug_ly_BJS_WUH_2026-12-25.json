@@ -8,10 +8,10 @@
       "showType": 0,
       "errorCode": "0",
       "errorMessage": "请求成功",
-      "tracerId": "8dae8d06-4698-4dcc-a06b-b6a197a2293f",
-      "host": "::ffff:10.200.164.49",
+      "tracerId": "cbc3f8a1-df37-470d-8bff-8c45c15c4cbe",
+      "host": "::ffff:10.200.142.201",
       "iact": "0",
-      "timestamp": 1798026903136
+      "timestamp": 1798050035120
     }
   },
   {
@@ -26,13 +26,8 @@
         "dd": "2026-12-25",
         "pc": [
           {
-            "dd": "2026-12-23",
-            "lp": 400,
-            "hlp": 2517
-          },
-          {
             "dd": "2026-12-24",
-            "lp": 245,
+            "lp": 270,
             "isHoliday": true,
             "holidayName": "平安夜",
             "tag": "",
@@ -46,18 +41,18 @@
             "holidayName": "圣诞节",
             "tag": "",
             "isStrong": true,
-            "ms": "1|240|0|240|11|MU2456||ut_user_new|||240|1|0|MU2456|2|0|QJ||2026-12-23 19:55:03||2026-12-23 19:55:03|0|240|240",
+            "ms": "1|240|0|240|11|MU2456||ut_user_new|||240|1|0|MU2456|2|0|QJ||2026-12-24 02:20:35||2026-12-24 02:20:35|0|240|240",
             "hlp": 916,
-            "hms": "1|916|0|916|14|MU2560||ut_user_new|||916|1|0|MU2560|2|0|XC||2026-12-23 19:55:03||2026-12-23 19:55:03|0|916|916"
+            "hms": "1|916|0|916|14|MU2560||ut_user_new|||916|1|0|MU2560|2|0|XC||2026-12-24 02:20:35||2026-12-24 02:20:35|0|916|916"
           },
           {
             "dd": "2026-12-26",
-            "lp": 209,
+            "lp": 240,
             "hlp": 580
           },
           {
             "dd": "2026-12-27",
-            "lp": 200,
+            "lp": 234,
             "hlp": 916
           },
           {
@@ -67,12 +62,12 @@
           },
           {
             "dd": "2026-12-29",
-            "lp": 240,
+            "lp": 290,
             "hlp": 916
           },
           {
             "dd": "2026-12-30",
-            "lp": 350,
+            "lp": 400,
             "hlp": 916
           },
           {
@@ -82,7 +77,7 @@
           },
           {
             "dd": "2027-01-01",
-            "lp": 258,
+            "lp": 256,
             "isHoliday": true,
             "holidayName": "元旦",
             "tag": "休",
@@ -91,7 +86,7 @@
           },
           {
             "dd": "2027-01-02",
-            "lp": 280,
+            "lp": 248,
             "isHoliday": true,
             "holidayName": "",
             "tag": "休",
@@ -100,7 +95,7 @@
           },
           {
             "dd": "2027-01-03",
-            "lp": 298,
+            "lp": 300,
             "isHoliday": true,
             "holidayName": "",
             "tag": "休",
@@ -109,7 +104,7 @@
           },
           {
             "dd": "2027-01-04",
-            "lp": 290,
+            "lp": 284,
             "hlp": 916
           },
           {
@@ -119,7 +114,12 @@
           },
           {
             "dd": "2027-01-06",
-            "lp": 258,
+            "lp": 290,
+            "hlp": 916
+          },
+          {
+            "dd": "2027-01-07",
+            "lp": 268,
             "hlp": 916
           }
         ],
@@ -296,7 +296,7 @@
         },
         "lp": 240,
         "lap": 0,
-        "not": "8",
+        "not": "7",
         "cfs": [
           {
             "ft": 7,
@@ -353,7 +353,7 @@
             ]
           }
         ],
-        "cache_key": "flight_49280d86835da3624b57d5739dc3ed41e9530d20",
+        "cache_key": "flight_aefb604ad4913f1194da5c3c22316be40fabbf59",
         "tfs": [
           {
             "type": "9",
@@ -535,7 +535,8 @@
               {
                 "ft": 3,
                 "fcs": [
-                  "1"
+                  "1",
+                  "2"
                 ]
               },
               {
@@ -644,12 +645,87 @@
                 "$pts4": [],
                 "mts": [],
                 "$rtsN7N25Str": ""
+              },
+              {
+                "lpt": 2,
+                "ccid": 2,
+                "dct": 2,
+                "atp": 2770,
+                "app": 0,
+                "not": "1",
+                "pts": [
+                  {
+                    "tt": 2,
+                    "td": "超值公务舱"
+                  }
+                ],
+                "fs": [
+                  {
+                    "ft": 7,
+                    "fcs": [
+                      "3",
+                      "4",
+                      "5",
+                      "6",
+                      "7",
+                      "11"
+                    ]
+                  }
+                ],
+                "pin": [
+                  "29"
+                ],
+                "brs": [
+                  {
+                    "bpt": 0,
+                    "al": 30,
+                    "cn": -1
+                  }
+                ],
+                "clct": [
+                  {
+                    "tt": 2,
+                    "td": "到达准点率100%"
+                  }
+                ],
+                "sp": 2770,
+                "pa": 0,
+                "ms": [
+                  {
+                    "mc": "timesCardPrivilege",
+                    "mv": "0"
+                  },
+                  {
+                    "mc": "timesCardProduct",
+                    "mv": "0"
+                  }
+                ],
+                "$label": "值机需到实际承运航司柜台办理",
+                "$betterTag": {},
+                "$showSingle": false,
+                "$pts1": [
+                  {
+                    "tt": 2,
+                    "td": "超值公务舱"
+                  }
+                ],
+                "$pts1f": [
+                  {
+                    "tt": 2,
+                    "td": "超值公务舱"
+                  }
+                ],
+                "$pts2": [],
+                "$pts2f": [],
+                "$pts4": [],
+                "mts": [],
+                "$rtsN7N25Str": ""
               }
             ],
             "ms": [
               {
                 "mc": "pinsort",
-                "mv": "TH_QJ_XC"
+                "mv": "TH_LS_QJ_XC_GD"
               },
               {
                 "mc": "buddhapinsort",
@@ -827,7 +903,8 @@
               {
                 "ft": 3,
                 "fcs": [
-                  "1"
+                  "1",
+                  "2"
                 ]
               },
               {
@@ -935,12 +1012,86 @@
                 "$pts4": [],
                 "mts": [],
                 "$rtsN7N25Str": ""
+              },
+              {
+                "lpt": 2,
+                "ccid": 2,
+                "dct": 2,
+                "atp": 8280,
+                "app": 0,
+                "not": "1",
+                "pts": [
+                  {
+                    "tt": 2,
+                    "td": "公务舱"
+                  }
+                ],
+                "fs": [
+                  {
+                    "ft": 7,
+                    "fcs": [
+                      "3",
+                      "4",
+                      "5",
+                      "6",
+                      "11"
+                    ]
+                  }
+                ],
+                "pin": [
+                  "29"
+                ],
+                "brs": [
+                  {
+                    "bpt": 0,
+                    "al": 30,
+                    "cn": -1
+                  }
+                ],
+                "clct": [
+                  {
+                    "tt": 2,
+                    "td": "到达准点率100%"
+                  }
+                ],
+                "sp": 8280,
+                "pa": 0,
+                "ms": [
+                  {
+                    "mc": "timesCardPrivilege",
+                    "mv": "0"
+                  },
+                  {
+                    "mc": "timesCardProduct",
+                    "mv": "0"
+                  }
+                ],
+                "$label": "值机需到实际承运航司柜台办理",
+                "$betterTag": {},
+                "$showSingle": false,
+                "$pts1": [
+                  {
+                    "tt": 2,
+                    "td": "公务舱"
+                  }
+                ],
+                "$pts1f": [
+                  {
+                    "tt": 2,
+                    "td": "公务舱"
+                  }
+                ],
+                "$pts2": [],
+                "$pts2f": [],
+                "$pts4": [],
+                "mts": [],
+                "$rtsN7N25Str": ""
               }
             ],
             "ms": [
               {
                 "mc": "pinsort",
-                "mv": "TH_XC"
+                "mv": "TH_LS_XC"
               },
               {
                 "mc": "buddhapinsort",
@@ -964,6 +1115,10 @@
               {
                 "ccid": 1,
                 "atp": 400
+              },
+              {
+                "ccid": 2,
+                "atp": 2770
               }
             ],
             "ieso": false,
@@ -1165,7 +1320,7 @@
                 "dct": 1,
                 "atp": 500,
                 "app": 0,
-                "not": "A",
+                "not": "8",
                 "pts": [
                   {
                     "tt": 2,
@@ -1359,7 +1514,7 @@
               "dct": 1,
               "atp": 500,
               "app": 0,
-              "not": "A",
+              "not": "8",
               "pts": [
                 {
                   "tt": 2,
@@ -3070,13 +3225,13 @@
                 "lpt": 11,
                 "ccid": 1,
                 "dct": 1,
-                "atp": 300,
+                "atp": 350,
                 "app": 0,
                 "not": "A",
                 "pts": [
                   {
                     "tt": 2,
-                    "td": "1.4折超值折扣"
+                    "td": "1.6折超值折扣"
                   }
                 ],
                 "fs": [
@@ -3108,7 +3263,7 @@
                     "td": "到达准点率97%"
                   }
                 ],
-                "sp": 300,
+                "sp": 350,
                 "pa": 0,
                 "ms": [
                   {
@@ -3126,13 +3281,13 @@
                 "$pts1": [
                   {
                     "tt": 2,
-                    "td": "1.4折超值折扣"
+                    "td": "1.6折超值折扣"
                   }
                 ],
                 "$pts1f": [
                   {
                     "tt": 2,
-                    "td": "1.4折超值折扣"
+                    "td": "1.6折超值折扣"
                   }
                 ],
                 "$pts2": [],
@@ -3263,13 +3418,13 @@
               "lpt": 11,
               "ccid": 1,
               "dct": 1,
-              "atp": 300,
+              "atp": 350,
               "app": 0,
               "not": "A",
               "pts": [
                 {
                   "tt": 2,
-                  "td": "1.4折超值折扣"
+                  "td": "1.6折超值折扣"
                 }
               ],
               "fs": [
@@ -3301,7 +3456,7 @@
                   "td": "到达准点率97%"
                 }
               ],
-              "sp": 300,
+              "sp": 350,
               "pa": 0,
               "ms": [
                 {
@@ -3319,13 +3474,13 @@
               "$pts1": [
                 {
                   "tt": 2,
-                  "td": "1.4折超值折扣"
+                  "td": "1.6折超值折扣"
                 }
               ],
               "$pts1f": [
                 {
                   "tt": 2,
-                  "td": "1.4折超值折扣"
+                  "td": "1.6折超值折扣"
                 }
               ],
               "$pts2": [],
@@ -3334,7 +3489,7 @@
               "mts": [],
               "$rtsN7N25Str": ""
             },
-            "atp": 300
+            "atp": 350
           },
           {
             "dac": "PEK",
@@ -3439,7 +3594,7 @@
                 "dct": 1,
                 "atp": 400,
                 "app": 0,
-                "not": "5",
+                "not": "1",
                 "pts": [
                   {
                     "tt": 2,
@@ -3633,7 +3788,7 @@
               "dct": 1,
               "atp": 400,
               "app": 0,
-              "not": "5",
+              "not": "1",
               "pts": [
                 {
                   "tt": 2,
@@ -4210,13 +4365,13 @@
                 "lpt": 11,
                 "ccid": 1,
                 "dct": 1,
-                "atp": 400,
+                "atp": 850,
                 "app": 0,
-                "not": "4",
+                "not": "7",
                 "pts": [
                   {
                     "tt": 2,
-                    "td": "1.4折经济舱"
+                    "td": "2.9折经济舱"
                   }
                 ],
                 "fs": [
@@ -4248,7 +4403,7 @@
                     "td": "到达准点率100%"
                   }
                 ],
-                "sp": 400,
+                "sp": 850,
                 "pa": 0,
                 "ms": [
                   {
@@ -4266,13 +4421,13 @@
                 "$pts1": [
                   {
                     "tt": 2,
-                    "td": "1.4折经济舱"
+                    "td": "2.9折经济舱"
                   }
                 ],
                 "$pts1f": [
                   {
                     "tt": 2,
-                    "td": "1.4折经济舱"
+                    "td": "2.9折经济舱"
                   }
                 ],
                 "$pts2": [],
@@ -4404,13 +4559,13 @@
               "lpt": 11,
               "ccid": 1,
               "dct": 1,
-              "atp": 400,
+              "atp": 850,
               "app": 0,
-              "not": "4",
+              "not": "7",
               "pts": [
                 {
                   "tt": 2,
-                  "td": "1.4折经济舱"
+                  "td": "2.9折经济舱"
                 }
               ],
               "fs": [
@@ -4442,7 +4597,7 @@
                   "td": "到达准点率100%"
                 }
               ],
-              "sp": 400,
+              "sp": 850,
               "pa": 0,
               "ms": [
                 {
@@ -4460,13 +4615,13 @@
               "$pts1": [
                 {
                   "tt": 2,
-                  "td": "1.4折经济舱"
+                  "td": "2.9折经济舱"
                 }
               ],
               "$pts1f": [
                 {
                   "tt": 2,
-                  "td": "1.4折经济舱"
+                  "td": "2.9折经济舱"
                 }
               ],
               "$pts2": [],
@@ -4475,7 +4630,7 @@
               "mts": [],
               "$rtsN7N25Str": ""
             },
-            "atp": 400
+            "atp": 850
           },
           {
             "dac": "PEK",
@@ -4769,7 +4924,7 @@
             "cfcps": [
               {
                 "ccid": 1,
-                "atp": 400
+                "atp": 850
               },
               {
                 "ccid": 2,
@@ -5728,7 +5883,7 @@
                 "dct": 1,
                 "atp": 650,
                 "app": 0,
-                "not": "7",
+                "not": "6",
                 "pts": [
                   {
                     "tt": 2,
@@ -5922,7 +6077,7 @@
               "dct": 1,
               "atp": 650,
               "app": 0,
-              "not": "7",
+              "not": "6",
               "pts": [
                 {
                   "tt": 2,
@@ -6095,7 +6250,7 @@
                 "dct": 1,
                 "atp": 665,
                 "app": 0,
-                "not": "7",
+                "not": "6",
                 "pts": [
                   {
                     "tt": 2,
@@ -6223,7 +6378,7 @@
               "dct": 1,
               "atp": 665,
               "app": 0,
-              "not": "7",
+              "not": "6",
               "pts": [
                 {
                   "tt": 2,
@@ -6400,7 +6555,7 @@
                 "dct": 1,
                 "atp": 1030,
                 "app": 0,
-                "not": "7",
+                "not": "6",
                 "pts": [
                   {
                     "tt": 2,
@@ -6600,7 +6755,7 @@
               "dct": 1,
               "atp": 1030,
               "app": 0,
-              "not": "7",
+              "not": "6",
               "pts": [
                 {
                   "tt": 2,
@@ -6772,7 +6927,7 @@
                 "dct": 1,
                 "atp": 1040,
                 "app": 0,
-                "not": "7",
+                "not": "6",
                 "pts": [
                   {
                     "tt": 2,
@@ -6974,7 +7129,7 @@
               "dct": 1,
               "atp": 1040,
               "app": 0,
-              "not": "7",
+              "not": "6",
               "pts": [
                 {
                   "tt": 2,
@@ -9541,7 +9696,7 @@
                 "dct": 2,
                 "atp": 1600,
                 "app": 0,
-                "not": "4",
+                "not": "3",
                 "pts": [
                   {
                     "tt": 2,
@@ -9908,7 +10063,7 @@
                 "dct": 2,
                 "atp": 8280,
                 "app": 0,
-                "not": "7",
+                "not": "6",
                 "pts": [
                   {
                     "tt": 2,
@@ -10288,7 +10443,7 @@
                 "dct": 2,
                 "atp": 916,
                 "app": 0,
-                "not": "2",
+                "not": "1",
                 "pts": [
                   {
                     "tt": 2,
@@ -12816,13 +12971,13 @@
                 "lpt": 2,
                 "ccid": 2,
                 "dct": 2,
-                "atp": 1820,
+                "atp": 2280,
                 "app": 0,
                 "not": "1",
                 "pts": [
                   {
                     "tt": 2,
-                    "td": "2.1折公务舱"
+                    "td": "2.6折公务舱"
                   }
                 ],
                 "fs": [
@@ -12854,7 +13009,7 @@
                     "td": "到达准点率97%"
                   }
                 ],
-                "sp": 1820,
+                "sp": 2280,
                 "pa": 0,
                 "ms": [
                   {
@@ -12872,13 +13027,13 @@
                 "$pts1": [
                   {
                     "tt": 2,
-                    "td": "2.1折公务舱"
+                    "td": "2.6折公务舱"
                   }
                 ],
                 "$pts1f": [
                   {
                     "tt": 2,
-                    "td": "2.1折公务舱"
+                    "td": "2.6折公务舱"
                   }
                 ],
                 "$pts2": [],
@@ -13196,7 +13351,7 @@
                 "dct": 2,
                 "atp": 9090,
                 "app": 0,
-                "not": "5",
+                "not": "4",
                 "pts": [
                   {
                     "tt": 2,
@@ -13305,7 +13460,7 @@
               },
               {
                 "ccid": 2,
-                "atp": 1820
+                "atp": 2280
               }
             ],
             "ieso": false,
@@ -13511,7 +13666,7 @@
                 "dct": 1,
                 "atp": 300,
                 "app": 0,
-                "not": "5",
+                "not": "A",
                 "pts": [
                   {
                     "tt": 2,
@@ -13705,7 +13860,7 @@
               "dct": 1,
               "atp": 300,
               "app": 0,
-              "not": "5",
+              "not": "A",
               "pts": [
                 {
                   "tt": 2,
@@ -14242,7 +14397,7 @@
                 "dct": 1,
                 "atp": 750,
                 "app": 0,
-                "not": "8",
+                "not": "5",
                 "pts": [
                   {
                     "tt": 2,
@@ -14436,7 +14591,7 @@
               "dct": 1,
               "atp": 750,
               "app": 0,
-              "not": "8",
+              "not": "5",
               "pts": [
                 {
                   "tt": 2,
@@ -15003,7 +15158,7 @@
                 "dct": 1,
                 "atp": 500,
                 "app": 0,
-                "not": "8",
+                "not": "6",
                 "pts": [
                   {
                     "tt": 2,
@@ -15197,7 +15352,7 @@
               "dct": 1,
               "atp": 500,
               "app": 0,
-              "not": "8",
+              "not": "6",
               "pts": [
                 {
                   "tt": 2,
@@ -16473,7 +16628,7 @@
                 "dct": 1,
                 "atp": 240,
                 "app": 0,
-                "not": "8",
+                "not": "7",
                 "pts": [
                   {
                     "tt": 2,
@@ -16482,8 +16637,8 @@
                 ],
                 "rts": [
                   {
-                    "tt": 4,
-                    "td": "低价推荐"
+                    "tt": 17,
+                    "td": "7天低价推荐"
                   }
                 ],
                 "fs": [
@@ -16540,7 +16695,7 @@
                 "$pts2f": [],
                 "$pts4": [],
                 "mts": [],
-                "$rtsN7N25Str": "低价推荐"
+                "$rtsN7N25Str": "7天低价推荐"
               },
               {
                 "lpt": 2,
@@ -16661,7 +16816,7 @@
               "dct": 1,
               "atp": 240,
               "app": 0,
-              "not": "8",
+              "not": "7",
               "pts": [
                 {
                   "tt": 2,
@@ -16670,8 +16825,8 @@
               ],
               "rts": [
                 {
-                  "tt": 4,
-                  "td": "低价推荐"
+                  "tt": 17,
+                  "td": "7天低价推荐"
                 }
               ],
               "fs": [
@@ -16728,7 +16883,7 @@
               "$pts2f": [],
               "$pts4": [],
               "mts": [],
-              "$rtsN7N25Str": "低价推荐"
+              "$rtsN7N25Str": "7天低价推荐"
             },
             "atp": 240,
             "isLowestPrice": true
@@ -17806,8 +17961,8 @@
                 ],
                 "rts": [
                   {
-                    "tt": 4,
-                    "td": "低价推荐"
+                    "tt": 17,
+                    "td": "7天低价推荐"
                   }
                 ],
                 "fs": [
@@ -17870,7 +18025,7 @@
                 "$pts2f": [],
                 "$pts4": [],
                 "mts": [],
-                "$rtsN7N25Str": "低价推荐"
+                "$rtsN7N25Str": "7天低价推荐"
               },
               {
                 "lpt": 2,
@@ -18006,8 +18161,8 @@
               ],
               "rts": [
                 {
-                  "tt": 4,
-                  "td": "低价推荐"
+                  "tt": 17,
+                  "td": "7天低价推荐"
                 }
               ],
               "fs": [
@@ -18070,7 +18225,7 @@
               "$pts2f": [],
               "$pts4": [],
               "mts": [],
-              "$rtsN7N25Str": "低价推荐"
+              "$rtsN7N25Str": "7天低价推荐"
             },
             "atp": 240
           },
@@ -18614,13 +18769,13 @@
                 "lpt": 2,
                 "ccid": 2,
                 "dct": 2,
-                "atp": 916,
+                "atp": 1718,
                 "app": 0,
-                "not": "2",
+                "not": "3",
                 "pts": [
                   {
                     "tt": 2,
-                    "td": "折扣公务舱"
+                    "td": "2.5折公务舱"
                   }
                 ],
                 "fs": [
@@ -18652,7 +18807,7 @@
                     "td": "到达准点率97%"
                   }
                 ],
-                "sp": 916,
+                "sp": 1718,
                 "pa": 0,
                 "ms": [
                   {
@@ -18670,13 +18825,13 @@
                 "$pts1": [
                   {
                     "tt": 2,
-                    "td": "折扣公务舱"
+                    "td": "2.5折公务舱"
                   }
                 ],
                 "$pts1f": [
                   {
                     "tt": 2,
-                    "td": "折扣公务舱"
+                    "td": "2.5折公务舱"
                   }
                 ],
                 "$pts2": [],
@@ -18862,38 +19017,48 @@
       "showType": 0,
       "errorCode": "0",
       "errorMessage": "请求成功",
-      "tracerId": "8dae8d06-4698-4dcc-a06b-b6a197a2293f",
-      "host": "::ffff:10.216.138.234",
+      "tracerId": "cbc3f8a1-df37-470d-8bff-8c45c15c4cbe",
+      "host": "::ffff:10.204.30.158",
       "iact": "0",
-      "timestamp": 1798026903324
+      "timestamp": 1798050035284
     }
   },
   {
-    "url": "https://wx.17u.cn/mihawkapi/ad/info",
+    "url": "https://apmfront.17u.cn/fms/h5multi-v2",
+    "data": {
+      "code": 200,
+      "msg": "ok"
+    }
+  },
+  {
+    "url": "https://wx.17u.cn/flightbffv2/book1/connection/flights",
     "data": {
       "success": true,
-      "status": "success",
-      "code": 200,
+      "isTokenExpired": false,
       "data": {
-        "positionCode": "TOUCH_Flight_Single_B1Banner",
-        "redirectPositionCode": null,
-        "displayType": 1,
-        "bgImgUrl": "",
-        "advertises": [],
-        "associatePositions": null,
-        "biRequestId": "05d74d38-7a30-49b1-93e9-dfedd33f47d9",
-        "biExpNo": null,
-        "prizeCount": null,
-        "title": "",
-        "remark": "",
-        "jumpUrl": null,
-        "cpAbExp": null,
-        "ext": {},
-        "config": {
-          "closeDelay": 1,
-          "carouselDelay": 4
+        "ffoc": {
+          "ffCompareRate": "90%",
+          "ffComparePrice": 50
+        },
+        "gtctop": 2,
+        "moretabsseq": [
+          "kk",
+          "tc",
+          "lj",
+          "kt"
+        ],
+        "b1_rec_pos": "2",
+        "comboConfigs": {
+          "tcLogoUrl": "https://file.40017.cn/img140017cnproduct/fed/tcelxcx/icon-tc.png?v=2025021901"
         }
-      }
+      },
+      "showType": 0,
+      "errorCode": "0",
+      "errorMessage": "请求成功",
+      "tracerId": "cbc3f8a1-df37-470d-8bff-8c45c15c4cbe",
+      "host": "::ffff:10.200.193.254",
+      "iact": "0",
+      "timestamp": 1798050035869
     }
   },
   {
@@ -18919,10 +19084,45 @@
       "showType": 0,
       "errorCode": "0",
       "errorMessage": "请求成功",
-      "tracerId": "8dae8d06-4698-4dcc-a06b-b6a197a2293f",
-      "host": "::ffff:10.206.21.135",
+      "tracerId": "cbc3f8a1-df37-470d-8bff-8c45c15c4cbe",
+      "host": "::ffff:10.206.70.7",
       "iact": "0",
-      "timestamp": 1798026903906
+      "timestamp": 1798050035922
+    }
+  },
+  {
+    "url": "https://apmfront.17u.cn/fms/h5multi-v2",
+    "data": {
+      "code": 200,
+      "msg": "ok"
+    }
+  },
+  {
+    "url": "https://wx.17u.cn/mihawkapi/ad/info",
+    "data": {
+      "success": true,
+      "status": "success",
+      "code": 200,
+      "data": {
+        "positionCode": "TOUCH_Flight_Single_B1Banner",
+        "redirectPositionCode": null,
+        "displayType": 1,
+        "bgImgUrl": "",
+        "advertises": [],
+        "associatePositions": null,
+        "biRequestId": "2cfcf534-bb8a-452c-971a-0c7e640629d1",
+        "biExpNo": null,
+        "prizeCount": null,
+        "title": "",
+        "remark": "",
+        "jumpUrl": null,
+        "cpAbExp": null,
+        "ext": {},
+        "config": {
+          "closeDelay": 1,
+          "carouselDelay": 4
+        }
+      }
     }
   },
   {
@@ -19107,55 +19307,10 @@
       "showType": 0,
       "errorCode": "0",
       "errorMessage": "请求成功",
-      "tracerId": "8dae8d06-4698-4dcc-a06b-b6a197a2293f",
-      "host": "::ffff:10.206.21.135",
+      "tracerId": "cbc3f8a1-df37-470d-8bff-8c45c15c4cbe",
+      "host": "::ffff:10.206.70.7",
       "iact": "0",
-      "timestamp": 1798026903918
-    }
-  },
-  {
-    "url": "https://wx.17u.cn/flightbffv2/book1/connection/flights",
-    "data": {
-      "success": true,
-      "isTokenExpired": false,
-      "data": {
-        "ffoc": {
-          "ffCompareRate": "90%",
-          "ffComparePrice": 50
-        },
-        "gtctop": 2,
-        "moretabsseq": [
-          "kk",
-          "tc",
-          "lj",
-          "kt"
-        ],
-        "b1_rec_pos": "2",
-        "comboConfigs": {
-          "tcLogoUrl": "https://file.40017.cn/img140017cnproduct/fed/tcelxcx/icon-tc.png?v=2025021901"
-        }
-      },
-      "showType": 0,
-      "errorCode": "0",
-      "errorMessage": "请求成功",
-      "tracerId": "8dae8d06-4698-4dcc-a06b-b6a197a2293f",
-      "host": "::ffff:10.204.168.221",
-      "iact": "0",
-      "timestamp": 1798026903969
-    }
-  },
-  {
-    "url": "https://apmfront.17u.cn/fms/h5multi-v2",
-    "data": {
-      "code": 200,
-      "msg": "ok"
-    }
-  },
-  {
-    "url": "https://apmfront.17u.cn/fms/h5multi-v2",
-    "data": {
-      "code": 200,
-      "msg": "ok"
+      "timestamp": 1798050036237
     }
   },
   {
