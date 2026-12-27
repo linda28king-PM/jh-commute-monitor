@@ -8,10 +8,17 @@
       "showType": 0,
       "errorCode": "0",
       "errorMessage": "请求成功",
-      "tracerId": "d5ad6be4-e5e5-4747-a373-9a7abf1125cd",
-      "host": "::ffff:10.214.154.51",
+      "tracerId": "7fc2c17b-2469-4d87-bf26-169678dccebe",
+      "host": "::ffff:10.204.203.180",
       "iact": "0",
-      "timestamp": 1798371099002
+      "timestamp": 1798392970616
+    }
+  },
+  {
+    "url": "https://apmfront.17u.cn/fms/h5multi-v2",
+    "data": {
+      "code": 200,
+      "msg": "ok"
     }
   },
   {
@@ -63,9 +70,9 @@
           {
             "dd": "2027-01-29",
             "lp": 640,
-            "ms": "2|640|640|790|35|SC7602,SC7931|YNT|ut_user_new|||790|1|0|MU2460|0|2||||2026-12-26 18:06:46|2026-12-27 19:31:39|0|790|790",
+            "ms": "2|640|640|790|35|SC7602,SC7931|YNT|ut_user_new|||790|1|0|MU2460|0|2||||2026-12-27 21:17:57|2026-12-28 01:36:11|0|790|790",
             "hlp": 1248,
-            "hms": "1|1248|1520|1248|18|MU2460||ut_user_new|||1248|1|0|MU2460|2|0|XC||2026-12-27 19:31:39||2026-12-27 19:31:39|0|1248|1248"
+            "hms": "1|1248|1520|1248|18|MU2460||ut_user_new|||1248|1|0|MU2460|2|0|XC||2026-12-28 01:36:11||2026-12-28 01:36:11|0|1248|1248"
           },
           {
             "dd": "2027-01-30",
@@ -84,11 +91,11 @@
           {
             "dd": "2027-02-01",
             "lp": 924,
-            "hlp": 1697
+            "hlp": 1926
           },
           {
             "dd": "2027-02-02",
-            "lp": 986,
+            "lp": 985,
             "hlp": 1700
           },
           {
@@ -341,7 +348,7 @@
             ]
           }
         ],
-        "cache_key": "flight_c5664dada0d1a1f93f1e2e52ab91076fe0e4735b",
+        "cache_key": "flight_e6b182820f7501b866b15a0eaa9b98230d00a9aa",
         "tfs": [
           {
             "type": "9",
@@ -19301,10 +19308,47 @@
       "showType": 0,
       "errorCode": "0",
       "errorMessage": "请求成功",
-      "tracerId": "d5ad6be4-e5e5-4747-a373-9a7abf1125cd",
-      "host": "::ffff:10.206.0.7",
+      "tracerId": "7fc2c17b-2469-4d87-bf26-169678dccebe",
+      "host": "::ffff:10.200.189.82",
       "iact": "0",
-      "timestamp": 1798371099140
+      "timestamp": 1798392971368
+    }
+  },
+  {
+    "url": "https://wx.17u.cn/mihawkapi/ad/info",
+    "data": {
+      "success": true,
+      "status": "success",
+      "code": 200,
+      "data": {
+        "positionCode": "TOUCH_Flight_Single_B1Banner",
+        "redirectPositionCode": null,
+        "displayType": 1,
+        "bgImgUrl": "",
+        "advertises": [],
+        "associatePositions": null,
+        "biRequestId": "68d7873f-1766-4bf6-b803-deb7580502c3",
+        "biExpNo": null,
+        "prizeCount": null,
+        "title": "",
+        "remark": "",
+        "jumpUrl": null,
+        "cpAbExp": null,
+        "ext": {},
+        "config": {
+          "closeDelay": 1,
+          "carouselDelay": 4
+        }
+      }
+    }
+  },
+  {
+    "url": "https://wx.17u.cn/mihawkapi/ad/info",
+    "data": {
+      "success": false,
+      "status": "fail",
+      "message": "数据查询失败",
+      "code": 500
     }
   },
   {
@@ -19321,38 +19365,198 @@
       "showType": 0,
       "errorCode": "0",
       "errorMessage": "请求成功",
-      "tracerId": "d5ad6be4-e5e5-4747-a373-9a7abf1125cd",
-      "host": "::ffff:10.200.164.49",
+      "tracerId": "7fc2c17b-2469-4d87-bf26-169678dccebe",
+      "host": "::ffff:10.204.203.180",
       "iact": "0",
-      "timestamp": 1798371099812
+      "timestamp": 1798392971959
     }
   },
   {
-    "url": "https://wx.17u.cn/mihawkapi/ad/info",
+    "url": "https://wx.17u.cn/flightbffv2/book1/recommended",
     "data": {
       "success": true,
-      "status": "success",
-      "code": 200,
+      "isTokenExpired": false,
       "data": {
-        "positionCode": "TOUCH_Flight_Single_B1Banner",
-        "redirectPositionCode": null,
-        "displayType": 1,
-        "bgImgUrl": "",
-        "advertises": [],
-        "associatePositions": null,
-        "biRequestId": "58bb64be-1b5e-492f-a562-4344e6347e06",
-        "biExpNo": null,
-        "prizeCount": null,
-        "title": "",
-        "remark": "",
-        "jumpUrl": null,
-        "cpAbExp": null,
-        "ext": {},
-        "config": {
-          "closeDelay": 1,
-          "carouselDelay": 4
-        }
-      }
+        "ec": 0,
+        "rcmds": [
+          {
+            "c": "NoticeGroup",
+            "n": "公告",
+            "d": [
+              {
+                "rns": [],
+                "sns": [
+                  {
+                    "fon": 1,
+                    "nts": [
+                      {
+                        "uid": 18733,
+                        "t": "关于加强充电宝、锂电池机上安全风险管控的提示",
+                        "c": "尊敬的旅客：为保障航班飞行安全，请您在携带充电宝乘机时遵守以下规定：\n一、禁止携带：厂家召回、鼓包、破损开裂、标识不清、额定能量＞160Wh、境内航班无清晰3C标识的充电宝。\n二、携带要求：每人最多随身携带2块充电宝，严禁托运。额定能量≤100Wh可直接携带；100Wh-160Wh需提前向国航（电话95583）申请批准。\n三、机上规范：充电宝全程关机并做好绝缘防护，机上禁止使用充电宝，不得利用机上电源为充电宝补电；不可放入头顶行李架，请放置座椅口袋或随身包袋。",
+                        "r": "<p>尊敬的旅客：为保障航班飞行安全，请您在携带充电宝乘机时遵守以下规定：</p>\n<p>一、禁止携带：厂家召回、鼓包、破损开裂、标识不清、额定能量＞160Wh、境内航班无清晰3C标识的充电宝。</p>\n<p>二、携带要求：每人最多随身携带2块充电宝，严禁托运。额定能量&le;100Wh可直接携带；100Wh-160Wh需提前向国航（电话95583）申请批准。</p>\n<p>三、机上规范：充电宝全程关机并做好绝缘防护，机上禁止使用充电宝，不得利用机上电源为充电宝补电；不可放入头顶行李架，请放置座椅口袋或随身包袋。</p>",
+                        "p": 0,
+                        "u": "",
+                        "pu": 0,
+                        "popUpLimit": null,
+                        "nts": [
+                          "0"
+                        ],
+                        "ut": "2026-08-07",
+                        "rl": "",
+                        "rlc": "",
+                        "cs": [],
+                        "sut": 0,
+                        "links": []
+                      }
+                    ]
+                  }
+                ],
+                "cns": [
+                  {
+                    "uid": 13715,
+                    "t": "反诈提醒",
+                    "c": "近日，有不法分子非法截取同程旅行支付页面进行诈骗，诱导受骗人为其支付机票订单获取非法收益。\n同程旅行在此严正声明：我司系机票预订正规平台，坚决抵制各种利用我司平台实施诈骗的不法行为。我司已就相关情况向公安机关报告，并积极配合公安机关的调查工作。\n同时，我司再次提醒广大客户，谨防电信诈骗及刷单骗局。如您有出行需求，请通过同程旅行官方网站、APP及微信小程序预订机票，并在支付款项前仔细核对订单及收款信息。\n请广大客户提高警惕，切莫上当受骗。\n",
+                    "r": "<p>&nbsp; &nbsp; &nbsp; &nbsp; 近日，有不法分子非法截取同程旅行支付页面进行诈骗，诱导受骗人为其支付机票订单获取非法收益。</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 同程旅行在此严正声明：我司系机票预订正规平台，坚决抵制各种利用我司平台实施诈骗的不法行为。我司已就相关情况向公安机关报告，并积极配合公安机关的调查工作。</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 同时，我司再次提醒广大客户，谨防电信诈骗及刷单骗局。如您有出行需求，请通过同程旅行官方网站、APP及微信小程序预订机票，并在支付款项前仔细核对订单及收款信息。</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 请广大客户提高警惕，切莫上当受骗。</p>\n<p>&nbsp;</p>",
+                    "p": 0,
+                    "u": "",
+                    "pu": 0,
+                    "popUpLimit": null,
+                    "nts": [
+                      "3"
+                    ],
+                    "ut": "2024-08-21",
+                    "rl": "",
+                    "rlc": "",
+                    "cs": [],
+                    "sut": 0,
+                    "links": []
+                  }
+                ],
+                "cqs": []
+              }
+            ]
+          }
+        ],
+        "cache_key": "",
+        "abCollections": [
+          {
+            "expNo": "20210114_DirectFlyRecommend",
+            "result": "B"
+          },
+          {
+            "expNo": "20220309_linjinCity",
+            "result": "A"
+          }
+        ],
+        "stu_page_url": "https://wx.17u.cn/kylinwechat/student?RefId=1037909833",
+        "logo_version": 2026073001,
+        "roundway_rec_position": {
+          "enable": true,
+          "theme_top": {
+            "enable": true,
+            "sub_title": "往返一起订：若去程航变或取消，返程免费退改",
+            "days": 7
+          },
+          "theme_middle": {
+            "enable": true,
+            "sub_title": "往返一起订：若去程航变或取消，返程免费退改",
+            "days": 7
+          },
+          "theme_bottom": {
+            "enable": true,
+            "sub_title": "往返一起订：若去程航变或取消，返程免费退改",
+            "days": 7
+          }
+        },
+        "stu_prompt": "学生特惠，购票立减￥50",
+        "com_rec_title": "超多省钱方案都在这里哦！",
+        "multipleSceneRecommends": [
+          {
+            "scene": "gnjp_book1_Book1PositionRank",
+            "products": [
+              {
+                "num": 1,
+                "name": "SX",
+                "pos": "A"
+              },
+              {
+                "num": 2,
+                "name": "JD",
+                "pos": "A"
+              },
+              {
+                "num": 0,
+                "name": "LJ",
+                "pos": "B"
+              },
+              {
+                "num": 0,
+                "name": "WFA",
+                "pos": "B"
+              },
+              {
+                "num": 0,
+                "name": "HC",
+                "pos": "B"
+              },
+              {
+                "num": 8,
+                "name": "DJ",
+                "pos": "B"
+              },
+              {
+                "num": 15,
+                "name": "WFB",
+                "pos": "B"
+              },
+              {
+                "num": 22,
+                "name": "FS",
+                "pos": "B"
+              },
+              {
+                "num": 29,
+                "name": "HS",
+                "pos": "B"
+              },
+              {
+                "num": 36,
+                "name": "LC",
+                "pos": "B"
+              },
+              {
+                "num": 36,
+                "name": "FXQ",
+                "pos": "B"
+              },
+              {
+                "num": 1,
+                "name": "WFC",
+                "pos": "C"
+              },
+              {
+                "num": 2,
+                "name": "ZT",
+                "pos": "D"
+              }
+            ]
+          }
+        ],
+        "common_activity": [],
+        "voucher": {
+          "vmp": 0,
+          "cmp": 0
+        },
+        "limitChallenge": null,
+        "priceTrend": null
+      },
+      "showType": 0,
+      "errorCode": "0",
+      "errorMessage": "请求成功",
+      "tracerId": "7fc2c17b-2469-4d87-bf26-169678dccebe",
+      "host": "::ffff:10.200.19.30",
+      "iact": "0",
+      "timestamp": 1798392971981
     }
   },
   {
@@ -19362,7 +19566,7 @@
       "isTokenExpired": false,
       "data": {
         "ec": 0,
-        "tId": "dd5d48ee335a1fce8db23831c9db632f",
+        "tId": "a274856d4089c09d5077958242b890b1",
         "d": "BJS",
         "a": "WUH",
         "dac": "",
@@ -19479,8 +19683,8 @@
                 "not": "A",
                 "tda": 0,
                 "tags": [
-                  "Ha6erUZkKNobktKNKO7aiFKmPB8SKK3gqyrp5RAIEalhdhdUxmLzpW5gaAt1GMmyfZ8Wd5PAUALdFkty2YeJIBfBxP0Dvfb6O0k6oxWvkE2asZgDunqAy4pRx7KAjBS5w9L7dhPJixZeDybXHVm1xk3",
-                  "zvc1eJyhLRAtS9mJ1QoU9srW7Q85I73nNIEObmL9OFyU6vVmx9wsLSRXoTDDvo3HXK193rTy1xdd2h0ildPUqdQHFLBfVliuoznKvTNZGqesB9ebUvvEnI9bVeIrczgow9en27WQEk5R9yAK3BJwGc7"
+                  "Ha6erUZkKNobktKNKO7aiEeKXBYAEqwKVZXSkMFLs8o38r35STOYdYWqdHSltYYBW6hOJfrUo0Mb8JyA5syY8wyvtUCJSezhOEJDdTsmryQyWxnkkp6uXgZg1jvUmFILGj3WqRNEeazddvAxZzVHVt8",
+                  "zvc1eJyhLRAtS9mJ1QoU9qKPL0zZjfDcmlg9tF9Nw0VyNmmKmMofcvJmCME9Tqza723AdB1vnSL6YMy751Z8LZxcuhAvi9BbcSEzIWlyjqKltcQIkn6CPdAIBQRAhFgJzlavBwfcQqMOto35H62nyMj"
                 ],
                 "pts": [
                   {
@@ -19567,8 +19771,8 @@
                 "not": "4",
                 "tda": 0,
                 "tags": [
-                  "yUDcy6rWjEOBsUdcHz2ZFZBOIJT1Takbn0y97caWzdxw5pAOTUxvfVEMn7oe7GCCCrjCugDa4fkaDHYyeKhf4RPMCz8q8oHfzVz38fC5FWJHKmb7l8LpUC2XndSyl4lFqX5zf6CFFeWKLcxdybCzkAd3",
-                  "oqY9tkhqB51rogFvtYLcag2zhD2xcVEAZzjLcCyni51CVoG56i3KAnACmKbx9RN8LZzA48U3hwsBR7tuevxZA2Ik5RZ1YsRPIiz3QQrIG88g2K3lNpHmztmUAAEbxyavZnShLBtG9D5IL4inVKPKkt0"
+                  "yUDcy6rWjEOBsUdcHz2ZFYh5yl9OpzoxPbaKaKohkO3OonzNjYZyx56TtHMFzHUfMgSr6n4M4bSVoMbMuOYxT3okXkRz7X81BuzMSuFVKGMsv3RJ1Hhtpga5EPCLbZhZRRxFWknNsAtwNyJUKUfsyKO3",
+                  "oqY9tkhqB51rogFvtYLcaX74X2CX9ai7Gp2sPapzcRElHfFdyFmgyfVsNmoNQH3ErAAi9zsdzjP9PocFzSPOZ7mMRKYqGW6VGQo47UmHybfeWFeuA71Tv5VZKiVESWFrEy3JhrDMQNI0yvNrrydpumI"
                 ],
                 "pts": [
                   {
@@ -19769,8 +19973,8 @@
                 "not": "A",
                 "tda": 0,
                 "tags": [
-                  "Ha6erUZkKNobktKNKO7aiFKmPB8SKK3gqyrp5RAIEalhdhdUxmLzpW5gaAt1GMmyfZ8Wd5PAUALdFkty2YeJIBfBxP0Dvfb6O0k6oxWvkE2asZgDunqAy4pRx7KAjBS5w9L7dhPJixZeDybXHVm1xk3",
-                  "zvc1eJyhLRAtS9mJ1QoU9srW7Q85I73nNIEObmL9OFyU6vVmx9wsLSRXoTDDvo3HXK193rTy1xdd2h0ildPUqdQHFLBfVliuoznKvTNZGqesB9ebUvvEnI9bVeIrczgow9en27WQEk5R9yAK3BJwGc7"
+                  "Ha6erUZkKNobktKNKO7aiEeKXBYAEqwKVZXSkMFLs8o38r35STOYdYWqdHSltYYBW6hOJfrUo0Mb8JyA5syY8wyvtUCJSezhOEJDdTsmryQyWxnkkp6uXgZg1jvUmFILGj3WqRNEeazddvAxZzVHVt8",
+                  "zvc1eJyhLRAtS9mJ1QoU9qKPL0zZjfDcmlg9tF9Nw0VyNmmKmMofcvJmCME9Tqza723AdB1vnSL6YMy751Z8LZxcuhAvi9BbcSEzIWlyjqKltcQIkn6CPdAIBQRAhFgJzlavBwfcQqMOto35H62nyMj"
                 ],
                 "pts": [
                   {
@@ -19857,8 +20061,8 @@
                 "not": "4",
                 "tda": 0,
                 "tags": [
-                  "yUDcy6rWjEOBsUdcHz2ZFZBOIJT1Takbn0y97caWzdxw5pAOTUxvfVEMn7oe7GCCCrjCugDa4fkaDHYyeKhf4RPMCz8q8oHfzVz38fC5FWJHKmb7l8LpUC2XndSyl4lFqX5zf6CFFeWKLcxdybCzkAd3",
-                  "oqY9tkhqB51rogFvtYLcag2zhD2xcVEAZzjLcCyni51CVoG56i3KAnACmKbx9RN8LZzA48U3hwsBR7tuevxZA2Ik5RZ1YsRPIiz3QQrIG88g2K3lNpHmztmUAAEbxyavZnShLBtG9D5IL4inVKPKkt0"
+                  "yUDcy6rWjEOBsUdcHz2ZFYh5yl9OpzoxPbaKaKohkO3OonzNjYZyx56TtHMFzHUfMgSr6n4M4bSVoMbMuOYxT3okXkRz7X81BuzMSuFVKGMsv3RJ1Hhtpga5EPCLbZhZRRxFWknNsAtwNyJUKUfsyKO3",
+                  "oqY9tkhqB51rogFvtYLcaX74X2CX9ai7Gp2sPapzcRElHfFdyFmgyfVsNmoNQH3ErAAi9zsdzjP9PocFzSPOZ7mMRKYqGW6VGQo47UmHybfeWFeuA71Tv5VZKiVESWFrEy3JhrDMQNI0yvNrrydpumI"
                 ],
                 "pts": [
                   {
@@ -20054,12 +20258,12 @@
               {
                 "lpt": 11,
                 "ccid": 1,
-                "atp": 875,
+                "atp": 878,
                 "not": "7",
                 "tda": 0,
                 "tags": [
-                  "XOjfI2Ses2Wit1cnWHCqXqQSe32vQyVxmVQENcxo6yRsHwaoZIuFkJGZvcztBY56yvD0sVz4wx0BLcgyMfgkufy7RwEsITpTewgnzWihZ7H4641GsyL6Z42wAgVI7zzdxQkc5bCNl2KknT8HLzM8wil2",
-                  "KGfSS7QOWy8xhiCuRG7QdIehxetTs9xt9ls3tRKFpwEsYNGdfiZCXoF7xtyYYWOrglIInVxz1yOVxp9yLl7WvyZSzTVGI0BTIHwPREWklJN0eP2YQEE9Qw4PconIiz1h2RnFuPdeFQTF7jvgIJQ73T7"
+                  "ymXIss1C6nZZQg1Zce8sHvzsfoCJxv8aI3i1I70DldyJZZDlpijicw72jCfHGLltWOLuWzhqxqpzYVfFMydg4Qi9oYghec7o5WyfkNnF2GCTWOlzVmoycPK6B4S7HntUQU4Km9C29Ld6et2s89mKTIL",
+                  "BdE7vcm328KPXQzFWatu5BXFDm0mlRZ75kH0NDJBYeBNNLZf2oAI9wiBzP5PfB3Tov3vbSJnAi4wO1MjuyEqigF5zfQ3dVW2BEBSX8U6ddwIXlQMjfaXKkInEF4LAmHWkRYGCCFW3zkwf1yAXh8hd72"
                 ],
                 "pts": [
                   {
@@ -20101,14 +20305,14 @@
                     "cn": -1
                   }
                 ],
-                "sp": 860,
+                "sp": 863,
                 "dps": {
-                  "mdp": 860,
-                  "bdp": 875,
+                  "mdp": 863,
+                  "bdp": 878,
                   "datpd": 0,
                   "iap": false
                 },
-                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":875,\"dfp\":790,\"cdp\":860,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
+                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":878,\"dfp\":790,\"cdp\":863,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
                 "pa": 15,
                 "rts": [],
                 "$fwbqRawsLenForMulti": 0,
@@ -20124,7 +20328,7 @@
                 ],
                 "$showHxj": {
                   "showInMts": false,
-                  "showPrice": 875
+                  "showPrice": 878
                 },
                 "$ptStyle": "pt24",
                 "$showFwbqsInMulti": false,
@@ -20140,8 +20344,8 @@
                 "not": "2",
                 "tda": 0,
                 "tags": [
-                  "1zNnTKu96Efrt3mKeSyrWQg596ZV9y7KYfC0Z5ZGnzn2zrOiFpcYhWfGWz39dKOKNFF004TJCOjDAfzO1FKk5Iglf1LEgUDK3x73qlnBOExyu978MSFp06czrIgxZn6hwg3NMQtj9e1NFwIf389eyZy1",
-                  "2zytj2zOG82F44dfNyv5L66yiauZVzxcyyvoUSX8FR5Yb6vxUbDuyoa9KDLcoZKWOvXgVCVyZp3uHo9DRJ39JcvlnQynFRtEkQsxWzpVzzzwdymZwPRNYX2p9NitADw1dJ1tyVTVu7FkIia59QJToRhI1"
+                  "1zNnTKu96Efrt3mKeSyrWPMqg6S64yftL4C5y079vv5Yl6JwJZJxFgLakxFk5d3Z4OqGWZ25eAdvRSa3eefIIooQkYvezDlO6upy8y3WbHFc6u6oV5RfSIyyQQUCAvyEcyUwgNMiayJ8UEPQXTDAwmV2",
+                  "2zytj2zOG82F44dfNyv5L679lPDSyqkuj45JaB92BfjN2SqQo1SmdithTMM1K4yQyMOBs3K2n8hNPVZGMNIFCwFkQaAkhx0hhG91hESA126ZF12gnRZ9IVk80RASbsRIRTr0OBVc3whV5gsfhnMPe21"
                 ],
                 "pts": [
                   {
@@ -20230,6 +20434,307 @@
             "$crossDayText": "",
             "timespanNumber": 295,
             "is_high": true
+          },
+          {
+            "fId": "PEKYNT20270129SC7608_YNTWUH20270130SC7931",
+            "it": 1,
+            "icat": false,
+            "dat": "T3",
+            "aat": "T2",
+            "dt": "2027-01-29 21:15",
+            "at": "2027-01-30 15:00",
+            "ad": "1",
+            "dst": "21:15",
+            "ast": "15:00",
+            "td": "17h45m",
+            "dasn": "首都",
+            "aasn": "天河",
+            "sc": "烟台",
+            "sd": "14h10m",
+            "tac": "",
+            "tfn": "",
+            "tasn": "",
+            "rt": 0,
+            "score": "0.00",
+            "fprt": 1,
+            "ss": [
+              {
+                "fn": "SC7608",
+                "dac": "PEK",
+                "aac": "YNT",
+                "isf": "False",
+                "dat": "T3",
+                "aat": "T2",
+                "dt": "2027-01-29 21:15",
+                "at": "2027-01-29 22:30",
+                "td": "1小时15分钟",
+                "ac": "SC",
+                "asn": "山航",
+                "amn": "波音737-800(中)"
+              },
+              {
+                "fn": "SC7931",
+                "dac": "YNT",
+                "aac": "WUH",
+                "isf": "False",
+                "dat": "T2",
+                "aat": "T2",
+                "dt": "2027-01-30 12:40",
+                "at": "2027-01-30 15:00",
+                "td": "2小时20分钟",
+                "ac": "SC",
+                "asn": "山航",
+                "amn": "波音737-800(中)"
+              }
+            ],
+            "fs": [
+              {
+                "ft": 1,
+                "fcs": [
+                  "7"
+                ]
+              },
+              {
+                "ft": 2,
+                "fcs": [
+                  "SC",
+                  "SC"
+                ]
+              },
+              {
+                "ft": 3,
+                "fcs": [
+                  "1"
+                ]
+              },
+              {
+                "ft": 4,
+                "fcs": [
+                  "PEK"
+                ]
+              },
+              {
+                "ft": 5,
+                "fcs": [
+                  "WUH"
+                ]
+              },
+              {
+                "ft": 6,
+                "fcs": [
+                  "烟台"
+                ]
+              },
+              {
+                "ft": 15,
+                "fcs": [
+                  "2"
+                ]
+              }
+            ],
+            "lps": [
+              {
+                "lpt": 11,
+                "ccid": 1,
+                "atp": 926,
+                "not": "4",
+                "tda": 0,
+                "tags": [
+                  "jSmHtlU5SadMvaMTZiKbjFwOpFntfb6HXq42cpTgu24HJYy3yrGQzxVfqPBgpoWtLqRCivS8F2yR1yOISZ7SciPRDvYh3d9PvudDazNSUDpkyZEcqyw7VjyoZwKL8uy2H36qxA5OsC6Rs9DgxVDKRbc",
+                  "n3jsFz0GazWyIJASSeKpxw0FiWkiv0x3riJLLiOyodzYmU6DevpHT6UzvcLXILWnTVozMVN2X6J6YkjQ1zyryARfwSOdE5pl7KKOe3R5NCMnYslhEp52OkQddLQziKCyVoQfhxeMAYv9OyRwtBwjS1E2"
+                ],
+                "pts": [
+                  {
+                    "tt": 2,
+                    "td": "经济舱"
+                  }
+                ],
+                "mts": [
+                  {
+                    "tt": 11,
+                    "td": "可优惠约¥15"
+                  }
+                ],
+                "fs": [
+                  {
+                    "ft": 7,
+                    "fcs": [
+                      "3",
+                      "4",
+                      "6",
+                      "7",
+                      "11"
+                    ]
+                  }
+                ],
+                "ofl": 0,
+                "tht": 0,
+                "fcd": false,
+                "dup": false,
+                "brs": [
+                  {
+                    "bpt": 0,
+                    "al": 20,
+                    "cn": -1
+                  },
+                  {
+                    "bpt": 0,
+                    "al": 20,
+                    "cn": -1
+                  }
+                ],
+                "sp": 911,
+                "dps": {
+                  "mdp": 911,
+                  "bdp": 926,
+                  "datpd": 0,
+                  "iap": false
+                },
+                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":926,\"dfp\":790,\"cdp\":911,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
+                "pa": 15,
+                "rts": [],
+                "$fwbqRawsLenForMulti": 0,
+                "fwbqRaws": "",
+                "fwbqs": [],
+                "$showTransferRts": "",
+                "$mts5": null,
+                "$mtsN5": [
+                  {
+                    "tt": 11,
+                    "td": "可优惠约¥15"
+                  }
+                ],
+                "$showHxj": {
+                  "showInMts": false,
+                  "showPrice": 926
+                },
+                "$ptStyle": "pt24",
+                "$showFwbqsInMulti": false,
+                "$tcTip": {
+                  "c1": "中转专享",
+                  "c2": "航司中转，享联程服务"
+                }
+              },
+              {
+                "lpt": 2,
+                "ccid": 2,
+                "atp": 4500,
+                "not": "2",
+                "tda": 0,
+                "tags": [
+                  "1zNnTKu96Efrt3mKeSyrWPMqg6S64yftL4C5y079vv5Yl6JwJZJxFgLakxFk5d3Z5Kczoc66cnYTIUcmHyr0walIfLQfLFEgSxwUEhMNIGQUrfLOQIPgvuX2aaQsoOLZoTzJm7pKTzf85g8n7KLhDs4",
+                  "2zytj2zOG82F44dfNyv5L679lPDSyqkuj45JaB92BfjHCxIsMUGaIa2c3Gz9BiQWTZb0aq5YurAt65vntWWp6XnS1ubZ2Fqy8cZzcxEMRlE9zzlzB9CImo9sY8NN0CRQ5NDXTgi3cPBjniUlsCur39c1"
+                ],
+                "pts": [
+                  {
+                    "tt": 2,
+                    "td": "公务舱"
+                  }
+                ],
+                "fs": [
+                  {
+                    "ft": 7,
+                    "fcs": [
+                      "3",
+                      "4",
+                      "6",
+                      "7",
+                      "11"
+                    ]
+                  }
+                ],
+                "ofl": 0,
+                "tht": 0,
+                "fcd": false,
+                "dup": false,
+                "brs": [
+                  {
+                    "bpt": 0,
+                    "al": 30,
+                    "cn": -1
+                  },
+                  {
+                    "bpt": 0,
+                    "al": 30,
+                    "cn": -1
+                  }
+                ],
+                "sp": 4500,
+                "pa": 0,
+                "rts": [],
+                "$fwbqRawsLenForMulti": 0,
+                "fwbqRaws": "",
+                "fwbqs": [],
+                "$showTransferRts": "",
+                "$mtsN5": [],
+                "$showHxj": {
+                  "showInMts": false,
+                  "showPrice": 0
+                },
+                "$ptStyle": "pt24",
+                "$showFwbqsInMulti": false,
+                "$tcTip": {
+                  "c1": "中转专享",
+                  "c2": "航司中转，享联程服务"
+                }
+              }
+            ],
+            "stss": [
+              {
+                "ServiceType": "TRANSFER_HOTEL",
+                "ServiceId": "985278630370236196@2026072201001",
+                "ServiceName": "可申请免费住宿",
+                "ServiceDesc": [],
+                "AuxRevenueSkuCode": "9046004031"
+              },
+              {
+                "ServiceType": "DISCOUNT_BUSINESS",
+                "ServiceId": "2005551224593612800@2025122901027",
+                "ServiceName": "优惠旅游门票申领",
+                "ServiceDesc": [],
+                "AuxRevenueSkuCode": "9046004046496"
+              },
+              {
+                "ServiceType": "TRANSFER_VIP_ROOM_2",
+                "ServiceId": "2079761877344219136@2026072201002",
+                "ServiceName": "头等舱休息室特惠",
+                "ServiceDesc": [],
+                "AuxRevenueSkuCode": "9046004046555"
+              }
+            ],
+            "fcd": false,
+            "dup": false,
+            "rs": "TransitTravel",
+            "cfis": [
+              {
+                "ft": 1,
+                "fcs": [
+                  "1"
+                ]
+              },
+              {
+                "ft": 5,
+                "fcs": [
+                  "5"
+                ]
+              }
+            ],
+            "mt": 3,
+            "bff_sort": 3,
+            "oIdx": 3,
+            "$flightType": "IL",
+            "$checkKey": "1_3",
+            "$crossDateString": "1月30日",
+            "$crossDayWeek": "周六",
+            "$dasn": "首都",
+            "$aasn": "天河",
+            "$isShowHigh": false,
+            "$td": "17时45分",
+            "$sd": "14时10分",
+            "$arrowText": "中转",
+            "$crossDayText": "1月30日 周六",
+            "timespanNumber": 1065,
+            "is_high": false
           },
           {
             "fId": "PEKYNT20270129SC7612_YNTWUH20270130SC7931",
@@ -20338,12 +20843,12 @@
               {
                 "lpt": 11,
                 "ccid": 1,
-                "atp": 925,
+                "atp": 927,
                 "not": "A",
                 "tda": 0,
                 "tags": [
-                  "zdmwmmRCWSgAGTwG1QW2OZePiuC1srPWsqfrMVyyd8zdsGEF6hkzXDUAqyfrm3r5pYNAJ8fo6gelOGvornHpksbqNvlmQsFhb8JhKS3b4j4Xg4uCsTpJnZf3UHjzbd7zvi8CaWsWUgY3JJWTyYgc1a0",
-                  "OOfJCMyxzFUPcfhz9LFNGVmBt92htSzozTekkBbtrXKvL7scix50FwuS0ptk64pprrvHUst494K55Bj0gwKgukEkzNJSeTKFsbULWQMc2i7z7BZz6PiOYKOZqu02QfcGKesdw0w2ySsI2hdt4GPapyv"
+                  "KoNren6pUYqZ3gV1qUoPxBBGALzMWVj9mVDAcpV34V42zPNp6AGgvWt89cJ960TRkdBHaBySyFPH8eltuQV63ZVEa8oEibwruxfZnv8wROAc6Q5sKyUvKcQnUpEwuu47j94BxmyLE1U9nNh4ayaplD5",
+                  "n3jsFz0GazWyIJASSeKpxw0FiWkiv0x3riJLLiOyodzYmU6DevpHT6UzvcLXILWnTVozMVN2X6J6YkjQ1zyryARfwSOdE5pl7KKOe3R5NCMnYslhEp52OkQddLQziKCyVoQfhxeMAYv9OyRwtBwjS1E2"
                 ],
                 "pts": [
                   {
@@ -20385,14 +20890,14 @@
                     "cn": -1
                   }
                 ],
-                "sp": 910,
+                "sp": 912,
                 "dps": {
-                  "mdp": 910,
-                  "bdp": 925,
+                  "mdp": 912,
+                  "bdp": 927,
                   "datpd": 0,
                   "iap": false
                 },
-                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":925,\"dfp\":790,\"cdp\":910,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
+                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":927,\"dfp\":790,\"cdp\":912,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
                 "pa": 15,
                 "rts": [],
                 "$fwbqRawsLenForMulti": 0,
@@ -20408,7 +20913,7 @@
                 ],
                 "$showHxj": {
                   "showInMts": false,
-                  "showPrice": 925
+                  "showPrice": 927
                 },
                 "$ptStyle": "pt24",
                 "$showFwbqsInMulti": false,
@@ -20424,8 +20929,8 @@
                 "not": "1",
                 "tda": 0,
                 "tags": [
-                  "4iVxRcPJf6mJ58n1zonnkgwFAhLTOTWBVeSksYc0ud2SuPYt8vOLmVygx0W6sgMrcfsi8FmE0GfzvXS4G4Zh5xOtbT7F7MYFXhc1ToCyLe6DzXouRPRDL6IVFgk7ERDx8z0TPBKZ0cHvh3IZ2Yz1Zd3",
-                  "2zytj2zOG82F44dfNyv5L66yiauZVzxcyyvoUSX8FR5Yth3QM0hq1GxyWOCzzznRW7Daj5pmomB4VBYZhdbh3yS0nc4kEqkbx0X9ozdXSAaH4JOGuR7lXZsWlJspPmjcv16aHse33Id7WjoSzzCqgCww"
+                  "4iVxRcPJf6mJ58n1zonnke23z4dyhw9aEMguN03h1DEcW6BOgtXzQALTLI2RjMVUYquHrDK9EiVktIdNqICZx4rttKhY5LhGODZZanIe0CF27rc9bnSxMznXBF8bfpaEhoch3VgWtBSO50VuShhrri1",
+                  "2zytj2zOG82F44dfNyv5L679lPDSyqkuj45JaB92BfjHCxIsMUGaIa2c3Gz9BiQWTZb0aq5YurAt65vntWWp6XnS1ubZ2Fqy8cZzcxEMRlE9zzlzB9CImo9sY8NN0CRQ5NDXTgi3cPBjniUlsCur39c1"
                 ],
                 "pts": [
                   {
@@ -20522,10 +21027,10 @@
               }
             ],
             "mt": 3,
-            "bff_sort": 3,
-            "oIdx": 3,
+            "bff_sort": 4,
+            "oIdx": 4,
             "$flightType": "IL",
-            "$checkKey": "1_3",
+            "$checkKey": "1_4",
             "$crossDateString": "1月30日",
             "$crossDayWeek": "周六",
             "$dasn": "首都",
@@ -20639,12 +21144,12 @@
               {
                 "lpt": 11,
                 "ccid": 1,
-                "atp": 924,
-                "not": "4",
+                "atp": 927,
+                "not": "A",
                 "tda": 0,
                 "tags": [
-                  "lpZIGx0SV0O3xusAOLZxi0s5KoBhhQiPGqcT19bwMoFs20y9eEmtt1QAj81MrBTzvCzYsa5dJMjociH9xzW235lPVvxaf3Ux9njY7K4edLc5IkjsJ8YCDBCotpDx2KFIr8xMCrKQQTIhRzQkZtHg120",
-                  "OOfJCMyxzFUPcfhz9LFNGVmBt92htSzozTekkBbtrXKvL7scix50FwuS0ptk64pprrvHUst494K55Bj0gwKgukEkzNJSeTKFsbULWQMc2i7z7BZz6PiOYKOZqu02QfcGKesdw0w2ySsI2hdt4GPapyv"
+                  "KoNren6pUYqZ3gV1qUoPxBBGALzMWVj9mVDAcpV34V42zPNp6AGgvWt89cJ960TRZBVmNZcAJJp4dQSXiDQoaqdA3PAZAkgqykrzSztUkkuTkgYZyoRCwJLxJecr2l1D3nI1uN4hnnakyloZ1jvKyC3",
+                  "n3jsFz0GazWyIJASSeKpxw0FiWkiv0x3riJLLiOyodzYmU6DevpHT6UzvcLXILWnTVozMVN2X6J6YkjQ1zyryARfwSOdE5pl7KKOe3R5NCMnYslhEp52OkQddLQziKCyVoQfhxeMAYv9OyRwtBwjS1E2"
                 ],
                 "pts": [
                   {
@@ -20686,14 +21191,14 @@
                     "cn": -1
                   }
                 ],
-                "sp": 909,
+                "sp": 912,
                 "dps": {
-                  "mdp": 909,
-                  "bdp": 924,
+                  "mdp": 912,
+                  "bdp": 927,
                   "datpd": 0,
                   "iap": false
                 },
-                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":924,\"dfp\":790,\"cdp\":909,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
+                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":927,\"dfp\":790,\"cdp\":912,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
                 "pa": 15,
                 "rts": [],
                 "$fwbqRawsLenForMulti": 0,
@@ -20709,7 +21214,7 @@
                 ],
                 "$showHxj": {
                   "showInMts": false,
-                  "showPrice": 924
+                  "showPrice": 927
                 },
                 "$ptStyle": "pt24",
                 "$showFwbqsInMulti": false,
@@ -20725,309 +21230,8 @@
                 "not": "2",
                 "tda": 0,
                 "tags": [
-                  "1zNnTKu96Efrt3mKeSyrWQg596ZV9y7KYfC0Z5ZGnzn2zrOiFpcYhWfGWz39dKOKNPQFAes8NFXpJ1tbhwjBRV0KkM29orRlg39UtlHoMOWlcD2TmkGM9wnkrux74sP5nUQF4sNZiE99YjyJv59kxR6",
-                  "2zytj2zOG82F44dfNyv5L66yiauZVzxcyyvoUSX8FR5Yth3QM0hq1GxyWOCzzznRW7Daj5pmomB4VBYZhdbh3yS0nc4kEqkbx0X9ozdXSAaH4JOGuR7lXZsWlJspPmjcv16aHse33Id7WjoSzzCqgCww"
-                ],
-                "pts": [
-                  {
-                    "tt": 2,
-                    "td": "公务舱"
-                  }
-                ],
-                "fs": [
-                  {
-                    "ft": 7,
-                    "fcs": [
-                      "3",
-                      "4",
-                      "6",
-                      "7",
-                      "11"
-                    ]
-                  }
-                ],
-                "ofl": 0,
-                "tht": 0,
-                "fcd": false,
-                "dup": false,
-                "brs": [
-                  {
-                    "bpt": 0,
-                    "al": 30,
-                    "cn": -1
-                  },
-                  {
-                    "bpt": 0,
-                    "al": 30,
-                    "cn": -1
-                  }
-                ],
-                "sp": 4500,
-                "pa": 0,
-                "rts": [],
-                "$fwbqRawsLenForMulti": 0,
-                "fwbqRaws": "",
-                "fwbqs": [],
-                "$showTransferRts": "",
-                "$mtsN5": [],
-                "$showHxj": {
-                  "showInMts": false,
-                  "showPrice": 0
-                },
-                "$ptStyle": "pt24",
-                "$showFwbqsInMulti": false,
-                "$tcTip": {
-                  "c1": "中转专享",
-                  "c2": "航司中转，享联程服务"
-                }
-              }
-            ],
-            "stss": [
-              {
-                "ServiceType": "TRANSFER_HOTEL",
-                "ServiceId": "985278630370236196@2026072201001",
-                "ServiceName": "可申请免费住宿",
-                "ServiceDesc": [],
-                "AuxRevenueSkuCode": "9046004031"
-              },
-              {
-                "ServiceType": "DISCOUNT_BUSINESS",
-                "ServiceId": "2005551224593612800@2025122901027",
-                "ServiceName": "优惠旅游门票申领",
-                "ServiceDesc": [],
-                "AuxRevenueSkuCode": "9046004046496"
-              },
-              {
-                "ServiceType": "TRANSFER_VIP_ROOM_2",
-                "ServiceId": "2079761877344219136@2026072201002",
-                "ServiceName": "头等舱休息室特惠",
-                "ServiceDesc": [],
-                "AuxRevenueSkuCode": "9046004046555"
-              }
-            ],
-            "fcd": false,
-            "dup": false,
-            "rs": "TransitTravel",
-            "cfis": [
-              {
-                "ft": 1,
-                "fcs": [
-                  "1"
-                ]
-              },
-              {
-                "ft": 5,
-                "fcs": [
-                  "5"
-                ]
-              }
-            ],
-            "mt": 3,
-            "bff_sort": 4,
-            "oIdx": 4,
-            "$flightType": "IL",
-            "$checkKey": "1_4",
-            "$crossDateString": "1月30日",
-            "$crossDayWeek": "周六",
-            "$dasn": "首都",
-            "$aasn": "天河",
-            "$isShowHigh": false,
-            "$td": "20时25分",
-            "$sd": "16时50分",
-            "$arrowText": "中转",
-            "$crossDayText": "1月30日 周六",
-            "timespanNumber": 1225,
-            "is_high": false
-          },
-          {
-            "fId": "PEKYNT20270129SC7608_YNTWUH20270130SC7931",
-            "it": 1,
-            "icat": false,
-            "dat": "T3",
-            "aat": "T2",
-            "dt": "2027-01-29 21:15",
-            "at": "2027-01-30 15:00",
-            "ad": "1",
-            "dst": "21:15",
-            "ast": "15:00",
-            "td": "17h45m",
-            "dasn": "首都",
-            "aasn": "天河",
-            "sc": "烟台",
-            "sd": "14h10m",
-            "tac": "",
-            "tfn": "",
-            "tasn": "",
-            "rt": 0,
-            "score": "0.00",
-            "fprt": 1,
-            "ss": [
-              {
-                "fn": "SC7608",
-                "dac": "PEK",
-                "aac": "YNT",
-                "isf": "False",
-                "dat": "T3",
-                "aat": "T2",
-                "dt": "2027-01-29 21:15",
-                "at": "2027-01-29 22:30",
-                "td": "1小时15分钟",
-                "ac": "SC",
-                "asn": "山航",
-                "amn": "波音737-800(中)"
-              },
-              {
-                "fn": "SC7931",
-                "dac": "YNT",
-                "aac": "WUH",
-                "isf": "False",
-                "dat": "T2",
-                "aat": "T2",
-                "dt": "2027-01-30 12:40",
-                "at": "2027-01-30 15:00",
-                "td": "2小时20分钟",
-                "ac": "SC",
-                "asn": "山航",
-                "amn": "波音737-800(中)"
-              }
-            ],
-            "fs": [
-              {
-                "ft": 1,
-                "fcs": [
-                  "7"
-                ]
-              },
-              {
-                "ft": 2,
-                "fcs": [
-                  "SC",
-                  "SC"
-                ]
-              },
-              {
-                "ft": 3,
-                "fcs": [
-                  "1"
-                ]
-              },
-              {
-                "ft": 4,
-                "fcs": [
-                  "PEK"
-                ]
-              },
-              {
-                "ft": 5,
-                "fcs": [
-                  "WUH"
-                ]
-              },
-              {
-                "ft": 6,
-                "fcs": [
-                  "烟台"
-                ]
-              },
-              {
-                "ft": 15,
-                "fcs": [
-                  "2"
-                ]
-              }
-            ],
-            "lps": [
-              {
-                "lpt": 11,
-                "ccid": 1,
-                "atp": 924,
-                "not": "4",
-                "tda": 0,
-                "tags": [
-                  "lpZIGx0SV0O3xusAOLZxi0s5KoBhhQiPGqcT19bwMoFs20y9eEmtt1QAj81MrBTzvUvrrs7rlRfPzTzNfXHBiMohygJ5e4n7zFx2x2HnzdSRAODdmCmuI1qKuTswQneuoo0Kp8iWF565EAB3bxVdui5",
-                  "OOfJCMyxzFUPcfhz9LFNGVmBt92htSzozTekkBbtrXKvL7scix50FwuS0ptk64pprrvHUst494K55Bj0gwKgukEkzNJSeTKFsbULWQMc2i7z7BZz6PiOYKOZqu02QfcGKesdw0w2ySsI2hdt4GPapyv"
-                ],
-                "pts": [
-                  {
-                    "tt": 2,
-                    "td": "经济舱"
-                  }
-                ],
-                "mts": [
-                  {
-                    "tt": 11,
-                    "td": "可优惠约¥15"
-                  }
-                ],
-                "fs": [
-                  {
-                    "ft": 7,
-                    "fcs": [
-                      "3",
-                      "4",
-                      "6",
-                      "7",
-                      "11"
-                    ]
-                  }
-                ],
-                "ofl": 0,
-                "tht": 0,
-                "fcd": false,
-                "dup": false,
-                "brs": [
-                  {
-                    "bpt": 0,
-                    "al": 20,
-                    "cn": -1
-                  },
-                  {
-                    "bpt": 0,
-                    "al": 20,
-                    "cn": -1
-                  }
-                ],
-                "sp": 909,
-                "dps": {
-                  "mdp": 909,
-                  "bdp": 924,
-                  "datpd": 0,
-                  "iap": false
-                },
-                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":924,\"dfp\":790,\"cdp\":909,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
-                "pa": 15,
-                "rts": [],
-                "$fwbqRawsLenForMulti": 0,
-                "fwbqRaws": "",
-                "fwbqs": [],
-                "$showTransferRts": "",
-                "$mts5": null,
-                "$mtsN5": [
-                  {
-                    "tt": 11,
-                    "td": "可优惠约¥15"
-                  }
-                ],
-                "$showHxj": {
-                  "showInMts": false,
-                  "showPrice": 924
-                },
-                "$ptStyle": "pt24",
-                "$showFwbqsInMulti": false,
-                "$tcTip": {
-                  "c1": "中转专享",
-                  "c2": "航司中转，享联程服务"
-                }
-              },
-              {
-                "lpt": 2,
-                "ccid": 2,
-                "atp": 4500,
-                "not": "2",
-                "tda": 0,
-                "tags": [
-                  "1zNnTKu96Efrt3mKeSyrWQg596ZV9y7KYfC0Z5ZGnzn2zrOiFpcYhWfGWz39dKOKNmyE48rzRCqmZpdlSgyM1yC6oW0tcz7htLwgvXakpMfVZfYsPcLIhHC6H38oxeIgIhtJJaT5lwd2XbBdor5gm6t1",
-                  "2zytj2zOG82F44dfNyv5L66yiauZVzxcyyvoUSX8FR5Yth3QM0hq1GxyWOCzzznRW7Daj5pmomB4VBYZhdbh3yS0nc4kEqkbx0X9ozdXSAaH4JOGuR7lXZsWlJspPmjcv16aHse33Id7WjoSzzCqgCww"
+                  "1zNnTKu96Efrt3mKeSyrWPMqg6S64yftL4C5y079vv5Yl6JwJZJxFgLakxFk5d3Z7uX3c8Yji5i83PTQzXbdSNWqrxvSTNhXGjyeRe5jtmiNUhCCDZjLjsbe1whbiUZzL9wxPOQhD7ciu7tP55vAvX4",
+                  "2zytj2zOG82F44dfNyv5L679lPDSyqkuj45JaB92BfjHCxIsMUGaIa2c3Gz9BiQWTZb0aq5YurAt65vntWWp6XnS1ubZ2Fqy8cZzcxEMRlE9zzlzB9CImo9sY8NN0CRQ5NDXTgi3cPBjniUlsCur39c1"
                 ],
                 "pts": [
                   {
@@ -21133,11 +21337,11 @@
             "$dasn": "首都",
             "$aasn": "天河",
             "$isShowHigh": false,
-            "$td": "17时45分",
-            "$sd": "14时10分",
+            "$td": "20时25分",
+            "$sd": "16时50分",
             "$arrowText": "中转",
             "$crossDayText": "1月30日 周六",
-            "timespanNumber": 1065,
+            "timespanNumber": 1225,
             "is_high": false
           },
           {
@@ -21241,12 +21445,12 @@
               {
                 "lpt": 11,
                 "ccid": 1,
-                "atp": 1063,
+                "atp": 1078,
                 "not": "A",
                 "tda": 0,
                 "tags": [
-                  "c97i4sRYV3hd1zFzC5bqqvLbbtf50Mz5WoddHNV9FsSuSQOJnqOqtnycBcVwatY5i3XufhoboVqWa9gvNmjVLCRTwP6yvyWLCXVloOplxk2z0Ul9ng35aq1IcCv2wVhalhRFCv0WAUMWIY8qzN8UPvE",
-                  "65MS0Ucww9NvmjoH9yaYZwb89jr72TDXWZT91m56zvPeaYCbwwY52jkwZSZ8xMZt5ybrPdcXZ0X3fyjYCIsw8Avsu5z9EZZXGVlqtx9QIWITL2q1UKoqnr0X8iJXFcmLCbuBetZwOaF5OwZD67sg8C0"
+                  "owrFxFBXETIymLx9DTOv2BLmHjJrig4KhjySRd1x163N9Q3NtMfyqttbC9ycsWEWwVOJagtlYCNTfZh2yxjAfPlq4Qa95V5l4ATznnz0rHNrxxrR0duk3fORWEWzAwlOPJ8vcYE904VPDbq8A5kDjmD",
+                  "Jc5Mdkz5Gmle76hR1QpL6cyaTcmrIdL3oX5oHHtWofsvcUrVHSeq9RVKltKnDmGIbwjy6OBNTNg4OUPS68QimSIvQ1NAleBu0PICflz5Hiy8fSWkmcMm37ZavCeOnGh6ZqWXtskFiup6FfWkfU5Mzo1"
                 ],
                 "pts": [
                   {
@@ -21288,14 +21492,14 @@
                     "cn": -1
                   }
                 ],
-                "sp": 1048,
+                "sp": 1063,
                 "dps": {
-                  "mdp": 1048,
-                  "bdp": 1063,
+                  "mdp": 1063,
+                  "bdp": 1078,
                   "datpd": 0,
                   "iap": false
                 },
-                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":1063,\"dfp\":790,\"cdp\":1048,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
+                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":1078,\"dfp\":790,\"cdp\":1063,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
                 "pa": 15,
                 "rts": [],
                 "$fwbqRawsLenForMulti": 0,
@@ -21311,7 +21515,7 @@
                 ],
                 "$showHxj": {
                   "showInMts": false,
-                  "showPrice": 1063
+                  "showPrice": 1078
                 },
                 "$ptStyle": "pt24",
                 "$showFwbqsInMulti": false,
@@ -21327,8 +21531,8 @@
                 "not": "2",
                 "tda": 0,
                 "tags": [
-                  "2hkdrfVsPG384wgi0V2xQABT3KZzfFksA19CbSCGmvAzRK4fLWvkW6XJzyWm8zHyPHvhEEbCCAj12rBPmXcboudybMVQh6tm7cwernfhUlGqwsBZwhnQBbtpaoyPrxrY6v7bA831S3yYOc4ppUelzt7",
-                  "OPczydpBfMq7V4NEKgbbBqvOomASxQmmOttgVRkPysILsopz7BUlmKigUEscqWje0mzfXMUyAU2azMae9lomvomonMmqy8cWTJQTS5irWitUT3zYEeEGzmYD4vvvJdrTyRyaY7ErkmFxvFXBrduB3gP2"
+                  "2hkdrfVsPG384wgi0V2xQERUo90LkaH1DBbjreez0obUxt17LkFQT4qo2aRkyw1GIfSyE4pZh5q20YC5XSvRqMPRkD1FJnJWj9bxi0Zlw2ZnXdrw3KyEMFruFcepmxrMBCCSHWaii06U6qLCXRBe8w",
+                  "OPczydpBfMq7V4NEKgbbBqXQBpz1EA121qZus1ays96wvIRzVBHzlj0ds4Gr66LmZI5O4wzmJyDU62YnXOpYNoaz61TXRFf5EFJZkcZEoyJCFkcPDz8Qynt9A5i8S8bmLvoExb8dd5VWqzNICjkgwAo7"
                 ],
                 "pts": [
                   {
@@ -21506,12 +21710,12 @@
               {
                 "lpt": 11,
                 "ccid": 1,
-                "atp": 1179,
+                "atp": 1185,
                 "not": "3",
                 "tda": 0,
                 "tags": [
-                  "BdE7vcm328KPXQzFWatu5BJNAFxSYeJr2lUPuE0MxFi7OELY1rHIAHsrI1RQfe0qyyQCkiNLYZ79WMWzaNDa8vfCnK7DzjJGc0Gg3UW5ixAKuwyPVPyroXMG7QCsp6Bz32l1bpuyot3VUDdzEMHlkFK",
-                  "CWbcj1hW9gXFgQKl35jb9ZLOEkD54cLrm3YIcZSoHBUzWN8j1KeCSb64VKcgvkMqukFm9FmsTb29ez93XE4ItvPBGDilRDM8fU4TEHCkGLkk6rINyxaEGZZzQduzhxEtxfNaS2ZmfULyhxJDBeJfIn3"
+                  "BdE7vcm328KPXQzFWatu5AOdRwP4Hdr6IaXW3KAaXGxkpehz07X6zybkiYmpeSvypbwWJaRggxPeJnBj479qX0VoqltOn7HKdMFqq3FNbH0RSD7yTgo6ewKWSid6Ot7YRF7sxNOmQyz07MP8IOs37t8",
+                  "jNXzG39TfveqBn7F35RSLWzXlceNDBmiv1G1qJXT6BpEqyjYaEzjsFTHntfMpF02VrbySvJqxxowzuOVKx0ELruqINsDE2s20I06J17Wmh4ymRHOwfLpDxhkh9XH1rKo6dcy5GWtesK2uvAimHrdum9"
                 ],
                 "pts": [
                   {
@@ -21540,14 +21744,14 @@
                 "fcd": false,
                 "dup": false,
                 "brs": [],
-                "sp": 1164,
+                "sp": 1170,
                 "dps": {
-                  "mdp": 1164,
-                  "bdp": 1179,
+                  "mdp": 1170,
+                  "bdp": 1185,
                   "datpd": 0,
                   "iap": false
                 },
-                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":1179,\"dfp\":790,\"cdp\":1164,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
+                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":1185,\"dfp\":790,\"cdp\":1170,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
                 "pa": 15,
                 "rts": [],
                 "$fwbqRawsLenForMulti": 0,
@@ -21563,7 +21767,7 @@
                 ],
                 "$showHxj": {
                   "showInMts": false,
-                  "showPrice": 1179
+                  "showPrice": 1185
                 },
                 "$ptStyle": "pt24",
                 "$showFwbqsInMulti": false,
@@ -21797,198 +22001,10 @@
       "showType": 0,
       "errorCode": "0",
       "errorMessage": "请求成功",
-      "tracerId": "d5ad6be4-e5e5-4747-a373-9a7abf1125cd",
-      "host": "::ffff:10.200.193.254",
-      "iact": "0",
-      "timestamp": 1798371100048
-    }
-  },
-  {
-    "url": "https://wx.17u.cn/flightbffv2/book1/recommended",
-    "data": {
-      "success": true,
-      "isTokenExpired": false,
-      "data": {
-        "ec": 0,
-        "rcmds": [
-          {
-            "c": "NoticeGroup",
-            "n": "公告",
-            "d": [
-              {
-                "rns": [],
-                "sns": [
-                  {
-                    "fon": 1,
-                    "nts": [
-                      {
-                        "uid": 18733,
-                        "t": "关于加强充电宝、锂电池机上安全风险管控的提示",
-                        "c": "尊敬的旅客：为保障航班飞行安全，请您在携带充电宝乘机时遵守以下规定：\n一、禁止携带：厂家召回、鼓包、破损开裂、标识不清、额定能量＞160Wh、境内航班无清晰3C标识的充电宝。\n二、携带要求：每人最多随身携带2块充电宝，严禁托运。额定能量≤100Wh可直接携带；100Wh-160Wh需提前向国航（电话95583）申请批准。\n三、机上规范：充电宝全程关机并做好绝缘防护，机上禁止使用充电宝，不得利用机上电源为充电宝补电；不可放入头顶行李架，请放置座椅口袋或随身包袋。",
-                        "r": "<p>尊敬的旅客：为保障航班飞行安全，请您在携带充电宝乘机时遵守以下规定：</p>\n<p>一、禁止携带：厂家召回、鼓包、破损开裂、标识不清、额定能量＞160Wh、境内航班无清晰3C标识的充电宝。</p>\n<p>二、携带要求：每人最多随身携带2块充电宝，严禁托运。额定能量&le;100Wh可直接携带；100Wh-160Wh需提前向国航（电话95583）申请批准。</p>\n<p>三、机上规范：充电宝全程关机并做好绝缘防护，机上禁止使用充电宝，不得利用机上电源为充电宝补电；不可放入头顶行李架，请放置座椅口袋或随身包袋。</p>",
-                        "p": 0,
-                        "u": "",
-                        "pu": 0,
-                        "popUpLimit": null,
-                        "nts": [
-                          "0"
-                        ],
-                        "ut": "2026-08-07",
-                        "rl": "",
-                        "rlc": "",
-                        "cs": [],
-                        "sut": 0,
-                        "links": []
-                      }
-                    ]
-                  }
-                ],
-                "cns": [
-                  {
-                    "uid": 13715,
-                    "t": "反诈提醒",
-                    "c": "近日，有不法分子非法截取同程旅行支付页面进行诈骗，诱导受骗人为其支付机票订单获取非法收益。\n同程旅行在此严正声明：我司系机票预订正规平台，坚决抵制各种利用我司平台实施诈骗的不法行为。我司已就相关情况向公安机关报告，并积极配合公安机关的调查工作。\n同时，我司再次提醒广大客户，谨防电信诈骗及刷单骗局。如您有出行需求，请通过同程旅行官方网站、APP及微信小程序预订机票，并在支付款项前仔细核对订单及收款信息。\n请广大客户提高警惕，切莫上当受骗。\n",
-                    "r": "<p>&nbsp; &nbsp; &nbsp; &nbsp; 近日，有不法分子非法截取同程旅行支付页面进行诈骗，诱导受骗人为其支付机票订单获取非法收益。</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 同程旅行在此严正声明：我司系机票预订正规平台，坚决抵制各种利用我司平台实施诈骗的不法行为。我司已就相关情况向公安机关报告，并积极配合公安机关的调查工作。</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 同时，我司再次提醒广大客户，谨防电信诈骗及刷单骗局。如您有出行需求，请通过同程旅行官方网站、APP及微信小程序预订机票，并在支付款项前仔细核对订单及收款信息。</p>\n<p>&nbsp; &nbsp; &nbsp; &nbsp; 请广大客户提高警惕，切莫上当受骗。</p>\n<p>&nbsp;</p>",
-                    "p": 0,
-                    "u": "",
-                    "pu": 0,
-                    "popUpLimit": null,
-                    "nts": [
-                      "3"
-                    ],
-                    "ut": "2024-08-21",
-                    "rl": "",
-                    "rlc": "",
-                    "cs": [],
-                    "sut": 0,
-                    "links": []
-                  }
-                ],
-                "cqs": []
-              }
-            ]
-          }
-        ],
-        "cache_key": "",
-        "abCollections": [
-          {
-            "expNo": "20210114_DirectFlyRecommend",
-            "result": "B"
-          },
-          {
-            "expNo": "20220309_linjinCity",
-            "result": "A"
-          }
-        ],
-        "stu_page_url": "https://wx.17u.cn/kylinwechat/student?RefId=1037909833",
-        "logo_version": 2026073001,
-        "roundway_rec_position": {
-          "enable": true,
-          "theme_top": {
-            "enable": true,
-            "sub_title": "往返一起订：若去程航变或取消，返程免费退改",
-            "days": 7
-          },
-          "theme_middle": {
-            "enable": true,
-            "sub_title": "往返一起订：若去程航变或取消，返程免费退改",
-            "days": 7
-          },
-          "theme_bottom": {
-            "enable": true,
-            "sub_title": "往返一起订：若去程航变或取消，返程免费退改",
-            "days": 7
-          }
-        },
-        "stu_prompt": "学生特惠，购票立减￥50",
-        "com_rec_title": "超多省钱方案都在这里哦！",
-        "multipleSceneRecommends": [
-          {
-            "scene": "gnjp_book1_Book1PositionRank",
-            "products": [
-              {
-                "num": 1,
-                "name": "SX",
-                "pos": "A"
-              },
-              {
-                "num": 2,
-                "name": "JD",
-                "pos": "A"
-              },
-              {
-                "num": 0,
-                "name": "LJ",
-                "pos": "B"
-              },
-              {
-                "num": 0,
-                "name": "WFA",
-                "pos": "B"
-              },
-              {
-                "num": 0,
-                "name": "HC",
-                "pos": "B"
-              },
-              {
-                "num": 8,
-                "name": "DJ",
-                "pos": "B"
-              },
-              {
-                "num": 15,
-                "name": "WFB",
-                "pos": "B"
-              },
-              {
-                "num": 22,
-                "name": "FS",
-                "pos": "B"
-              },
-              {
-                "num": 29,
-                "name": "HS",
-                "pos": "B"
-              },
-              {
-                "num": 36,
-                "name": "LC",
-                "pos": "B"
-              },
-              {
-                "num": 36,
-                "name": "FXQ",
-                "pos": "B"
-              },
-              {
-                "num": 1,
-                "name": "WFC",
-                "pos": "C"
-              },
-              {
-                "num": 2,
-                "name": "ZT",
-                "pos": "D"
-              }
-            ]
-          }
-        ],
-        "common_activity": [],
-        "voucher": {
-          "vmp": 0,
-          "cmp": 0
-        },
-        "limitChallenge": null,
-        "priceTrend": null
-      },
-      "showType": 0,
-      "errorCode": "0",
-      "errorMessage": "请求成功",
-      "tracerId": "d5ad6be4-e5e5-4747-a373-9a7abf1125cd",
+      "tracerId": "7fc2c17b-2469-4d87-bf26-169678dccebe",
       "host": "::ffff:10.200.164.49",
       "iact": "0",
-      "timestamp": 1798371100090
+      "timestamp": 1798392972114
     }
   },
   {
@@ -21996,22 +22012,6 @@
     "data": {
       "code": 200,
       "msg": "ok"
-    }
-  },
-  {
-    "url": "https://apmfront.17u.cn/fms/h5multi-v2",
-    "data": {
-      "code": 200,
-      "msg": "ok"
-    }
-  },
-  {
-    "url": "https://wx.17u.cn/mihawkapi/ad/info",
-    "data": {
-      "success": false,
-      "status": "fail",
-      "message": "数据查询失败",
-      "code": 500
     }
   },
   {
