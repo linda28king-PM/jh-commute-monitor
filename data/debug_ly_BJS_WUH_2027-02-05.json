@@ -1,20 +1,5 @@
 [
   {
-    "url": "https://wx.17u.cn/flightbffv2/basic/last",
-    "data": {
-      "success": true,
-      "isTokenExpired": false,
-      "data": null,
-      "showType": 0,
-      "errorCode": "0",
-      "errorMessage": "请求成功",
-      "tracerId": "4a687fc6-5a7a-48e8-8fd2-d46556dba574",
-      "host": "::ffff:10.204.30.158",
-      "iact": "0",
-      "timestamp": 1798572048986
-    }
-  },
-  {
     "url": "https://wx.17u.cn/flightbffv2/book1/flights",
     "data": {
       "success": true,
@@ -52,16 +37,16 @@
           {
             "dd": "2027-02-02",
             "lp": 929,
-            "hlp": 1697
+            "hlp": 1700
           },
           {
             "dd": "2027-02-03",
-            "lp": 1004,
+            "lp": 770,
             "hlp": 1700
           },
           {
             "dd": "2027-02-04",
-            "lp": 550,
+            "lp": 570,
             "hlp": 1700
           },
           {
@@ -71,9 +56,9 @@
             "holidayName": "除夕",
             "tag": "休",
             "isStrong": true,
-            "ms": "1|480|550|480|16|CA8288||ut_user_new|||480|1|0|CA8288|2|0|TH||2026-12-30 03:20:49||2026-12-30 03:20:49|0|480|480",
+            "ms": "1|480|550|480|16|CA8288||ut_user_new|||480|1|0|CA8288|2|0|QJ||2026-12-30 11:58:28||2026-12-30 11:58:28|0|480|480",
             "hlp": 1145,
-            "hms": "1|1145|1990|1145|17|MU2560||ut_user_new|||1145|1|0|MU2560|2|0|XC||2026-12-30 03:20:49||2026-12-30 03:20:49|0|1145|1145"
+            "hms": "1|1145|1990|1145|17|MU2560||ut_user_new|||1145|1|0|MU2560|2|0|XC||2026-12-30 11:58:28||2026-12-30 11:58:28|0|1145|1145"
           },
           {
             "dd": "2027-02-06",
@@ -86,7 +71,7 @@
           },
           {
             "dd": "2027-02-07",
-            "lp": 350,
+            "lp": 320,
             "isHoliday": true,
             "holidayName": "",
             "tag": "休",
@@ -95,15 +80,6 @@
           },
           {
             "dd": "2027-02-08",
-            "lp": 300,
-            "isHoliday": true,
-            "holidayName": "",
-            "tag": "休",
-            "isStrong": true,
-            "hlp": 1145
-          },
-          {
-            "dd": "2027-02-09",
             "lp": 286,
             "isHoliday": true,
             "holidayName": "",
@@ -112,8 +88,17 @@
             "hlp": 1145
           },
           {
+            "dd": "2027-02-09",
+            "lp": 290,
+            "isHoliday": true,
+            "holidayName": "",
+            "tag": "休",
+            "isStrong": true,
+            "hlp": 1145
+          },
+          {
             "dd": "2027-02-10",
-            "lp": 300,
+            "lp": 286,
             "isHoliday": true,
             "holidayName": "",
             "tag": "休",
@@ -122,7 +107,7 @@
           },
           {
             "dd": "2027-02-11",
-            "lp": 300,
+            "lp": 330,
             "isHoliday": true,
             "holidayName": "",
             "tag": "休",
@@ -369,7 +354,7 @@
             ]
           }
         ],
-        "cache_key": "flight_7e5533478eb21478d187cb3be1b7d5add3eab5f4",
+        "cache_key": "flight_341fb233fa8b8085bd8274221edc747bd57af0c7",
         "tfs": [
           {
             "type": "9",
@@ -593,7 +578,7 @@
                 "dct": 1,
                 "atp": 1300,
                 "app": 0,
-                "not": "7",
+                "not": "6",
                 "pts": [
                   {
                     "tt": 2,
@@ -787,7 +772,7 @@
               "dct": 1,
               "atp": 1300,
               "app": 0,
-              "not": "7",
+              "not": "6",
               "pts": [
                 {
                   "tt": 2,
@@ -961,7 +946,7 @@
                 "dct": 1,
                 "atp": 1520,
                 "app": 0,
-                "not": "7",
+                "not": "6",
                 "pts": [
                   {
                     "tt": 2,
@@ -1183,7 +1168,7 @@
               "dct": 1,
               "atp": 1520,
               "app": 0,
-              "not": "7",
+              "not": "6",
               "pts": [
                 {
                   "tt": 2,
@@ -2424,6 +2409,18 @@
               {
                 "tt": 4,
                 "td": "无餐食"
+              },
+              {
+                "tt": 6,
+                "td": "航班廊桥率20%"
+              },
+              {
+                "tt": 7,
+                "td": "平均延误80分钟"
+              },
+              {
+                "tt": 9,
+                "td": "航班取消率5%"
               }
             ],
             "fs": [
@@ -2489,7 +2486,6 @@
                   {
                     "ft": 7,
                     "fcs": [
-                      "3",
                       "4",
                       "5",
                       "6",
@@ -2558,7 +2554,6 @@
                   {
                     "ft": 7,
                     "fcs": [
-                      "3",
                       "4",
                       "5",
                       "6",
@@ -2670,7 +2665,6 @@
                 {
                   "ft": 7,
                   "fcs": [
-                    "3",
                     "4",
                     "5",
                     "6",
@@ -2750,7 +2744,7 @@
               },
               {
                 "tt": 2,
-                "td": "机龄15.7年"
+                "td": "机龄15.8年"
               },
               {
                 "tt": 4,
@@ -3118,7 +3112,7 @@
               },
               {
                 "tt": 2,
-                "td": "机龄15.7年"
+                "td": "机龄15.8年"
               },
               {
                 "tt": 4,
@@ -3493,7 +3487,7 @@
               },
               {
                 "tt": 2,
-                "td": "机龄9.8年"
+                "td": "机龄9.5年"
               },
               {
                 "tt": 4,
@@ -6149,7 +6143,7 @@
               },
               {
                 "tt": 2,
-                "td": "机龄11.3年"
+                "td": "机龄11.4年"
               },
               {
                 "tt": 4,
@@ -6517,7 +6511,7 @@
               },
               {
                 "tt": 2,
-                "td": "机龄11.3年"
+                "td": "机龄11.4年"
               },
               {
                 "tt": 4,
@@ -6817,7 +6811,7 @@
               },
               {
                 "tt": 2,
-                "td": "机龄11.3年"
+                "td": "机龄11.4年"
               },
               {
                 "tt": 4,
@@ -7193,7 +7187,7 @@
               },
               {
                 "tt": 2,
-                "td": "机龄11.3年"
+                "td": "机龄11.4年"
               },
               {
                 "tt": 4,
@@ -9887,7 +9881,7 @@
               },
               {
                 "tt": 2,
-                "td": "机龄13.6年"
+                "td": "机龄13.5年"
               },
               {
                 "tt": 4,
@@ -10255,7 +10249,7 @@
               },
               {
                 "tt": 2,
-                "td": "机龄13.6年"
+                "td": "机龄13.5年"
               },
               {
                 "tt": 4,
@@ -16882,7 +16876,7 @@
               },
               {
                 "tt": 2,
-                "td": "机龄14.8年"
+                "td": "机龄14.9年"
               },
               {
                 "tt": 4,
@@ -17234,7 +17228,7 @@
               },
               {
                 "tt": 2,
-                "td": "机龄14.8年"
+                "td": "机龄14.9年"
               },
               {
                 "tt": 4,
@@ -18915,7 +18909,7 @@
               },
               {
                 "tt": 2,
-                "td": "机龄14.9年"
+                "td": "机龄14.7年"
               },
               {
                 "tt": 4,
@@ -19277,7 +19271,7 @@
               },
               {
                 "tt": 2,
-                "td": "机龄14.9年"
+                "td": "机龄14.7年"
               },
               {
                 "tt": 4,
@@ -19695,17 +19689,25 @@
       "showType": 0,
       "errorCode": "0",
       "errorMessage": "请求成功",
-      "tracerId": "4a687fc6-5a7a-48e8-8fd2-d46556dba574",
-      "host": "::ffff:10.204.30.158",
+      "tracerId": "553731c4-268f-4adf-861d-49e625ebd002",
+      "host": "::ffff:10.215.235.4",
       "iact": "0",
-      "timestamp": 1798572049070
+      "timestamp": 1798603108746
     }
   },
   {
-    "url": "https://apmfront.17u.cn/fms/h5multi-v2",
+    "url": "https://wx.17u.cn/flightbffv2/basic/last",
     "data": {
-      "code": 200,
-      "msg": "ok"
+      "success": true,
+      "isTokenExpired": false,
+      "data": null,
+      "showType": 0,
+      "errorCode": "0",
+      "errorMessage": "请求成功",
+      "tracerId": "553731c4-268f-4adf-861d-49e625ebd002",
+      "host": "::ffff:10.204.93.205",
+      "iact": "0",
+      "timestamp": 1798603109037
     }
   },
   {
@@ -19731,10 +19733,10 @@
       "showType": 0,
       "errorCode": "0",
       "errorMessage": "请求成功",
-      "tracerId": "4a687fc6-5a7a-48e8-8fd2-d46556dba574",
-      "host": "::ffff:10.220.160.85",
+      "tracerId": "553731c4-268f-4adf-861d-49e625ebd002",
+      "host": "::ffff:10.204.168.221",
       "iact": "0",
-      "timestamp": 1798572049737
+      "timestamp": 1798603109253
     }
   },
   {
@@ -19919,10 +19921,17 @@
       "showType": 0,
       "errorCode": "0",
       "errorMessage": "请求成功",
-      "tracerId": "4a687fc6-5a7a-48e8-8fd2-d46556dba574",
-      "host": "::ffff:10.200.164.49",
+      "tracerId": "553731c4-268f-4adf-861d-49e625ebd002",
+      "host": "::ffff:10.206.0.7",
       "iact": "0",
-      "timestamp": 1798572049772
+      "timestamp": 1798603109263
+    }
+  },
+  {
+    "url": "https://apmfront.17u.cn/fms/h5multi-v2",
+    "data": {
+      "code": 200,
+      "msg": "ok"
     }
   },
   {
@@ -19939,7 +19948,7 @@
       "isTokenExpired": false,
       "data": {
         "ec": 0,
-        "tId": "37286c12ed9e612d0099133978316b4f",
+        "tId": "6278863e5f1b6ef5096370e9e445d40a",
         "d": "BJS",
         "a": "WUH",
         "dac": "",
@@ -20047,12 +20056,12 @@
               {
                 "lpt": 11,
                 "ccid": 1,
-                "atp": 835,
+                "atp": 839,
                 "not": "A",
                 "tda": 0,
                 "tags": [
-                  "3sTEBzCRbinkbdcpdBLTjnLyfdCa0zWq44xN30qKxj5KSsHaRcHSynIJ41pEmCRWbWXgbwCTv4mcay7o4oYUmQC7JKG5gOQRO0P3kymvxJtCJS8Oovun8o25xhhnZGTyofi0xyEDdmxiSvAdoC2oKb0",
-                  "TkovzJfb2o2wKOyFkkDUGhq1EjwouLaYzPqvc8r3bEnnF6h6x50GQHtn3ihKzIoeZ0UwdVCd79C5WUIybDANk7LJrcUPxB3JL4boqR1VHpUWOBYItLFWdBFBDY4roo2a7DJUzfO3SvGIvwlCPW9BnH1"
+                  "3sTEBzCRbinkbdcpdBLTjmASPHPrQc25OiI1Z7tfBAI62yFUzkH5FzloIWcR7C2qaRPhIoVC3MbUXqRXsTOV6vMSjcMQbyIecrZtUCgCCXP2jqfzlpMdgEGf7q6YJFHM9TbTVUvZ4GtNTBvttodADL0",
+                  "oQCpcg2Xr1CrK5HySOIGcDad06ILFx47vGe233x9LL2ZF9VZjrN2WmfZ6lZr1zS0etTBngQ1TPgMuYvZRf4gNorgYxDzFyDwJ9A4oMvczti8tq1DgVmtRNyq2kqde3FPZmhywyHrHD5jzja7uE8IFq7"
                 ],
                 "pts": [
                   {
@@ -20087,14 +20096,14 @@
                 "fcd": false,
                 "dup": false,
                 "brs": [],
-                "sp": 820,
+                "sp": 824,
                 "dps": {
-                  "mdp": 820,
-                  "bdp": 835,
+                  "mdp": 824,
+                  "bdp": 839,
                   "datpd": 0,
                   "iap": false
                 },
-                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":835,\"dfp\":480,\"cdp\":820,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
+                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":839,\"dfp\":480,\"cdp\":824,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
                 "pa": 15,
                 "$fwbqRawsLenForMulti": 0,
                 "fwbqRaws": "",
@@ -20110,7 +20119,7 @@
                 ],
                 "$showHxj": {
                   "showInMts": false,
-                  "showPrice": 835
+                  "showPrice": 839
                 },
                 "$ptStyle": "pt24",
                 "$showFwbqsInMulti": false,
@@ -20242,12 +20251,12 @@
               {
                 "lpt": 11,
                 "ccid": 1,
-                "atp": 835,
+                "atp": 839,
                 "not": "A",
                 "tda": 0,
                 "tags": [
-                  "3sTEBzCRbinkbdcpdBLTjnLyfdCa0zWq44xN30qKxj5KSsHaRcHSynIJ41pEmCRWa4ba5vA7zguBLdXI8fhWtPKYppGzfY6D33VxBkXeSU5i96QHFMQyxMzjAjyc9aE4FsX4IImOgXPO08IyTlC8zsS1",
-                  "TkovzJfb2o2wKOyFkkDUGhq1EjwouLaYzPqvc8r3bEnnF6h6x50GQHtn3ihKzIoeZ0UwdVCd79C5WUIybDANk7LJrcUPxB3JL4boqR1VHpUWOBYItLFWdBFBDY4roo2a7DJUzfO3SvGIvwlCPW9BnH1"
+                  "3sTEBzCRbinkbdcpdBLTjmASPHPrQc25OiI1Z7tfBAI62yFUzkH5FzloIWcR7C2qbfbrzsYEDb8JsaUzeySQ588NRO1wK17KxOTIu3zStUBJOLKN9RZaXFzzwzKdftnsyhzjkJFAi3yFnzTTws4F8Ld6",
+                  "oQCpcg2Xr1CrK5HySOIGcDad06ILFx47vGe233x9LL2ZF9VZjrN2WmfZ6lZr1zS0etTBngQ1TPgMuYvZRf4gNorgYxDzFyDwJ9A4oMvczti8tq1DgVmtRNyq2kqde3FPZmhywyHrHD5jzja7uE8IFq7"
                 ],
                 "pts": [
                   {
@@ -20283,14 +20292,14 @@
                 "fcd": false,
                 "dup": false,
                 "brs": [],
-                "sp": 820,
+                "sp": 824,
                 "dps": {
-                  "mdp": 820,
-                  "bdp": 835,
+                  "mdp": 824,
+                  "bdp": 839,
                   "datpd": 0,
                   "iap": false
                 },
-                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":835,\"dfp\":480,\"cdp\":820,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
+                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":839,\"dfp\":480,\"cdp\":824,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
                 "pa": 15,
                 "$fwbqRawsLenForMulti": 0,
                 "fwbqRaws": "",
@@ -20306,7 +20315,7 @@
                 ],
                 "$showHxj": {
                   "showInMts": false,
-                  "showPrice": 835
+                  "showPrice": 839
                 },
                 "$ptStyle": "pt24",
                 "$showFwbqsInMulti": false,
@@ -20443,12 +20452,12 @@
               {
                 "lpt": 11,
                 "ccid": 1,
-                "atp": 1316,
-                "not": "1",
+                "atp": 1403,
+                "not": "4",
                 "tda": 0,
                 "tags": [
-                  "LLBy5Xmv5meP5Fy4ue60IHCI2uyS0UvsM8kAb9VGWjshiBgGy7DMttwTnmyvR8lWrwlHEhMhDJR8yQiVvtayCbkGLNQdYBisfBzE5mrRsc0mHsJVXl7uZb0EaAQJCmwxHuISjqXv7XUspOl7yXMjikV",
-                  "NndG28d9r5LRRgyz7z3zXuTbUkYT4WY5gMajFgUMpz2JdKCG0Ihaif9PkRhtTeeZ45H7IgxZ1t1LMKn9YNiFbgHLxzZcIo7tR8ZAO2GrPjz8Nz6v4aiez1GKicEjxlaG1Unhq34yMAqzbe0DsUitutg0"
+                  "bfAGOe5K1isPeRKKU7HzhM1Lau3rUweyEktoImfywcOQlD518YvB8EGyPPQ1NRKkoqYofUkpahewrJNEiygVGd71zicDKkD9A9MP9siBmI40IllpsTOYbs8GXwcOtR27x55upV1L5xWSuclxNdTakw1",
+                  "NndG28d9r5LRRgyz7z3zXuVFsqptic9UgKgszT2BtzRrr2xdofvkh7wxXPxOGpxywzfDxeX2ysYm6ayyaMq2TWb4gecO2JYyBqe5YP6zlbqBd15qTh2MQ1rWofhedwdJjyHL4Fh0UC6wMgMezqFYVKKF"
                 ],
                 "pts": [
                   {
@@ -20490,14 +20499,14 @@
                     "cn": -1
                   }
                 ],
-                "sp": 1301,
+                "sp": 1388,
                 "dps": {
-                  "mdp": 1301,
-                  "bdp": 1316,
+                  "mdp": 1388,
+                  "bdp": 1403,
                   "datpd": 0,
                   "iap": false
                 },
-                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":1316,\"dfp\":480,\"cdp\":1301,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
+                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":1403,\"dfp\":480,\"cdp\":1388,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
                 "pa": 15,
                 "rts": [],
                 "$fwbqRawsLenForMulti": 0,
@@ -20513,7 +20522,7 @@
                 ],
                 "$showHxj": {
                   "showInMts": false,
-                  "showPrice": 1316
+                  "showPrice": 1403
                 },
                 "$ptStyle": "pt24",
                 "$showFwbqsInMulti": false,
@@ -20525,12 +20534,12 @@
               {
                 "lpt": 2,
                 "ccid": 2,
-                "atp": 1990,
+                "atp": 2080,
                 "not": "2",
                 "tda": 0,
                 "tags": [
-                  "1wXzVu4X1cZFxOGHKR3zdTGhTppUI4YTnHzPyzqhJXn61qUnguJXeQjkUAzADqCuT15gDsrTi8i6e2io0FJRzzgARDDINbCLQafyczjHQUcREnfNDkD9bq0o6fafAFVufnbKz5nBlLsFTvxNzD5wyaS3",
-                  "RSLU9MmoCWzGbHy8lLsg8SXBacLJyuyxGma03TLOo91HgZrDaw3WceSF5Nga8diG0OAQT6NIQyPD8plHcfynfeUc7WxEC51fJvNByz5DerSapZup3grraZ2rgk5Tbf4t08suIPwurVog5yLsOx6RbKF"
+                  "Wwz9Bd9oZr0zOLfEOyTPldEzqdxQ0CivBp5n54uwNk0JCEHmg0Bft6hQGsUIb3RZM8CymwmpqWpqbuLXzKkMzwwvDWlrj8dTgdW9ue04z6Nzhd34yXWJH3VlSOs6pspv0HA0fkJbaVAUAcwUMcEgc6D",
+                  "RSLU9MmoCWzGbHy8lLsg8VdordvTEDbDRy08DiYyXYN4GbxISR8QlA1HYS34rIP3W92lBrbB3o7vgefHZTPicBy4kIKZBozzJII8wb6Z4v0iVTZnNqFLIpIss7VDcT8hOosyOv98uTUKdd5t0bkpynC"
                 ],
                 "pts": [
                   {
@@ -20566,7 +20575,7 @@
                     "cn": -1
                   }
                 ],
-                "sp": 1990,
+                "sp": 2080,
                 "pa": 0,
                 "rts": [],
                 "$fwbqRawsLenForMulti": 0,
@@ -20736,8 +20745,8 @@
                 "not": "1",
                 "tda": 0,
                 "tags": [
-                  "CQ3HHhdRb0TjxDA0malUR3KllU2hmqNvSrsImVZSea9JzfVB9JYPBrq74cHaEFaDvasNKxGWqBP3eZmdqYymu12nc0o1yZDWYjwRAp6Mz0n4G6LdGCCQ7utH0P9Ndx51LeB4M85SuVuVJsVl97RswO",
-                  "VUM9wmpiefMPEiNxAsMWqF1SX8AJtq5P9GiUU2w0XpRp1xJuRM1nhmfWm5VVjzhSdhtBQCjVZ7axyHuY3TQeoBbYvbpyUQP0tEQTlCizlIRzHK7y0YXYThfug92Vw7nDVZX8QazVYTq9YoOJ2lLqLR5"
+                  "CQ3HHhdRb0TjxDA0malUR0uh194D09iVzRHTQ2pCztDPpXSEmAAMa8GfIJD158ZjWoJvHdVJCnmQFwXh7mcfSE7RFzuAITAJiAIBpa8N0ft8r4tD5UeMyPVhLywsMlNBF6P5YeSnwdUgkfuUFLkgMn0",
+                  "VUM9wmpiefMPEiNxAsMWqC6rxmrIDU0IMsmza7vl4XxadBbnrKD8MeJi0pUIv0JJ6Qd1LK3fwPRhxLPkgYjF7XLyDflEMVhrWUaQVMkdYB7iE53iytoNZFwlcdjU6IwPegGfAAMcM1VG2AXX0fcMW4"
                 ],
                 "pts": [
                   {
@@ -20798,8 +20807,8 @@
                 "not": "2",
                 "tda": 0,
                 "tags": [
-                  "P0grGHq6zzoytuQceWZzVJ9XkkghlRoWfISjzW4GxMD7WPI4MOxWHoxNkLOJZErx5uEWByc5y9ZupVtp62kTujg4yEPaFfPrcONU1En87pUjKKSyZX8dN4wjpuc2DIZzpXNGDbzU7mDhoNNItREAqLj1",
-                  "pXvlKQXBlVjnhhzSElMb2Zus8jg1CZRvomzT0F2GsrVeJBh7GASl3KlLiO6PtmNOvd6SXt7uiV63qT7iZRDyv7CaJmyYvezNcHpQX6apxVCheT2dtjTl2Ef3XYczebKpKyHszhLtyaPHOJVUHurzpat"
+                  "P0grGHq6zzoytuQceWZzVJmJkp9yYtI4c3Be2rGIi68opzydsbJvrbqlqvRKorgfxATmQ4P2Os8rzQW7QEeE0TpaeEnGQwnnFO8Zu0rYbfVlPIlT6vRdquE8l74GOjK38T3NZMeetzcYDxkWWbFj3kK",
+                  "pXvlKQXBlVjnhhzSElMb2b5CYE3KbH7Az2A94frppm3uc5nof6sbSC3TFmoyj6MxUOEbrtfdBvwLFgDQz6XbhzKzV2cqiiuB0ZIvvJTy3UyGaPSeuCSr7LlezwtpX5Fg9Fw9vXZg0KWzqHzV4I0FkUa0"
                 ],
                 "pts": [
                   {
@@ -20955,12 +20964,12 @@
                 "fd": "南方航空"
               },
               {
-                "fc": "SC",
-                "fd": "山东航空"
-              },
-              {
                 "fc": "MU",
                 "fd": "东方航空"
+              },
+              {
+                "fc": "SC",
+                "fd": "山东航空"
               }
             ]
           },
@@ -21010,8 +21019,8 @@
             ]
           }
         ],
-        "lp": 835,
-        "ms": "835|JD5905,CZ3784|HGH|1|",
+        "lp": 839,
+        "ms": "839|JD5905,CZ3784|HGH|1|",
         "cls": [
           {
             "code": "fcfr",
@@ -21051,7 +21060,7 @@
           "luggageAgain": "重新托运行李",
           "check": "转机免安检"
         },
-        "lowestBdp": 835,
+        "lowestBdp": 839,
         "insertIndexes": [],
         "hasPosition": false,
         "ffoc": {
@@ -21073,10 +21082,10 @@
       "showType": 0,
       "errorCode": "0",
       "errorMessage": "请求成功",
-      "tracerId": "4a687fc6-5a7a-48e8-8fd2-d46556dba574",
-      "host": "::ffff:10.215.235.4",
+      "tracerId": "553731c4-268f-4adf-861d-49e625ebd002",
+      "host": "::ffff:10.214.186.223",
       "iact": "0",
-      "timestamp": 1798572049941
+      "timestamp": 1798603109393
     }
   },
   {
@@ -21092,7 +21101,7 @@
         "bgImgUrl": "",
         "advertises": [],
         "associatePositions": null,
-        "biRequestId": "f737f326-3c9c-4bc6-b7ca-64a8a73fb1bb",
+        "biRequestId": "026c1eb6-fba8-44db-8277-bccdcd9f3787",
         "biExpNo": null,
         "prizeCount": null,
         "title": "",
