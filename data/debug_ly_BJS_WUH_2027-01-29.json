@@ -8,10 +8,10 @@
       "showType": 0,
       "errorCode": "0",
       "errorMessage": "请求成功",
-      "tracerId": "68b2ab18-1e03-4284-88d7-c0f44b80aa15",
-      "host": "::ffff:10.204.110.50",
+      "tracerId": "b7482ae4-0fa5-4027-87c9-a1c1bae59d89",
+      "host": "::ffff:10.204.93.205",
       "iact": "0",
-      "timestamp": 1798777296851
+      "timestamp": 1798809496530
     }
   },
   {
@@ -37,7 +37,7 @@
           },
           {
             "dd": "2027-01-24",
-            "lp": 530,
+            "lp": 510,
             "hlp": 1145
           },
           {
@@ -47,7 +47,7 @@
           },
           {
             "dd": "2027-01-26",
-            "lp": 530,
+            "lp": 510,
             "hlp": 1145
           },
           {
@@ -57,19 +57,19 @@
           },
           {
             "dd": "2027-01-28",
-            "lp": 530,
+            "lp": 510,
             "hlp": 1145
           },
           {
             "dd": "2027-01-29",
             "lp": 640,
-            "ms": "2|640|640|700|35|SC7602,SC7931|YNT|ut_user_new|||700|1|0|HU6109|0|2||||2027-01-01 10:16:57|2027-01-01 12:21:37|0|700|700",
+            "ms": "2|640|640|700|35|SC7602,SC7931|YNT|ut_user_new|||700|1|0|HU6109|0|2||||2027-01-01 19:48:16|2027-01-01 21:18:16|0|700|700",
             "hlp": 1248,
-            "hms": "1|1248|1410|1248|18|MU2460||ut_user_new|||1248|1|0|MU2460|2|0|XC||2027-01-01 12:21:36||2027-01-01 12:21:37|0|1248|1248"
+            "hms": "1|1248|1410|1248|18|MU2460||ut_user_new|||1248|1|0|MU2460|2|0|XC||2027-01-01 21:18:16||2027-01-01 21:18:16|0|1248|1248"
           },
           {
             "dd": "2027-01-30",
-            "lp": 640,
+            "lp": 510,
             "hlp": 1248
           },
           {
@@ -84,12 +84,12 @@
           {
             "dd": "2027-02-01",
             "lp": 760,
-            "hlp": 1697
+            "hlp": 1910
           },
           {
             "dd": "2027-02-02",
-            "lp": 760,
-            "hlp": 1697
+            "lp": 935,
+            "hlp": 1700
           },
           {
             "dd": "2027-02-03",
@@ -341,7 +341,7 @@
             ]
           }
         ],
-        "cache_key": "flight_7b3795a9c4d8774bc7b8e97f96d2b5bbbaea4d76",
+        "cache_key": "flight_9cc629860b978ea07058b8478b327de8e039a5d9",
         "tfs": [
           {
             "type": "9",
@@ -932,7 +932,7 @@
                 "dct": 1,
                 "atp": 1300,
                 "app": 0,
-                "not": "4",
+                "not": "3",
                 "pts": [
                   {
                     "tt": 2,
@@ -1126,7 +1126,7 @@
               "dct": 1,
               "atp": 1300,
               "app": 0,
-              "not": "4",
+              "not": "3",
               "pts": [
                 {
                   "tt": 2,
@@ -1300,7 +1300,7 @@
                 "dct": 1,
                 "atp": 1520,
                 "app": 0,
-                "not": "4",
+                "not": "3",
                 "pts": [
                   {
                     "tt": 2,
@@ -1522,7 +1522,7 @@
               "dct": 1,
               "atp": 1520,
               "app": 0,
-              "not": "4",
+              "not": "3",
               "pts": [
                 {
                   "tt": 2,
@@ -19598,74 +19598,10 @@
       "showType": 0,
       "errorCode": "0",
       "errorMessage": "请求成功",
-      "tracerId": "68b2ab18-1e03-4284-88d7-c0f44b80aa15",
-      "host": "::ffff:10.204.25.223",
+      "tracerId": "b7482ae4-0fa5-4027-87c9-a1c1bae59d89",
+      "host": "::ffff:10.200.193.254",
       "iact": "0",
-      "timestamp": 1798777297031
-    }
-  },
-  {
-    "url": "https://apmfront.17u.cn/fms/h5multi-v2",
-    "data": {
-      "code": 200,
-      "msg": "ok"
-    }
-  },
-  {
-    "url": "https://wx.17u.cn/mihawkapi/ad/info",
-    "data": {
-      "success": true,
-      "status": "success",
-      "code": 200,
-      "data": {
-        "positionCode": "TOUCH_Flight_Single_B1Banner",
-        "redirectPositionCode": null,
-        "displayType": 1,
-        "bgImgUrl": "",
-        "advertises": [],
-        "associatePositions": null,
-        "biRequestId": "8cca9b8c-6f03-4d9c-b8f0-34808b0cfb29",
-        "biExpNo": null,
-        "prizeCount": null,
-        "title": "",
-        "remark": "",
-        "jumpUrl": null,
-        "cpAbExp": null,
-        "ext": {},
-        "config": {
-          "closeDelay": 1,
-          "carouselDelay": 4
-        }
-      }
-    }
-  },
-  {
-    "url": "https://wx.17u.cn/mihawkapi/ad/info",
-    "data": {
-      "success": false,
-      "status": "fail",
-      "message": "数据查询失败",
-      "code": 500
-    }
-  },
-  {
-    "url": "https://wx.17u.cn/flightbffv2/book1/configs",
-    "data": {
-      "success": true,
-      "isTokenExpired": false,
-      "data": {
-        "isUseVOIP": false,
-        "adv": null,
-        "spb": false,
-        "abs": null
-      },
-      "showType": 0,
-      "errorCode": "0",
-      "errorMessage": "请求成功",
-      "tracerId": "68b2ab18-1e03-4284-88d7-c0f44b80aa15",
-      "host": "::ffff:10.204.110.50",
-      "iact": "0",
-      "timestamp": 1798777297527
+      "timestamp": 1798809496656
     }
   },
   {
@@ -19876,10 +19812,74 @@
       "showType": 0,
       "errorCode": "0",
       "errorMessage": "请求成功",
-      "tracerId": "68b2ab18-1e03-4284-88d7-c0f44b80aa15",
-      "host": "::ffff:10.214.154.51",
+      "tracerId": "b7482ae4-0fa5-4027-87c9-a1c1bae59d89",
+      "host": "::ffff:10.204.110.50",
       "iact": "0",
-      "timestamp": 1798777297556
+      "timestamp": 1798809497234
+    }
+  },
+  {
+    "url": "https://wx.17u.cn/mihawkapi/ad/info",
+    "data": {
+      "success": true,
+      "status": "success",
+      "code": 200,
+      "data": {
+        "positionCode": "TOUCH_Flight_Single_B1Banner",
+        "redirectPositionCode": null,
+        "displayType": 1,
+        "bgImgUrl": "",
+        "advertises": [],
+        "associatePositions": null,
+        "biRequestId": "d628228b-0216-4e6c-aec7-9748c95ecba6",
+        "biExpNo": null,
+        "prizeCount": null,
+        "title": "",
+        "remark": "",
+        "jumpUrl": null,
+        "cpAbExp": null,
+        "ext": {},
+        "config": {
+          "closeDelay": 1,
+          "carouselDelay": 4
+        }
+      }
+    }
+  },
+  {
+    "url": "https://wx.17u.cn/mihawkapi/ad/info",
+    "data": {
+      "success": false,
+      "status": "fail",
+      "message": "数据查询失败",
+      "code": 500
+    }
+  },
+  {
+    "url": "https://apmfront.17u.cn/fms/h5multi-v2",
+    "data": {
+      "code": 200,
+      "msg": "ok"
+    }
+  },
+  {
+    "url": "https://wx.17u.cn/flightbffv2/book1/configs",
+    "data": {
+      "success": true,
+      "isTokenExpired": false,
+      "data": {
+        "isUseVOIP": false,
+        "adv": null,
+        "spb": false,
+        "abs": null
+      },
+      "showType": 0,
+      "errorCode": "0",
+      "errorMessage": "请求成功",
+      "tracerId": "b7482ae4-0fa5-4027-87c9-a1c1bae59d89",
+      "host": "::ffff:10.206.0.7",
+      "iact": "0",
+      "timestamp": 1798809497322
     }
   },
   {
@@ -19889,7 +19889,7 @@
       "isTokenExpired": false,
       "data": {
         "ec": 0,
-        "tId": "fcdf3fda7c9f046df14de5fa4b9e5ebd",
+        "tId": "1cedbafd248ad54957742a313fdb3b6e",
         "d": "BJS",
         "a": "WUH",
         "dac": "",
@@ -20002,12 +20002,12 @@
               {
                 "lpt": 11,
                 "ccid": 1,
-                "atp": 745,
+                "atp": 742,
                 "not": "A",
                 "tda": 0,
                 "tags": [
-                  "YUNOeWNNF4Zk0Qqzzc6fzaDYK6j07rQy30qYKZS8xPc2ZDNlNukSPjYh2zCap4vbi2LDKJNETai4olE99LfsCBYXmm0iOEJ0jAZCUz1Z9J0WLsaiphuLpf6idy9MaUDRTyM3KwJlanVyyuuZ4886Gzm0",
-                  "zvc1eJyhLRAtS9mJ1QoU9rYqrrUQZ7uhrAzL2YycbXy3nM2s8bIBGXXcOauTlRQ1kh3DbrlsaQhdipicHeXlb0UwYvoFF7bl77H8XIjILyXzs9iBv6xl7dGiXk1swkGfCMge9kLiUeL5ngfFrMJ94M3"
+                  "YUNOeWNNF4Zk0Qqzzc6fzb9fB2QQIPltNwjnzaFj3tKZqfzOFggcRf5qTop84LkwWuczAosbxSMSSOXKZT93C7OhTjKyKZruUuUhiEqbz5I7T6s0qmPnj5bQxVwrCjJPUgCLn310n6jpo6N9zOVeOUC",
+                  "YAk0w7BeWNVhfhByUSFzm3zqexJjWztpcLcAlwZh2lWk6TPRvCCDXCwocOmyaMOjBp6mm7qAFjy9zrIifP8uZ0i9lE0GsAPdJynLvx4tQxzJooVLYsS1ii2dPTIb1vLzeJTnZLPS2hvosbha9yE4Jo40"
                 ],
                 "pts": [
                   {
@@ -20055,14 +20055,14 @@
                     "cn": -1
                   }
                 ],
-                "sp": 730,
+                "sp": 727,
                 "dps": {
-                  "mdp": 730,
-                  "bdp": 745,
+                  "mdp": 727,
+                  "bdp": 742,
                   "datpd": 0,
                   "iap": false
                 },
-                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":745,\"dfp\":700,\"cdp\":730,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
+                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":742,\"dfp\":700,\"cdp\":727,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
                 "pa": 15,
                 "$fwbqRawsLenForMulti": 0,
                 "fwbqRaws": "",
@@ -20078,7 +20078,7 @@
                 ],
                 "$showHxj": {
                   "showInMts": false,
-                  "showPrice": 745
+                  "showPrice": 742
                 },
                 "$ptStyle": "pt24",
                 "$showFwbqsInMulti": false,
@@ -20094,8 +20094,8 @@
                 "not": "5",
                 "tda": 0,
                 "tags": [
-                  "yUDcy6rWjEOBsUdcHz2ZFYK8woteyt8Cgny4AJLgtMq6DjezdswbFXo98wpNGm3OwIdgD77HxUug134nXuv63un3fosrvXTfmzWxRNLSjzHtgfldyNjrcwKh4g0N65xodXJSnX8St6oDgd9BfKQ0xUK",
-                  "hALsDy7qnbxm2HF6guIHNZRWfCqLCIKeQoQ3bFigURWJIYyDtYywqakJZ3mLnSzGaBdRjNkOQUkxGAr5lMPAzmOYoXaK0jb7I5QyyvddX8I8kpJDqGgHjE5siN2G7WqgPwCmzWPmgRdhlG1CALyF5cC"
+                  "yUDcy6rWjEOBsUdcHz2ZFY5iyb5ZOzEVC5nDrTD4yCARQbPZAFkrenco645e8zy1zrxbsyCktUICyjLAq8UbQZfGcTx1sNDrzVpi52cSo4tfkssbgUfXZAa8zmbv2kgY4DBHyopPMSHyKoUHDtrGXX6F",
+                  "oqY9tkhqB51rogFvtYLcaXsyGgYqBBVSiVNWYTHGw1kvfn7br0I5C84jdD33PmfxnQinMvNfxzJyuJSAnyUytYXN8F7sANI0j9BNAIHymtyt1XW7cVQChpUXezMnzQPxkjn2Xy62sCgLxysTT2vZhWW1"
                 ],
                 "pts": [
                   {
@@ -20292,12 +20292,12 @@
               {
                 "lpt": 11,
                 "ccid": 1,
-                "atp": 745,
+                "atp": 742,
                 "not": "A",
                 "tda": 0,
                 "tags": [
-                  "YUNOeWNNF4Zk0Qqzzc6fzaDYK6j07rQy30qYKZS8xPc2ZDNlNukSPjYh2zCap4vbi2LDKJNETai4olE99LfsCBYXmm0iOEJ0jAZCUz1Z9J0WLsaiphuLpf6idy9MaUDRTyM3KwJlanVyyuuZ4886Gzm0",
-                  "zvc1eJyhLRAtS9mJ1QoU9rYqrrUQZ7uhrAzL2YycbXy3nM2s8bIBGXXcOauTlRQ1kh3DbrlsaQhdipicHeXlb0UwYvoFF7bl77H8XIjILyXzs9iBv6xl7dGiXk1swkGfCMge9kLiUeL5ngfFrMJ94M3"
+                  "YUNOeWNNF4Zk0Qqzzc6fzb9fB2QQIPltNwjnzaFj3tKZqfzOFggcRf5qTop84LkwWuczAosbxSMSSOXKZT93C7OhTjKyKZruUuUhiEqbz5I7T6s0qmPnj5bQxVwrCjJPUgCLn310n6jpo6N9zOVeOUC",
+                  "YAk0w7BeWNVhfhByUSFzm3zqexJjWztpcLcAlwZh2lWk6TPRvCCDXCwocOmyaMOjBp6mm7qAFjy9zrIifP8uZ0i9lE0GsAPdJynLvx4tQxzJooVLYsS1ii2dPTIb1vLzeJTnZLPS2hvosbha9yE4Jo40"
                 ],
                 "pts": [
                   {
@@ -20345,14 +20345,14 @@
                     "cn": -1
                   }
                 ],
-                "sp": 730,
+                "sp": 727,
                 "dps": {
-                  "mdp": 730,
-                  "bdp": 745,
+                  "mdp": 727,
+                  "bdp": 742,
                   "datpd": 0,
                   "iap": false
                 },
-                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":745,\"dfp\":700,\"cdp\":730,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
+                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":742,\"dfp\":700,\"cdp\":727,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
                 "pa": 15,
                 "$fwbqRawsLenForMulti": 0,
                 "fwbqRaws": "",
@@ -20368,7 +20368,7 @@
                 ],
                 "$showHxj": {
                   "showInMts": false,
-                  "showPrice": 745
+                  "showPrice": 742
                 },
                 "$ptStyle": "pt24",
                 "$showFwbqsInMulti": false,
@@ -20384,8 +20384,8 @@
                 "not": "5",
                 "tda": 0,
                 "tags": [
-                  "yUDcy6rWjEOBsUdcHz2ZFYK8woteyt8Cgny4AJLgtMq6DjezdswbFXo98wpNGm3OwIdgD77HxUug134nXuv63un3fosrvXTfmzWxRNLSjzHtgfldyNjrcwKh4g0N65xodXJSnX8St6oDgd9BfKQ0xUK",
-                  "hALsDy7qnbxm2HF6guIHNZRWfCqLCIKeQoQ3bFigURWJIYyDtYywqakJZ3mLnSzGaBdRjNkOQUkxGAr5lMPAzmOYoXaK0jb7I5QyyvddX8I8kpJDqGgHjE5siN2G7WqgPwCmzWPmgRdhlG1CALyF5cC"
+                  "yUDcy6rWjEOBsUdcHz2ZFY5iyb5ZOzEVC5nDrTD4yCARQbPZAFkrenco645e8zy1zrxbsyCktUICyjLAq8UbQZfGcTx1sNDrzVpi52cSo4tfkssbgUfXZAa8zmbv2kgY4DBHyopPMSHyKoUHDtrGXX6F",
+                  "oqY9tkhqB51rogFvtYLcaXsyGgYqBBVSiVNWYTHGw1kvfn7br0I5C84jdD33PmfxnQinMvNfxzJyuJSAnyUytYXN8F7sANI0j9BNAIHymtyt1XW7cVQChpUXezMnzQPxkjn2Xy62sCgLxysTT2vZhWW1"
                 ],
                 "pts": [
                   {
@@ -20581,12 +20581,12 @@
               {
                 "lpt": 11,
                 "ccid": 1,
-                "atp": 826,
+                "atp": 825,
                 "not": "A",
                 "tda": 0,
                 "tags": [
-                  "XOjfI2Ses2Wit1cnWHCqXrNXzyzxi6TZhiigHj9QFgTTB97ohPVGMXG1hwYEaFsxrQg6yf7zB8nM4tS5c512iDmV33BVFB73vjl2CjQ7p3qgRbvjxAVsu6y3ay8yW6hzI0fyM1GYzxzDZu8ceqeCehy7",
-                  "oqvhmK80o15qdI7NuG2HFFjZrITUwwcMc59jXv3nc65kBMYssAurKyVIO4y3VbgrTkt51PsW2AnTbOrbnfHNohsX0WohJ9zHxdHObpJmIvBM0zJRDUSgzLpIurstkxEQUj67S3RsyxrCiPWZsWIHJV1"
+                  "XOjfI2Ses2Wit1cnWHCqXrJJRjDUvz83coEiIrZy6ymJnulyGPvIfCYwbAHe98Rv3xXUZzqOUx5nauCbumEXHUkIanF93fbt7O8M4LC3b5Tfg0FAynAUNMdaT8gjLZaCzbeo93nuy1IdGeiyazuzzLp0",
+                  "7O3PY598UUhtykBQCXlraqlswgxF4Scxyvv6ptyOOzSzH0qZo77KNlXO17dQ7ub0OVy0Yhz9iDmyjGWEqisU8BqyMcL6Vi2IzJNVfPWqAezC9B8al7oB5y7IGKrW0Vzvs8Dur8xwjeFvZvHgyRSPDRL8"
                 ],
                 "pts": [
                   {
@@ -20628,14 +20628,14 @@
                     "cn": -1
                   }
                 ],
-                "sp": 811,
+                "sp": 810,
                 "dps": {
-                  "mdp": 811,
-                  "bdp": 826,
+                  "mdp": 810,
+                  "bdp": 825,
                   "datpd": 0,
                   "iap": false
                 },
-                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":826,\"dfp\":700,\"cdp\":811,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
+                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":825,\"dfp\":700,\"cdp\":810,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
                 "pa": 15,
                 "rts": [],
                 "$fwbqRawsLenForMulti": 0,
@@ -20651,7 +20651,7 @@
                 ],
                 "$showHxj": {
                   "showInMts": false,
-                  "showPrice": 826
+                  "showPrice": 825
                 },
                 "$ptStyle": "pt24",
                 "$showFwbqsInMulti": false,
@@ -20667,8 +20667,8 @@
                 "not": "3",
                 "tda": 0,
                 "tags": [
-                  "uRD37CQBlzDJOOXezmgyo5I3r3fWuGpwqyzEu346XldRzgz6Xm8g5D6Zel5gZTfgDRJppLNMs1SWKzIzIDodScGjdEkVfUJwHp9gWzyOAkfsctPbUTRUCdphqYOcpywJDrTynvScSyf22TM7ZEuMdom4",
-                  "Qb6tW9vahBCFxpEuEMipaARwwvCAMEZ4LlGCGtFrWyHOgFCMQvWihFXHUxZ4MJIEPHVAVB71zpt5iuhyoHhnl0B72ITWpOR7KOjIAzZ6sb1ZbNn3yNNjl28J9qX7LZe2zlcbsV56Nsd9weI9jENJJ91"
+                  "uRD37CQBlzDJOOXezmgyo58LyizDf9OjFsTnOTcMdSUxHP26iaSIRhdlikTljZgabfnaxT3fohoFtxVmtB6u51TdSdu5DBSTAzhtkhN3LnV2Ci1sh9XLX8wKve3zuMOty24WFAp2pdrIIKdYAvavc8D",
+                  "5aExcjanFErWMdKGyC9w6R2QFTwwKUDsgvQpfNMMp9DayfbVztzeyWMz1eNLzMIhudVCGeqQMXnAJ3Kc08TmumHLlalhvEe87E06VPovvAZp41jEzxBjbNxLjFdwj2pWOjvqZfYuovOJ7HUgzRPOpj8"
                 ],
                 "pts": [
                   {
@@ -20863,8 +20863,8 @@
                 "not": "A",
                 "tda": 0,
                 "tags": [
-                  "XOjfI2Ses2Wit1cnWHCqXrNXzyzxi6TZhiigHj9QFgTTB97ohPVGMXG1hwYEaFsxqXsogADzoKKq0mvFhX2hV0rOfFdO1dfN1R5AzcIyKWazfEoV3DHuy5MCgScr3Fl911FC8fpUcKl2cDqKcfGawqC",
-                  "3qtwMAdkqYmeJ8xXthIjF5PzTtjUcwNsjacdFDrNbpSmiXkXddh1zR1nzEUN6awGdUbt5yNxzVqZjAMWEJmuS5uUVEyQo8jB2ZpmGsQdsCZeazydMeqeLfQ3b7yWHN9zFZdf6RV3C4Gizn4rvnJhwoc0"
+                  "XOjfI2Ses2Wit1cnWHCqXrJJRjDUvz83coEiIrZy6ymJnulyGPvIfCYwbAHe98Rv2epc0VDa9QSfPZyEXUBnZ3QKQhpc0kdoCzRGq9hIJHxSv6Ket8kSfTjYqBHIxyrzk8pErytx6JqVvYzQjtg74BK",
+                  "3qtwMAdkqYmeJ8xXthIjFEuxpzZITRpSOHynzFNoPaJgnbNIwyyaNpX43eODqcQjToeEmXc37zY3pWCbzNP79uixiUWD421HeEBG8CQRpmHz3D7IXx9aHBuonJjEI4uHxCukGItOynfzOyGh3Yz9dvS2"
                 ],
                 "pts": [
                   {
@@ -20945,8 +20945,8 @@
                 "not": "3",
                 "tda": 0,
                 "tags": [
-                  "4KXQK8hXI0XZR1zgzOiR2M76HFCOtftBsY3umwBo7bOyGdMSbHNxGw6B8TqiULLv2oWxVpy44vJgfyYpLtLywfmF1Ot9TQX1dugZ6r6YTzy9if8DjyMPYy3gnxgjU8IUhT1NcqzwtCHxkvOBPyOyA006",
-                  "GZXKCPoGoUWyvj8pyVRkDN7iVSHigM501tkqvtJ4uwqxYPNBIGsZvdsWOuxdOKuAxi2HnJXbKUTlzFjTJuh9YY4TQcYAyZTVR8qtTJVp4dUxy1MagGyR7zDmp1uSKJSzj5q03p6gzdm83QAJyKFImCK"
+                  "4KXQK8hXI0XZR1zgzOiR2Lv0f7DjBPdaB77yerS16xFETIHckOQyVTkqkfBjWCRtbVOBYKhvw7oppllGP4EzgyDv30ZWemcQVD1jicmhcmUOyF3cSYf3qBdMKo3SEuIJeiNl0fLseb4CsvPPo7yk7A5",
+                  "GZXKCPoGoUWyvj8pyVRkDKFYjpcSchcX1Qw6B9zjFjYYVlwN9UNtlchHcvWb7sz4F1EI4w925yKsCk6yQFzsDvMQ7LQTYrop4bDcsvzd4wZ2AvEj4Qfwx2JzVILbyAJMgxDkjtcilWXLycP1qDOlGTN0"
                 ],
                 "pts": [
                   {
@@ -21170,8 +21170,8 @@
                 "not": "A",
                 "tda": 0,
                 "tags": [
-                  "zdmwmmRCWSgAGTwG1QW2Obl7OWaPWeWlGGaQ7h8aimx0WD3RLzvUVzEmIeTeRrlSpQoasNy6Em7Rlw68BpR0MOmmrgP8o3eZH8LWamxyFR5t868iMS9axj6nyXyAK8R97zGw2te3dyN8C3UO3FZpUi8",
-                  "3qtwMAdkqYmeJ8xXthIjF5PzTtjUcwNsjacdFDrNbpSmiXkXddh1zR1nzEUN6awGdUbt5yNxzVqZjAMWEJmuS5uUVEyQo8jB2ZpmGsQdsCZeazydMeqeLfQ3b7yWHN9zFZdf6RV3C4Gizn4rvnJhwoc0"
+                  "zdmwmmRCWSgAGTwG1QW2OcLR7FcjwuxbM8VDiT2xuXaUx3hOJMK8rOdQO1yMc70TfAkFfLERyrEtgzlEid9bp1GVJQpGOiOlR7ER3oR9zfxi669GeuQWHIp8bomLKevj2Yc8RczA3S3RVE3Mi7Ngcz2",
+                  "3qtwMAdkqYmeJ8xXthIjFEuxpzZITRpSOHynzFNoPaJgnbNIwyyaNpX43eODqcQjToeEmXc37zY3pWCbzNP79uixiUWD421HeEBG8CQRpmHz3D7IXx9aHBuonJjEI4uHxCukGItOynfzOyGh3Yz9dvS2"
                 ],
                 "pts": [
                   {
@@ -21252,8 +21252,8 @@
                 "not": "2",
                 "tda": 0,
                 "tags": [
-                  "1zNnTKu96Efrt3mKeSyrWQdoNnUNNuvibgwnXWyIA3MGtPHJ8EfA0mAF9xXnwuKlwBqglfBGOPJuMiT7IBDJdALzJTB00aVeb3EKzmnexE8z1fXy0B2btyz3eZ9XI11WHVq5fC187ANVTqBFTgpzUIt",
-                  "GZXKCPoGoUWyvj8pyVRkDN7iVSHigM501tkqvtJ4uwqxYPNBIGsZvdsWOuxdOKuAxi2HnJXbKUTlzFjTJuh9YY4TQcYAyZTVR8qtTJVp4dUxy1MagGyR7zDmp1uSKJSzj5q03p6gzdm83QAJyKFImCK"
+                  "1zNnTKu96Efrt3mKeSyrWRDH5S36V4eo2IH1D1FqopvrNvIMO631O4Rr8oUvyAqIFOtiRQv20y1EC32Cy3OAezlt5fbsrQrDnJOvY258Mod4tKkeKISRvCfN41ExF5ApAC88YTJyKlNVJTylycUQzIq",
+                  "GZXKCPoGoUWyvj8pyVRkDKFYjpcSchcX1Qw6B9zjFjYYVlwN9UNtlchHcvWb7sz4F1EI4w925yKsCk6yQFzsDvMQ7LQTYrop4bDcsvzd4wZ2AvEj4Qfwx2JzVILbyAJMgxDkjtcilWXLycP1qDOlGTN0"
                 ],
                 "pts": [
                   {
@@ -21471,8 +21471,8 @@
                 "not": "A",
                 "tda": 0,
                 "tags": [
-                  "XOjfI2Ses2Wit1cnWHCqXrNXzyzxi6TZhiigHj9QFgTTB97ohPVGMXG1hwYEaFsxqLxTjivYf893ez3op6qFO90MPbkUlSZ6zpb684jkFfy8coTDzn6tV3f5YKKAFvy8RHIbAujrinmGziQVyRbykzE0",
-                  "3qtwMAdkqYmeJ8xXthIjF5PzTtjUcwNsjacdFDrNbpSmiXkXddh1zR1nzEUN6awGdUbt5yNxzVqZjAMWEJmuS5uUVEyQo8jB2ZpmGsQdsCZeazydMeqeLfQ3b7yWHN9zFZdf6RV3C4Gizn4rvnJhwoc0"
+                  "XOjfI2Ses2Wit1cnWHCqXrJJRjDUvz83coEiIrZy6ymJnulyGPvIfCYwbAHe98Rv27c7bOCk78QfNkn5IiuL2YIoP6PlyjxirXUaOY56ON3XWL6lDHwjTFnqtGxLbV7WqTNzmEcf6PCOS2DPq3rCBj2",
+                  "3qtwMAdkqYmeJ8xXthIjFEuxpzZITRpSOHynzFNoPaJgnbNIwyyaNpX43eODqcQjToeEmXc37zY3pWCbzNP79uixiUWD421HeEBG8CQRpmHz3D7IXx9aHBuonJjEI4uHxCukGItOynfzOyGh3Yz9dvS2"
                 ],
                 "pts": [
                   {
@@ -21553,8 +21553,8 @@
                 "not": "3",
                 "tda": 0,
                 "tags": [
-                  "1Mqdcixw9Ah8YshyKEC7ypfnzto5nIgxByO8AIFpimjNpP0cptI5uMnUalbyHGwAjZ2ICtQzTI7EzGxVL5gey5Nwuv7YWWftKOSIuld5Vqzf96SFOVN3Ox6WtYvcISJ7cQ6UeqhBxzmdzz5ThA2iCs03",
-                  "GZXKCPoGoUWyvj8pyVRkDN7iVSHigM501tkqvtJ4uwqxYPNBIGsZvdsWOuxdOKuAxi2HnJXbKUTlzFjTJuh9YY4TQcYAyZTVR8qtTJVp4dUxy1MagGyR7zDmp1uSKJSzj5q03p6gzdm83QAJyKFImCK"
+                  "1Mqdcixw9Ah8YshyKEC7ypc8OJT2RDRMJYL7iZMfiTtt9kOB6JenEo61CbNkpJ3XVncmPGrI1oLlxamEyL8yXWcnnWG9oD1x3BM4A2CinIqKDMNERFM9Dqs5RLDRPqhB4xA86YH0MsJFgy2Zyondzu6",
+                  "GZXKCPoGoUWyvj8pyVRkDKFYjpcSchcX1Qw6B9zjFjYYVlwN9UNtlchHcvWb7sz4F1EI4w925yKsCk6yQFzsDvMQ7LQTYrop4bDcsvzd4wZ2AvEj4Qfwx2JzVILbyAJMgxDkjtcilWXLycP1qDOlGTN0"
                 ],
                 "pts": [
                   {
@@ -21768,12 +21768,12 @@
               {
                 "lpt": 11,
                 "ccid": 1,
-                "atp": 986,
+                "atp": 1000,
                 "not": "A",
                 "tda": 0,
                 "tags": [
-                  "H4lzKdYzxC6ofLw3JEAOnkxjmxyvl2uvjhDtEIlj3x4uLWTL5EXM2uv4aCkUdBiJFYRjUyyfEzNwvjHKcWJ1Vf0huyLUw5KA5IKqEuAqkz57nzVseKUlW2eygQSWnZM7n4wqXvOuqnV0DRrMYtFhAmN",
-                  "84MjXXJ206VESuXjXZ3yYWt7CdMQOoau9MiC2aSNjwfJKYaQ9ijFIPdBy5NL95wJoGRHGPbftDFOjdq3zehlPE1aHYxJGEAOWcmcOUmvHYMTfOPPNtD5qkTesPkSyoDnyvpmdvnDjCT60n7b5oey3T2"
+                  "H4lzKdYzxC6ofLw3JEAOnl35yEQDCTYfNzzScwvCrQ0R8cUI2n4KCOE8E2jdeAY9dpL9CPotGNxUcvQ858ifxmQS7vpJarr0DdEyVvLOOllQkzEtOS7waiVgUTUNKSBtmp2vu7UGtHSWEZzoIoKMlk3",
+                  "QVmjDga0vAEXKuvDHHXz7Ob7kNF003owEHQ0xECS4CdQrF6tCLzXomqsBWqknmdzaNRWdSMRP6vpM5MO5Tqbz0uBudA6ag9CsglWKRKAU3auHZp340jTnT7craM4CtNNyCz1e3WzCP1Ka5bZJCRGgI6"
                 ],
                 "pts": [
                   {
@@ -21802,14 +21802,14 @@
                 "fcd": false,
                 "dup": false,
                 "brs": [],
-                "sp": 971,
+                "sp": 985,
                 "dps": {
-                  "mdp": 971,
-                  "bdp": 986,
+                  "mdp": 985,
+                  "bdp": 1000,
                   "datpd": 0,
                   "iap": false
                 },
-                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":986,\"dfp\":700,\"cdp\":971,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
+                "mpk": "{\"ma\":0,\"ra\":0,\"dpa\":15,\"atp\":1000,\"dfp\":700,\"cdp\":985,\"ias\":false,\"fd\":false,\"eca\":0.0,\"iplr\":false,\"plrcba\":0}",
                 "pa": 15,
                 "rts": [],
                 "$fwbqRawsLenForMulti": 0,
@@ -21825,7 +21825,7 @@
                 ],
                 "$showHxj": {
                   "showInMts": false,
-                  "showPrice": 986
+                  "showPrice": 1000
                 },
                 "$ptStyle": "pt24",
                 "$showFwbqsInMulti": false,
@@ -21958,11 +21958,11 @@
                 "lpt": 11,
                 "ccid": 1,
                 "atp": 1031,
-                "not": "A",
+                "not": "8",
                 "tda": 0,
                 "tags": [
-                  "Bxba9QdjaPaCr3IrTKJSNbeyHfk2YIXIHjDbmPCLCr3dbTzYJMpGcyDtvFMaLHnDNbE803NjnNLZ8JYo1zPmPqpFpcsWAF3VftxDFibuL4UEOmpraPgJvjqd5fhylFmHfsSvbibhIZ7Hqymb9HEDHQ3",
-                  "DlGAegXHtdm1crOXIoRWBg2Tr5dUaqibuF3LXKXJv5eQPSbfIUVjSyspt9QrPqdQGwgHzqO8Wnya5zuCyQF8yVv9KIFieOX93ob1LGTxRGOyWzID6yfgz4FIo7d7ZJVqNPT4Qu6Ab5d8jBJpbvoWYON"
+                  "4lS1zMcsQ4V6ROWj1fKJHMtZzUmkCsLcxPMzFp4q3gATeWcTX9szbjI1qGsPb1tmw1zDjzJP2tLrscS4YtBg7NKjKe3mhhbnNBOgysI8JhyvlFDVYpit5ajf4tRjFboBTG67Brz3jccJRUZzLCxhazK0",
+                  "XDuj4BWUACN6ZAA1SamyoybTpM1wAhYlLugHAtnHi4xgZk3CdKDHgGMz6zBKEDzlXSlWy1TLjzbEVXBMEY8v2SFBpzLK8QnQ6ECZzVyvs4yegyIrV80TlcTlsbNzlesjqnI1JBfImtTvvRsTXYXCVQY3"
                 ],
                 "pts": [
                   {
@@ -22043,8 +22043,8 @@
                 "not": "2",
                 "tda": 0,
                 "tags": [
-                  "2hkdrfVsPG384wgi0V2xQFn7DU40L0njP8GqcNwiCwNw44VTAvbRmcgbZhrycWizXFBoL7ng5jfM6WUDqXSYW7tU2UJkkipzlGV8xKEQZBwKJDudzjclTasyK8uqWjt9RYA2zXa68fokYsXzKq6ClG3",
-                  "OPczydpBfMq7V4NEKgbbBtaCzy6i8AIZnRvaBC6XT2buO1ikyr1Wc4zh1Pa9qFn5rzwEHM2DBFn4MHCSznZjNLeJpQaVJWhZmCzz1lJG8V0EcwxcRNLcFozEVTiqO1ZzlWcILMRloekFjstXIKyjQJR7"
+                  "2hkdrfVsPG384wgi0V2xQAmVxh9oo7NR2LG0pdrvkTCFVhCMqtTkQEB0nOw8s6ZMy0ZKcj8aNQesmZijWwom78VJlp7uCFELdeTGeSXLUTpXqm0SeIKeFBMZFE1gUa7ccxNUHazDMAt9XQkVUcupAA",
+                  "OPczydpBfMq7V4NEKgbbBr9XIEiyCecCPUpvllCttLDNM7aAFkIrFrsZ3W8X3vIpIzEbevwsBKG9HjxeEtQacmKUqAB42rlmJNN2cJZHXk9G3WxnGNnc968uNOgG8x2fHkYbBeehclHyyrhEzplHxy7"
                 ],
                 "pts": [
                   {
@@ -22244,8 +22244,8 @@
             ]
           }
         ],
-        "lp": 745,
-        "ms": "745|CA8613,MU2626|YNZ|1|",
+        "lp": 742,
+        "ms": "742|CA8613,MU2626|YNZ|1|",
         "cls": [
           {
             "code": "fcfr",
@@ -22302,7 +22302,7 @@
           "luggageAgain": "重新托运行李",
           "check": "转机免安检"
         },
-        "lowestBdp": 745,
+        "lowestBdp": 742,
         "insertIndexes": [],
         "hasPosition": false,
         "ffoc": {
@@ -22324,10 +22324,10 @@
       "showType": 0,
       "errorCode": "0",
       "errorMessage": "请求成功",
-      "tracerId": "68b2ab18-1e03-4284-88d7-c0f44b80aa15",
-      "host": "::ffff:10.204.110.240",
+      "tracerId": "b7482ae4-0fa5-4027-87c9-a1c1bae59d89",
+      "host": "::ffff:10.215.235.4",
       "iact": "0",
-      "timestamp": 1798777297634
+      "timestamp": 1798809497341
     }
   },
   {
